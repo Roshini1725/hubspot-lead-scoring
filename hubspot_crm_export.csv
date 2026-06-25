@@ -1,0 +1,1501 @@
+Contact ID,First Name,Last Name,Email,Country,Lead Source,Device Type,Interested Product Category,Number of Page Views,Time on Site (seconds),Email Opens,Email Clicks,Cart Add Events,Cart Abandonment Flag,Number of Sessions,Days Since First Touch,Funnel Stage,Converted
+HS-10000,Sarah,Brown,sarah.brown4@protonmail.com,United States,Influencer,Desktop,Apparel,1,362,1,1,0,0,1,63,Awareness,0
+HS-10001,Henry,Brown,henry.brown87@protonmail.com,United States,Organic Search,Mobile,Pet Products,1,27,3,1,0,0,1,23,Awareness,0
+HS-10002,Liam,Smith,liam.smith12@yahoo.com,United States,Social Media,Mobile,Supplements,1,123,1,1,0,0,1,130,Awareness,0
+HS-10003,Elijah,Miller,elijah.miller92@protonmail.com,United Kingdom,Social Media,Mobile,Fitness,3,56,1,1,0,0,1,140,Awareness,0
+HS-10004,Amelia,Robinson,amelia.robinson36@me.com,Germany,Organic Search,Tablet,Food & Beverage,4,79,3,1,1,1,3,41,Consideration,0
+HS-10005,Mia,Wilson,mia.wilson20@yahoo.com,United States,Email Campaign,Desktop,Food & Beverage,4,182,2,1,2,1,1,24,Purchase Intent,1
+HS-10006,Logan,Anderson,logan.anderson78@outlook.com,United States,Paid Search,Mobile,Food & Beverage,7,100,1,1,1,1,1,118,Consideration,0
+HS-10007,Michael,Thomas,michael.thomas11@icloud.com,United States,Influencer,Mobile,Apparel,8,64,0,0,1,0,1,159,Consideration,0
+HS-10008,Logan,Robinson,logan.robinson25@protonmail.com,United States,Direct,Mobile,Skincare,5,180,0,0,2,1,1,59,Purchase Intent,0
+HS-10009,Olivia,Davis,olivia.davis13@hotmail.com,United States,Social Media,Desktop,Apparel,5,75,2,1,2,1,2,94,Purchase Intent,1
+HS-10010,Logan,Miller,logan.miller86@outlook.com,United States,Direct,Tablet,Fitness,5,31,1,0,2,0,1,166,Consideration,1
+HS-10011,Sarah,Garcia,sarah.garcia69@protonmail.com,United States,Social Media,Desktop,Supplements,1,247,3,1,0,0,1,42,Awareness,0
+HS-10012,Isabella,Thompson,isabella.thompson29@protonmail.com,United States,Affiliate,Mobile,Apparel,5,10,5,4,1,0,4,15,Consideration,0
+HS-10013,Liam,Taylor,liam.taylor52@outlook.com,France,Paid Search,Mobile,Skincare,5,377,3,2,2,1,4,146,Purchase Intent,0
+HS-10014,Mia,Miller,mia.miller84@hotmail.com,Canada,Email Campaign,Desktop,Home Decor,2,112,2,0,0,0,1,165,Awareness,0
+HS-10015,Isabella,Jones,isabella.jones32@protonmail.com,United States,Social Media,Desktop,Pet Products,6,70,0,0,0,0,1,138,Awareness,0
+HS-10016,Evelyn,Jackson,evelyn.jackson75@hotmail.com,Spain,Referral,Desktop,Apparel,1,225,0,0,0,0,1,57,Awareness,0
+HS-10017,Ava,Martin,ava.martin64@gmail.com,Canada,Paid Search,Mobile,Food & Beverage,2,348,1,1,0,0,1,13,Consideration,0
+HS-10018,Ava,Garcia,ava.garcia88@hotmail.com,United States,Paid Search,Mobile,Pet Products,8,158,6,5,3,1,1,98,Purchase Intent,0
+HS-10019,Amelia,Martin,amelia.martin33@icloud.com,United States,Organic Search,Mobile,Food & Beverage,1,303,0,0,0,0,1,3,Awareness,0
+HS-10020,Noah,Thompson,noah.thompson97@outlook.com,France,Email Campaign,Desktop,Food & Beverage,4,75,2,2,0,0,3,165,Awareness,0
+HS-10021,James,Jackson,james.jackson21@hotmail.com,Netherlands,Paid Search,Mobile,Skincare,7,280,1,1,1,0,2,68,Consideration,0
+HS-10022,Chloe,Garcia,chloe.garcia65@gmail.com,United States,Email Campaign,Desktop,Food & Beverage,2,776,5,1,0,0,1,161,Consideration,0
+HS-10023,Sarah,Martin,sarah.martin78@yahoo.com,United Kingdom,Direct,Mobile,Supplements,1,22,3,1,0,0,1,96,Awareness,0
+HS-10024,Elijah,Martin,elijah.martin1@icloud.com,Spain,Organic Search,Tablet,Apparel,9,59,3,1,1,1,2,29,Consideration,0
+HS-10025,Zoey,Moore,zoey.moore31@gmail.com,Spain,Affiliate,Desktop,Supplements,1,435,6,0,0,0,1,146,Consideration,0
+HS-10026,Olivia,Harris,olivia.harris9@me.com,Germany,Affiliate,Mobile,Pet Products,13,107,0,0,0,0,8,33,Consideration,1
+HS-10027,Oliver,Thompson,oliver.thompson22@outlook.com,United States,Organic Search,Desktop,Pet Products,3,77,1,1,0,0,1,156,Awareness,0
+HS-10028,Sophia,Thompson,sophia.thompson97@protonmail.com,Canada,Direct,Tablet,Fitness,9,24,3,0,0,0,1,52,Consideration,0
+HS-10029,Charlotte,Anderson,charlotte.anderson57@icloud.com,United States,Paid Search,Mobile,Home Decor,1,111,1,1,0,0,1,31,Awareness,0
+HS-10030,Olivia,Taylor,olivia.taylor3@icloud.com,United States,Direct,Tablet,Pet Products,2,36,1,1,0,0,1,59,Awareness,0
+HS-10031,Emma,Williams,emma.williams91@protonmail.com,United States,Email Campaign,Desktop,Skincare,1,106,0,0,0,0,1,59,Awareness,0
+HS-10032,Liam,Taylor,liam.taylor10@icloud.com,United States,Paid Search,Mobile,Supplements,5,159,0,0,2,1,3,125,Consideration,0
+HS-10033,Ava,Robinson,ava.robinson74@hotmail.com,United States,Organic Search,Mobile,Supplements,6,95,2,1,3,0,2,105,Purchase Intent,1
+HS-10034,Noah,Jackson,noah.jackson46@hotmail.com,Australia,Organic Search,Mobile,Home Decor,2,169,2,1,0,0,1,120,Awareness,0
+HS-10035,Liam,Brown,liam.brown8@hotmail.com,United States,Affiliate,Mobile,Fitness,1,205,5,3,0,0,1,87,Consideration,0
+HS-10036,Noah,Davis,noah.davis25@yahoo.com,United States,Email Campaign,Desktop,Pet Products,7,80,1,1,1,1,2,109,Consideration,1
+HS-10037,Amelia,Davis,amelia.davis10@hotmail.com,Netherlands,Paid Search,Mobile,Food & Beverage,7,137,1,1,0,0,5,141,Awareness,0
+HS-10038,Sarah,Thompson,sarah.thompson2@gmail.com,France,Organic Search,Mobile,Food & Beverage,5,140,2,1,3,0,1,43,Purchase Intent,1
+HS-10039,Oliver,Miller,oliver.miller52@gmail.com,Canada,Social Media,Desktop,Supplements,6,154,2,0,4,1,1,100,Purchase Intent,1
+HS-10040,Sebastian,White,sebastian.white37@hotmail.com,Sweden,Direct,Mobile,Fitness,10,73,1,0,2,0,3,143,Purchase Intent,0
+HS-10041,Oliver,Jones,oliver.jones25@outlook.com,United States,Social Media,Mobile,Supplements,1,180,3,2,0,0,1,15,Awareness,0
+HS-10042,Elijah,Johnson,elijah.johnson96@outlook.com,Netherlands,Organic Search,Mobile,Skincare,2,268,3,2,0,0,1,13,Consideration,0
+HS-10043,Harper,Martin,harper.martin21@gmail.com,United States,Email Campaign,Mobile,Pet Products,1,226,1,0,0,0,1,21,Awareness,0
+HS-10044,Olivia,Clark,olivia.clark9@protonmail.com,Germany,Organic Search,Desktop,Food & Beverage,3,319,2,0,0,0,1,61,Consideration,0
+HS-10045,Zoey,Robinson,zoey.robinson32@icloud.com,United States,Organic Search,Desktop,Pet Products,3,85,0,0,0,0,1,11,Awareness,0
+HS-10046,Lucas,Robinson,lucas.robinson73@icloud.com,Sweden,Email Campaign,Mobile,Apparel,4,56,6,4,0,0,1,67,Consideration,0
+HS-10047,Grace,Taylor,grace.taylor31@outlook.com,Canada,Email Campaign,Desktop,Home Decor,1,414,1,1,0,0,1,34,Awareness,0
+HS-10048,James,White,james.white41@me.com,United States,Social Media,Mobile,Skincare,6,228,4,1,1,1,1,160,Consideration,0
+HS-10049,Noah,Williams,noah.williams69@yahoo.com,United Kingdom,Social Media,Mobile,Pet Products,1,14,1,1,0,0,1,68,Awareness,0
+HS-10050,Logan,Williams,logan.williams32@outlook.com,United States,Social Media,Mobile,Apparel,15,540,2,1,2,1,6,140,Purchase Intent,0
+HS-10051,Aiden,Martin,aiden.martin2@protonmail.com,Australia,Direct,Mobile,Food & Beverage,1,215,5,0,0,0,1,142,Consideration,0
+HS-10052,Jack,Brown,jack.brown18@outlook.com,United States,Organic Search,Mobile,Skincare,2,68,4,3,0,0,1,28,Awareness,0
+HS-10053,Ava,Wilson,ava.wilson37@icloud.com,France,Social Media,Tablet,Supplements,9,98,0,0,1,0,1,53,Consideration,0
+HS-10054,Daniel,Wilson,daniel.wilson65@hotmail.com,United States,Affiliate,Mobile,Apparel,8,171,2,0,2,0,1,14,Purchase Intent,1
+HS-10055,Lucas,Wilson,lucas.wilson6@gmail.com,Spain,Direct,Tablet,Apparel,3,45,1,0,0,0,1,34,Awareness,0
+HS-10056,Isabella,Garcia,isabella.garcia95@hotmail.com,United States,Direct,Tablet,Pet Products,3,54,1,0,0,0,1,110,Awareness,0
+HS-10057,Noah,Williams,noah.williams89@yahoo.com,France,Social Media,Mobile,Pet Products,17,314,2,2,2,1,1,95,Purchase Intent,0
+HS-10058,Ava,Jackson,ava.jackson17@gmail.com,United States,Social Media,Tablet,Apparel,2,257,4,3,0,0,1,94,Consideration,0
+HS-10059,Sebastian,Johnson,sebastian.johnson46@yahoo.com,United States,Email Campaign,Mobile,Fitness,1,369,4,0,0,0,1,64,Consideration,0
+HS-10060,Logan,Thompson,logan.thompson53@icloud.com,United Kingdom,Email Campaign,Desktop,Fitness,3,44,2,1,0,0,2,40,Awareness,0
+HS-10061,Mason,Garcia,mason.garcia23@hotmail.com,United States,Paid Search,Tablet,Skincare,2,10,0,0,0,0,1,46,Awareness,0
+HS-10062,Mia,Jackson,mia.jackson86@me.com,France,Email Campaign,Desktop,Fitness,8,24,1,1,1,0,3,69,Consideration,1
+HS-10063,Grace,Brown,grace.brown49@me.com,United States,Paid Search,Mobile,Skincare,8,354,1,1,1,0,2,57,Purchase Intent,1
+HS-10064,Michael,White,michael.white45@outlook.com,United States,Social Media,Mobile,Food & Beverage,1,91,2,0,0,0,1,59,Awareness,0
+HS-10065,Jack,Miller,jack.miller52@outlook.com,Australia,Organic Search,Tablet,Apparel,5,303,4,1,0,0,2,18,Consideration,0
+HS-10066,Isabella,Anderson,isabella.anderson83@icloud.com,United States,Organic Search,Desktop,Home Decor,7,205,2,1,1,0,1,138,Consideration,0
+HS-10067,Emma,Brown,emma.brown34@yahoo.com,France,Social Media,Mobile,Pet Products,3,58,3,2,0,0,1,68,Awareness,1
+HS-10068,Aiden,Jackson,aiden.jackson45@protonmail.com,United States,Affiliate,Mobile,Food & Beverage,5,161,0,0,1,1,1,156,Consideration,0
+HS-10069,Noah,Thomas,noah.thomas74@yahoo.com,Spain,Social Media,Mobile,Apparel,1,73,2,0,0,0,1,12,Awareness,0
+HS-10070,Emma,Martin,emma.martin69@protonmail.com,Australia,Email Campaign,Mobile,Fitness,6,136,1,0,0,0,2,172,Awareness,0
+HS-10071,Lucas,Williams,lucas.williams86@outlook.com,Spain,Email Campaign,Desktop,Pet Products,3,10,4,3,0,0,1,81,Awareness,0
+HS-10072,Noah,Moore,noah.moore65@outlook.com,Australia,Referral,Tablet,Fitness,4,481,3,2,5,1,1,104,Purchase Intent,0
+HS-10073,Elijah,Jones,elijah.jones25@hotmail.com,Spain,Paid Search,Desktop,Fitness,12,10,1,1,1,0,2,174,Consideration,0
+HS-10074,Ethan,Clark,ethan.clark73@outlook.com,Canada,Email Campaign,Desktop,Home Decor,2,117,0,0,0,0,2,141,Awareness,0
+HS-10075,James,Moore,james.moore27@hotmail.com,Spain,Organic Search,Mobile,Food & Beverage,2,471,0,0,0,0,1,149,Awareness,0
+HS-10076,Mia,White,mia.white57@hotmail.com,Germany,Social Media,Mobile,Fitness,3,35,1,1,0,0,1,55,Awareness,0
+HS-10077,Sebastian,Garcia,sebastian.garcia85@gmail.com,Spain,Social Media,Desktop,Apparel,6,42,1,0,2,1,2,163,Consideration,0
+HS-10078,Olivia,Davis,olivia.davis87@outlook.com,Canada,Organic Search,Desktop,Supplements,6,184,4,2,1,0,4,38,Consideration,1
+HS-10079,Mason,Harris,mason.harris79@me.com,United States,Email Campaign,Desktop,Food & Beverage,6,404,0,0,1,1,1,107,Consideration,0
+HS-10080,Evelyn,Miller,evelyn.miller92@protonmail.com,Germany,Organic Search,Mobile,Home Decor,2,72,1,1,0,0,1,127,Awareness,0
+HS-10081,Ava,Smith,ava.smith97@me.com,Australia,Organic Search,Mobile,Food & Beverage,10,76,2,2,3,0,4,109,Purchase Intent,1
+HS-10082,Sebastian,Martin,sebastian.martin60@gmail.com,Australia,Organic Search,Desktop,Pet Products,3,80,0,0,0,0,2,64,Awareness,0
+HS-10083,Noah,White,noah.white18@me.com,Italy,Referral,Mobile,Home Decor,8,92,3,2,3,0,3,144,Purchase Intent,0
+HS-10084,Chloe,White,chloe.white79@me.com,United Kingdom,Paid Search,Mobile,Fitness,1,10,2,0,0,0,1,130,Awareness,0
+HS-10085,Michael,Thompson,michael.thompson58@yahoo.com,United States,Social Media,Desktop,Fitness,3,948,1,0,0,0,1,122,Consideration,0
+HS-10086,Chloe,Davis,chloe.davis82@outlook.com,United States,Email Campaign,Mobile,Food & Beverage,6,25,1,1,2,0,1,125,Consideration,0
+HS-10087,Isabella,White,isabella.white10@protonmail.com,United Kingdom,Social Media,Mobile,Apparel,4,49,3,1,0,0,1,61,Awareness,0
+HS-10088,Mia,Thompson,mia.thompson11@yahoo.com,United Kingdom,Paid Search,Mobile,Supplements,9,417,5,3,1,1,1,178,Purchase Intent,1
+HS-10089,Sophia,Williams,sophia.williams54@hotmail.com,United States,Email Campaign,Mobile,Apparel,1,564,0,0,0,0,1,139,Awareness,0
+HS-10090,Liam,Miller,liam.miller54@hotmail.com,United States,Organic Search,Mobile,Food & Beverage,5,263,0,0,2,0,2,179,Purchase Intent,1
+HS-10091,Zoey,Robinson,zoey.robinson49@hotmail.com,Spain,Referral,Mobile,Skincare,11,170,1,1,2,0,8,77,Purchase Intent,0
+HS-10092,Daniel,Jackson,daniel.jackson69@protonmail.com,United States,Social Media,Tablet,Fitness,1,25,5,1,0,0,1,140,Awareness,0
+HS-10093,Zoey,Davis,zoey.davis63@yahoo.com,Australia,Direct,Desktop,Apparel,2,50,0,0,0,0,1,112,Awareness,0
+HS-10094,Charlotte,Taylor,charlotte.taylor86@protonmail.com,United States,Paid Search,Desktop,Food & Beverage,1,257,0,0,0,0,1,104,Awareness,0
+HS-10095,Lily,White,lily.white17@icloud.com,United Kingdom,Email Campaign,Desktop,Pet Products,2,10,0,0,0,0,1,7,Awareness,0
+HS-10096,Evelyn,Robinson,evelyn.robinson85@gmail.com,Canada,Organic Search,Desktop,Skincare,8,73,2,1,1,0,1,35,Consideration,0
+HS-10097,Ethan,Johnson,ethan.johnson34@hotmail.com,Canada,Email Campaign,Tablet,Apparel,9,36,0,0,1,1,3,84,Consideration,0
+HS-10098,Zoey,Thomas,zoey.thomas36@me.com,United Kingdom,Direct,Desktop,Food & Beverage,3,15,2,1,0,0,1,108,Awareness,0
+HS-10099,Olivia,Harris,olivia.harris3@protonmail.com,Australia,Email Campaign,Tablet,Pet Products,4,54,2,2,0,0,1,14,Awareness,0
+HS-10100,Logan,Davis,logan.davis84@gmail.com,United States,Direct,Mobile,Food & Beverage,3,196,0,0,0,0,1,167,Awareness,1
+HS-10101,Emma,Davis,emma.davis26@me.com,Australia,Affiliate,Mobile,Skincare,6,29,1,0,2,0,1,62,Consideration,1
+HS-10102,Jack,Brown,jack.brown73@yahoo.com,Australia,Social Media,Mobile,Home Decor,1,524,3,1,0,0,1,180,Consideration,0
+HS-10103,Logan,Garcia,logan.garcia78@icloud.com,United States,Referral,Mobile,Fitness,8,108,2,2,1,0,4,42,Consideration,0
+HS-10104,Noah,Robinson,noah.robinson4@outlook.com,Germany,Social Media,Desktop,Pet Products,4,283,2,0,0,0,2,174,Consideration,0
+HS-10105,Charlotte,Thomas,charlotte.thomas92@yahoo.com,United Kingdom,Social Media,Mobile,Skincare,7,384,0,0,2,0,1,161,Purchase Intent,1
+HS-10106,Grace,Moore,grace.moore88@icloud.com,Australia,Organic Search,Desktop,Food & Beverage,5,79,3,1,0,0,1,31,Awareness,0
+HS-10107,Evelyn,Johnson,evelyn.johnson45@icloud.com,Australia,Email Campaign,Desktop,Home Decor,6,208,0,0,2,0,2,18,Purchase Intent,1
+HS-10108,Mia,Smith,mia.smith54@me.com,United States,Paid Search,Desktop,Home Decor,8,106,3,0,2,1,3,93,Purchase Intent,0
+HS-10109,Lily,White,lily.white91@yahoo.com,Netherlands,Email Campaign,Desktop,Home Decor,6,218,0,0,1,1,2,134,Consideration,0
+HS-10110,Isabella,Clark,isabella.clark69@me.com,Australia,Organic Search,Tablet,Home Decor,4,49,2,0,3,1,4,152,Purchase Intent,1
+HS-10111,Daniel,Davis,daniel.davis12@outlook.com,United Kingdom,Paid Search,Mobile,Home Decor,9,87,3,1,1,1,1,119,Consideration,0
+HS-10112,Jack,Thomas,jack.thomas44@gmail.com,United States,Paid Search,Tablet,Home Decor,3,10,0,0,0,0,1,84,Awareness,0
+HS-10113,Sophia,Anderson,sophia.anderson34@outlook.com,United States,Referral,Desktop,Apparel,1,172,2,1,0,0,1,153,Awareness,0
+HS-10114,Isabella,Thompson,isabella.thompson2@icloud.com,Italy,Organic Search,Mobile,Supplements,3,312,0,0,0,0,1,22,Awareness,0
+HS-10115,Lucas,Harris,lucas.harris72@me.com,United States,Social Media,Mobile,Supplements,3,78,2,1,0,0,3,177,Awareness,0
+HS-10116,Grace,Harris,grace.harris58@me.com,United States,Direct,Mobile,Skincare,1,98,0,0,0,0,1,24,Awareness,0
+HS-10117,Charlotte,Davis,charlotte.davis40@protonmail.com,United States,Email Campaign,Desktop,Pet Products,1,201,0,0,0,0,1,95,Awareness,0
+HS-10118,Harper,Anderson,harper.anderson55@protonmail.com,Netherlands,Paid Search,Mobile,Pet Products,3,84,2,0,0,0,2,85,Awareness,0
+HS-10119,Amelia,Wilson,amelia.wilson40@outlook.com,United States,Paid Search,Mobile,Supplements,2,796,4,0,0,0,1,31,Consideration,0
+HS-10120,Mia,Brown,mia.brown96@icloud.com,United States,Organic Search,Mobile,Food & Beverage,3,561,5,2,0,0,1,177,Consideration,1
+HS-10121,Sophia,Harris,sophia.harris36@protonmail.com,Canada,Social Media,Desktop,Pet Products,2,38,2,1,0,0,1,135,Awareness,0
+HS-10122,Noah,Miller,noah.miller38@yahoo.com,United Kingdom,Social Media,Mobile,Apparel,5,90,3,1,2,1,1,4,Purchase Intent,0
+HS-10123,Ava,Wilson,ava.wilson6@gmail.com,Germany,Organic Search,Desktop,Pet Products,3,713,2,2,0,0,1,75,Consideration,0
+HS-10124,Ava,Harris,ava.harris14@me.com,United Kingdom,Social Media,Desktop,Skincare,6,346,2,1,1,0,1,121,Consideration,0
+HS-10125,Mia,Garcia,mia.garcia7@outlook.com,United Kingdom,Email Campaign,Desktop,Food & Beverage,2,293,0,0,0,0,2,123,Awareness,0
+HS-10126,Olivia,Thomas,olivia.thomas63@gmail.com,United States,Email Campaign,Desktop,Pet Products,3,261,1,0,0,0,1,162,Awareness,0
+HS-10127,Ava,Jones,ava.jones73@outlook.com,United States,Organic Search,Desktop,Skincare,5,284,1,0,1,0,4,31,Consideration,0
+HS-10128,Lucas,Clark,lucas.clark77@me.com,United Kingdom,Organic Search,Desktop,Pet Products,5,107,7,4,1,1,1,134,Purchase Intent,1
+HS-10129,Michael,White,michael.white39@me.com,United States,Social Media,Mobile,Pet Products,1,128,0,0,0,0,1,110,Awareness,0
+HS-10130,Aiden,Johnson,aiden.johnson79@protonmail.com,United States,Paid Search,Mobile,Skincare,7,209,0,0,0,0,6,54,Consideration,0
+HS-10131,Isabella,Williams,isabella.williams21@yahoo.com,United States,Referral,Desktop,Supplements,5,82,2,0,2,0,2,41,Purchase Intent,1
+HS-10132,Amelia,Clark,amelia.clark61@outlook.com,Australia,Social Media,Mobile,Skincare,6,397,0,0,1,1,1,73,Consideration,0
+HS-10133,Amelia,Williams,amelia.williams88@yahoo.com,United States,Paid Search,Mobile,Apparel,1,93,10,5,0,0,1,161,Consideration,0
+HS-10134,Sebastian,Miller,sebastian.miller55@gmail.com,United States,Organic Search,Mobile,Pet Products,3,64,0,0,0,0,2,58,Awareness,0
+HS-10135,Michael,Wilson,michael.wilson19@gmail.com,United States,Paid Search,Mobile,Skincare,4,569,0,0,0,0,1,43,Consideration,0
+HS-10136,Aiden,Robinson,aiden.robinson37@hotmail.com,United States,Social Media,Desktop,Skincare,5,76,2,0,0,0,2,120,Awareness,0
+HS-10137,Grace,Thomas,grace.thomas35@icloud.com,Spain,Social Media,Mobile,Pet Products,5,102,3,1,3,1,1,21,Purchase Intent,0
+HS-10138,Zoey,Jackson,zoey.jackson95@outlook.com,Italy,Email Campaign,Tablet,Pet Products,3,175,1,1,0,0,1,65,Awareness,1
+HS-10139,Mason,Robinson,mason.robinson76@gmail.com,Canada,Email Campaign,Mobile,Food & Beverage,2,10,2,2,0,0,1,173,Awareness,0
+HS-10140,Evelyn,Johnson,evelyn.johnson98@me.com,United Kingdom,Organic Search,Mobile,Supplements,2,453,3,1,0,0,1,121,Consideration,0
+HS-10141,Amelia,Wilson,amelia.wilson24@icloud.com,Canada,Paid Search,Desktop,Home Decor,5,10,3,1,2,0,1,126,Purchase Intent,0
+HS-10142,Oliver,Anderson,oliver.anderson53@outlook.com,Netherlands,Influencer,Desktop,Apparel,4,37,1,1,1,0,3,42,Consideration,0
+HS-10143,Grace,Harris,grace.harris37@protonmail.com,Australia,Email Campaign,Desktop,Home Decor,4,24,3,1,0,0,2,141,Awareness,1
+HS-10144,Olivia,Taylor,olivia.taylor33@outlook.com,Canada,Email Campaign,Desktop,Skincare,1,70,6,3,0,0,1,104,Awareness,0
+HS-10145,Lily,Smith,lily.smith85@me.com,United Kingdom,Email Campaign,Mobile,Pet Products,5,225,1,1,2,1,4,14,Purchase Intent,1
+HS-10146,Logan,Clark,logan.clark97@hotmail.com,Australia,Direct,Mobile,Fitness,7,529,0,0,1,1,1,14,Consideration,0
+HS-10147,Elijah,Jones,elijah.jones37@hotmail.com,France,Organic Search,Desktop,Fitness,6,126,3,2,0,0,1,125,Consideration,1
+HS-10148,Sarah,Clark,sarah.clark31@protonmail.com,France,Email Campaign,Desktop,Supplements,4,201,1,1,1,1,2,4,Consideration,0
+HS-10149,Olivia,Davis,olivia.davis15@hotmail.com,Germany,Paid Search,Mobile,Skincare,1,84,1,0,0,0,1,166,Awareness,0
+HS-10150,Oliver,Moore,oliver.moore66@protonmail.com,United States,Paid Search,Mobile,Apparel,4,93,2,0,1,1,1,124,Consideration,0
+HS-10151,Mason,White,mason.white71@yahoo.com,Canada,Influencer,Desktop,Home Decor,5,188,5,1,3,1,2,154,Purchase Intent,1
+HS-10152,Zoey,Jones,zoey.jones9@outlook.com,Canada,Email Campaign,Desktop,Food & Beverage,5,329,1,1,0,0,3,107,Consideration,0
+HS-10153,Sebastian,Martin,sebastian.martin35@me.com,United Kingdom,Email Campaign,Mobile,Skincare,2,225,1,0,0,0,1,73,Awareness,0
+HS-10154,Lily,Robinson,lily.robinson75@protonmail.com,United States,Social Media,Desktop,Home Decor,8,172,1,1,1,0,2,115,Consideration,0
+HS-10155,Logan,Taylor,logan.taylor71@me.com,Netherlands,Email Campaign,Desktop,Pet Products,7,313,0,0,0,0,2,97,Consideration,0
+HS-10156,Mia,Miller,mia.miller90@yahoo.com,Australia,Paid Search,Desktop,Pet Products,1,31,2,1,0,0,1,99,Awareness,0
+HS-10157,Chloe,Jackson,chloe.jackson6@outlook.com,United Kingdom,Social Media,Mobile,Fitness,10,89,5,2,0,0,3,122,Consideration,0
+HS-10158,Sebastian,Thomas,sebastian.thomas50@protonmail.com,United States,Organic Search,Mobile,Food & Beverage,20,31,0,0,1,0,4,39,Consideration,0
+HS-10159,Liam,Jones,liam.jones65@icloud.com,Spain,Social Media,Desktop,Apparel,2,218,3,2,0,0,1,26,Awareness,0
+HS-10160,Amelia,Brown,amelia.brown68@hotmail.com,United States,Organic Search,Desktop,Skincare,2,127,0,0,0,0,1,37,Awareness,0
+HS-10161,Sarah,Jones,sarah.jones10@hotmail.com,Australia,Paid Search,Mobile,Food & Beverage,7,36,2,0,2,0,3,87,Purchase Intent,0
+HS-10162,Charlotte,Williams,charlotte.williams43@me.com,Canada,Organic Search,Mobile,Fitness,4,77,1,1,2,0,1,98,Consideration,0
+HS-10163,Sarah,Harris,sarah.harris70@gmail.com,United States,Email Campaign,Mobile,Pet Products,3,261,6,1,0,0,4,18,Consideration,0
+HS-10164,Jack,Moore,jack.moore30@protonmail.com,Canada,Direct,Desktop,Skincare,4,67,2,0,2,1,2,26,Consideration,0
+HS-10165,Grace,Brown,grace.brown57@yahoo.com,Germany,Paid Search,Desktop,Fitness,3,38,0,0,0,0,3,77,Awareness,0
+HS-10166,Liam,Taylor,liam.taylor8@outlook.com,United States,Email Campaign,Mobile,Apparel,2,380,4,3,0,0,3,96,Consideration,0
+HS-10167,Mason,Martin,mason.martin53@icloud.com,Canada,Organic Search,Mobile,Fitness,5,10,2,1,0,0,1,47,Awareness,0
+HS-10168,Olivia,Clark,olivia.clark49@icloud.com,Australia,Social Media,Desktop,Fitness,13,42,0,0,2,1,6,150,Purchase Intent,1
+HS-10169,Amelia,Wilson,amelia.wilson59@outlook.com,Canada,Paid Search,Mobile,Fitness,7,271,6,2,3,1,3,120,Purchase Intent,0
+HS-10170,Jack,Thompson,jack.thompson21@gmail.com,United States,Paid Search,Mobile,Home Decor,11,409,1,0,0,0,5,89,Consideration,0
+HS-10171,James,Jackson,james.jackson89@outlook.com,United States,Organic Search,Mobile,Home Decor,2,28,2,0,0,0,1,78,Awareness,0
+HS-10172,Charlotte,Harris,charlotte.harris14@yahoo.com,United States,Paid Search,Desktop,Home Decor,5,15,0,0,1,0,1,148,Consideration,0
+HS-10173,Grace,Moore,grace.moore3@me.com,Canada,Paid Search,Mobile,Fitness,3,97,9,3,0,0,1,102,Consideration,0
+HS-10174,Evelyn,Johnson,evelyn.johnson78@protonmail.com,United Kingdom,Referral,Mobile,Home Decor,4,39,5,2,0,0,1,74,Consideration,0
+HS-10175,Mason,Clark,mason.clark46@yahoo.com,United States,Referral,Mobile,Fitness,10,201,0,0,0,0,5,49,Consideration,0
+HS-10176,Jack,Jones,jack.jones81@gmail.com,United States,Organic Search,Mobile,Fitness,1,62,1,1,0,0,1,166,Awareness,1
+HS-10177,Sebastian,White,sebastian.white5@icloud.com,United Kingdom,Paid Search,Desktop,Apparel,1,41,5,0,0,0,1,34,Awareness,0
+HS-10178,James,Taylor,james.taylor96@hotmail.com,United Kingdom,Referral,Mobile,Supplements,2,168,0,0,0,0,1,52,Awareness,0
+HS-10179,Elijah,Anderson,elijah.anderson68@icloud.com,Australia,Organic Search,Desktop,Apparel,3,315,1,0,0,0,1,43,Consideration,0
+HS-10180,Lily,Harris,lily.harris38@protonmail.com,Spain,Email Campaign,Tablet,Food & Beverage,8,226,0,0,1,1,1,30,Consideration,0
+HS-10181,Olivia,Jones,olivia.jones97@yahoo.com,United Kingdom,Paid Search,Mobile,Food & Beverage,1,31,0,0,0,0,1,174,Awareness,0
+HS-10182,Charlotte,Thompson,charlotte.thompson47@gmail.com,United Kingdom,Organic Search,Mobile,Food & Beverage,5,42,5,3,1,1,1,68,Consideration,0
+HS-10183,Amelia,Anderson,amelia.anderson87@protonmail.com,United States,Paid Search,Desktop,Fitness,5,22,1,1,2,1,5,98,Consideration,0
+HS-10184,Logan,Brown,logan.brown87@yahoo.com,United States,Organic Search,Desktop,Home Decor,3,12,1,1,0,0,1,7,Awareness,0
+HS-10185,Elijah,Taylor,elijah.taylor79@yahoo.com,United States,Social Media,Mobile,Fitness,1,211,2,1,0,0,1,17,Awareness,0
+HS-10186,Amelia,Moore,amelia.moore84@hotmail.com,Germany,Referral,Mobile,Skincare,1,15,0,0,0,0,1,36,Awareness,1
+HS-10187,Liam,Moore,liam.moore64@gmail.com,United States,Referral,Desktop,Skincare,3,136,0,0,0,0,1,61,Awareness,0
+HS-10188,Ava,Thomas,ava.thomas59@outlook.com,Canada,Affiliate,Desktop,Fitness,4,78,4,1,0,0,1,179,Awareness,0
+HS-10189,Lucas,Robinson,lucas.robinson96@protonmail.com,Australia,Email Campaign,Mobile,Supplements,1,97,2,1,0,0,1,107,Awareness,0
+HS-10190,Lily,Harris,lily.harris79@hotmail.com,United States,Direct,Tablet,Apparel,7,322,4,3,1,1,2,95,Purchase Intent,1
+HS-10191,Amelia,Davis,amelia.davis47@gmail.com,United States,Organic Search,Mobile,Fitness,6,835,3,3,0,0,2,95,Consideration,0
+HS-10192,Sarah,Anderson,sarah.anderson8@hotmail.com,United Kingdom,Paid Search,Mobile,Apparel,2,19,1,0,0,0,1,49,Awareness,0
+HS-10193,Daniel,White,daniel.white12@protonmail.com,United States,Referral,Tablet,Supplements,2,10,1,1,0,0,1,165,Awareness,0
+HS-10194,Emma,Johnson,emma.johnson43@yahoo.com,Germany,Paid Search,Mobile,Supplements,10,46,1,0,2,0,1,53,Purchase Intent,1
+HS-10195,Chloe,Thompson,chloe.thompson27@icloud.com,United Kingdom,Paid Search,Mobile,Supplements,1,294,0,0,0,0,1,60,Awareness,0
+HS-10196,Ava,Clark,ava.clark1@outlook.com,Australia,Organic Search,Mobile,Food & Beverage,6,47,1,1,1,0,1,34,Consideration,0
+HS-10197,Sebastian,Garcia,sebastian.garcia15@protonmail.com,United States,Email Campaign,Mobile,Food & Beverage,6,361,1,0,1,1,3,4,Consideration,0
+HS-10198,Sebastian,Davis,sebastian.davis76@outlook.com,Germany,Social Media,Desktop,Skincare,1,397,2,2,0,0,1,45,Consideration,0
+HS-10199,Ava,Jackson,ava.jackson68@gmail.com,France,Paid Search,Desktop,Fitness,4,263,3,0,1,1,1,115,Consideration,0
+HS-10200,Harper,Robinson,harper.robinson14@hotmail.com,Australia,Paid Search,Mobile,Pet Products,2,15,0,0,0,0,2,57,Awareness,0
+HS-10201,Liam,Martin,liam.martin39@hotmail.com,Netherlands,Social Media,Desktop,Fitness,5,165,2,1,2,0,5,16,Purchase Intent,0
+HS-10202,Daniel,Thomas,daniel.thomas55@protonmail.com,United States,Paid Search,Mobile,Skincare,2,234,2,2,0,0,2,126,Awareness,0
+HS-10203,Amelia,Williams,amelia.williams11@outlook.com,United Kingdom,Email Campaign,Desktop,Pet Products,1,224,0,0,0,0,1,38,Awareness,0
+HS-10204,Isabella,Clark,isabella.clark82@icloud.com,United Kingdom,Organic Search,Mobile,Pet Products,2,17,2,2,0,0,2,84,Awareness,0
+HS-10205,Aiden,Martin,aiden.martin38@hotmail.com,United States,Paid Search,Mobile,Pet Products,2,180,5,1,0,0,1,155,Consideration,0
+HS-10206,Sebastian,Brown,sebastian.brown84@protonmail.com,United States,Paid Search,Desktop,Food & Beverage,1,595,1,0,0,0,1,142,Awareness,0
+HS-10207,Sophia,Jackson,sophia.jackson58@yahoo.com,Canada,Social Media,Mobile,Home Decor,1,124,2,1,0,0,1,87,Awareness,0
+HS-10208,Charlotte,Jackson,charlotte.jackson94@gmail.com,Canada,Social Media,Mobile,Apparel,4,10,4,3,1,1,1,171,Consideration,0
+HS-10209,Ava,Harris,ava.harris9@gmail.com,Canada,Influencer,Mobile,Food & Beverage,8,386,0,0,0,0,5,22,Consideration,1
+HS-10210,Noah,Anderson,noah.anderson17@icloud.com,Canada,Social Media,Mobile,Skincare,1,89,0,0,0,0,1,151,Awareness,0
+HS-10211,Elijah,Taylor,elijah.taylor86@gmail.com,France,Social Media,Mobile,Home Decor,1,150,0,0,0,0,1,91,Awareness,0
+HS-10212,Chloe,Jackson,chloe.jackson93@gmail.com,Canada,Organic Search,Tablet,Apparel,9,374,5,5,0,0,2,154,Consideration,0
+HS-10213,Noah,Robinson,noah.robinson65@yahoo.com,United Kingdom,Email Campaign,Mobile,Supplements,1,418,0,0,0,0,1,169,Awareness,0
+HS-10214,Daniel,Brown,daniel.brown45@me.com,United States,Referral,Desktop,Pet Products,6,44,2,1,0,0,1,95,Awareness,0
+HS-10215,Isabella,Robinson,isabella.robinson29@me.com,United Kingdom,Organic Search,Mobile,Home Decor,10,91,3,2,1,0,3,160,Consideration,0
+HS-10216,Sarah,Thompson,sarah.thompson4@icloud.com,United States,Organic Search,Mobile,Fitness,9,33,1,0,1,0,4,69,Consideration,1
+HS-10217,Isabella,Moore,isabella.moore44@outlook.com,Canada,Organic Search,Mobile,Skincare,4,18,4,0,0,0,3,47,Awareness,0
+HS-10218,Evelyn,Thomas,evelyn.thomas9@yahoo.com,Sweden,Organic Search,Mobile,Fitness,9,236,3,0,2,0,2,8,Purchase Intent,1
+HS-10219,Harper,Miller,harper.miller49@hotmail.com,United Kingdom,Social Media,Tablet,Home Decor,6,79,1,0,1,1,1,95,Consideration,0
+HS-10220,Mia,Robinson,mia.robinson77@gmail.com,United Kingdom,Social Media,Desktop,Skincare,10,54,1,0,0,0,3,40,Consideration,1
+HS-10221,Aiden,Johnson,aiden.johnson87@gmail.com,Canada,Influencer,Mobile,Apparel,3,39,5,3,0,0,2,114,Awareness,0
+HS-10222,Oliver,Clark,oliver.clark57@hotmail.com,United States,Organic Search,Mobile,Apparel,3,33,0,0,0,0,1,56,Awareness,0
+HS-10223,Noah,Anderson,noah.anderson56@gmail.com,United States,Email Campaign,Desktop,Apparel,7,47,2,2,1,0,3,152,Consideration,0
+HS-10224,Jack,Moore,jack.moore6@yahoo.com,United States,Paid Search,Mobile,Home Decor,6,200,1,1,1,0,3,15,Consideration,1
+HS-10225,James,Miller,james.miller99@yahoo.com,United Kingdom,Paid Search,Mobile,Food & Beverage,6,11,0,0,1,1,5,84,Consideration,1
+HS-10226,Oliver,Jackson,oliver.jackson23@yahoo.com,United States,Email Campaign,Tablet,Home Decor,2,67,5,3,0,0,1,137,Awareness,0
+HS-10227,Harper,Thompson,harper.thompson86@me.com,France,Organic Search,Desktop,Apparel,6,33,4,2,2,1,2,11,Purchase Intent,1
+HS-10228,Amelia,Williams,amelia.williams41@icloud.com,France,Email Campaign,Desktop,Home Decor,5,179,0,0,1,0,2,164,Consideration,0
+HS-10229,Noah,Thomas,noah.thomas3@outlook.com,United States,Social Media,Tablet,Supplements,1,381,0,0,0,0,1,159,Awareness,0
+HS-10230,Grace,Anderson,grace.anderson12@hotmail.com,United States,Email Campaign,Desktop,Food & Beverage,1,308,0,0,0,0,1,28,Awareness,0
+HS-10231,Evelyn,Thomas,evelyn.thomas68@gmail.com,Australia,Social Media,Mobile,Home Decor,3,10,2,0,0,0,1,80,Awareness,0
+HS-10232,Mason,Taylor,mason.taylor22@gmail.com,Australia,Direct,Mobile,Pet Products,4,931,0,0,0,0,2,163,Consideration,1
+HS-10233,Harper,Miller,harper.miller45@outlook.com,United Kingdom,Email Campaign,Mobile,Fitness,6,220,0,0,0,0,3,166,Awareness,0
+HS-10234,Mason,Brown,mason.brown19@outlook.com,United States,Organic Search,Mobile,Supplements,1,424,1,1,0,0,1,45,Awareness,0
+HS-10235,Chloe,Williams,chloe.williams23@me.com,United States,Paid Search,Mobile,Fitness,3,37,1,1,0,0,1,127,Awareness,0
+HS-10236,Evelyn,Robinson,evelyn.robinson58@protonmail.com,France,Organic Search,Desktop,Pet Products,6,85,1,1,0,0,2,165,Awareness,0
+HS-10237,Aiden,Taylor,aiden.taylor81@outlook.com,Australia,Email Campaign,Mobile,Supplements,1,57,2,0,0,0,1,113,Awareness,0
+HS-10238,Amelia,Moore,amelia.moore36@icloud.com,Sweden,Organic Search,Desktop,Skincare,9,67,1,1,2,1,2,19,Purchase Intent,1
+HS-10239,Amelia,Johnson,amelia.johnson8@outlook.com,United States,Paid Search,Desktop,Food & Beverage,9,210,1,0,1,1,1,166,Consideration,0
+HS-10240,Daniel,Williams,daniel.williams79@icloud.com,United States,Organic Search,Tablet,Pet Products,4,243,3,0,3,1,1,149,Purchase Intent,0
+HS-10241,Sebastian,Johnson,sebastian.johnson58@me.com,Australia,Paid Search,Tablet,Pet Products,3,245,5,4,0,0,2,167,Consideration,1
+HS-10242,Aiden,Harris,aiden.harris65@yahoo.com,United States,Paid Search,Desktop,Skincare,10,181,2,1,2,1,5,88,Purchase Intent,0
+HS-10243,Olivia,Martin,olivia.martin83@yahoo.com,United Kingdom,Direct,Mobile,Skincare,1,41,0,0,0,0,1,64,Awareness,0
+HS-10244,Amelia,Martin,amelia.martin67@icloud.com,Canada,Referral,Desktop,Supplements,6,409,0,0,1,1,3,73,Consideration,0
+HS-10245,Chloe,Taylor,chloe.taylor87@icloud.com,France,Organic Search,Desktop,Skincare,4,42,3,1,3,0,3,166,Purchase Intent,1
+HS-10246,Mia,Brown,mia.brown72@protonmail.com,United States,Email Campaign,Mobile,Home Decor,8,38,0,0,1,1,3,169,Consideration,0
+HS-10247,Aiden,Jones,aiden.jones43@gmail.com,Germany,Organic Search,Mobile,Pet Products,8,76,2,2,0,0,3,170,Consideration,1
+HS-10248,Logan,Moore,logan.moore84@protonmail.com,Canada,Email Campaign,Mobile,Fitness,13,14,2,1,2,1,2,153,Purchase Intent,0
+HS-10249,Olivia,Moore,olivia.moore72@hotmail.com,United States,Organic Search,Desktop,Fitness,6,20,0,0,3,0,4,33,Purchase Intent,0
+HS-10250,Lily,Martin,lily.martin12@protonmail.com,Canada,Social Media,Mobile,Fitness,1,119,3,2,0,0,1,109,Awareness,0
+HS-10251,Emma,Anderson,emma.anderson40@yahoo.com,United Kingdom,Organic Search,Mobile,Supplements,4,156,5,1,0,0,3,88,Consideration,0
+HS-10252,Oliver,Miller,oliver.miller29@yahoo.com,United States,Email Campaign,Mobile,Supplements,5,40,0,0,0,0,1,20,Awareness,0
+HS-10253,Sebastian,Brown,sebastian.brown65@me.com,United Kingdom,Referral,Desktop,Pet Products,7,501,0,0,2,0,4,135,Purchase Intent,1
+HS-10254,Mia,Clark,mia.clark17@icloud.com,United States,Paid Search,Mobile,Home Decor,10,10,1,0,1,1,1,47,Consideration,0
+HS-10255,Chloe,Clark,chloe.clark22@protonmail.com,Netherlands,Organic Search,Desktop,Home Decor,2,211,4,3,0,0,1,12,Consideration,0
+HS-10256,Jack,Davis,jack.davis57@icloud.com,Germany,Direct,Mobile,Apparel,2,12,4,1,0,0,1,115,Awareness,0
+HS-10257,Mason,Moore,mason.moore61@me.com,France,Paid Search,Mobile,Supplements,2,72,0,0,0,0,1,95,Awareness,0
+HS-10258,Evelyn,White,evelyn.white60@me.com,United States,Direct,Mobile,Apparel,1,10,3,0,0,0,1,98,Awareness,0
+HS-10259,Lucas,Garcia,lucas.garcia26@me.com,Australia,Direct,Mobile,Pet Products,2,171,2,1,0,0,1,36,Awareness,0
+HS-10260,Liam,Harris,liam.harris48@icloud.com,United States,Paid Search,Tablet,Skincare,3,128,0,0,0,0,1,133,Awareness,0
+HS-10261,James,Williams,james.williams98@yahoo.com,Canada,Direct,Mobile,Apparel,1,31,1,1,0,0,2,116,Awareness,0
+HS-10262,Ava,Jackson,ava.jackson12@yahoo.com,United Kingdom,Social Media,Mobile,Food & Beverage,10,266,2,2,1,1,3,90,Purchase Intent,0
+HS-10263,Lucas,Johnson,lucas.johnson51@icloud.com,United Kingdom,Paid Search,Mobile,Apparel,3,358,3,1,0,0,1,61,Consideration,0
+HS-10264,Olivia,Anderson,olivia.anderson29@gmail.com,United States,Influencer,Tablet,Apparel,3,69,2,1,0,0,1,26,Awareness,0
+HS-10265,Sarah,Taylor,sarah.taylor19@yahoo.com,United States,Social Media,Mobile,Skincare,6,205,1,1,2,1,2,121,Purchase Intent,0
+HS-10266,Ava,Harris,ava.harris58@icloud.com,France,Social Media,Mobile,Skincare,7,49,0,0,1,0,4,5,Consideration,0
+HS-10267,Lily,Jones,lily.jones71@protonmail.com,United States,Paid Search,Mobile,Pet Products,3,67,1,1,0,0,1,136,Awareness,0
+HS-10268,Chloe,Moore,chloe.moore31@outlook.com,Germany,Paid Search,Mobile,Skincare,6,250,0,0,2,1,3,108,Purchase Intent,0
+HS-10269,Aiden,White,aiden.white9@gmail.com,United States,Social Media,Mobile,Food & Beverage,4,472,3,2,2,0,2,153,Purchase Intent,1
+HS-10270,Sarah,Martin,sarah.martin74@yahoo.com,United Kingdom,Organic Search,Desktop,Fitness,6,19,0,0,2,1,1,110,Consideration,1
+HS-10271,Logan,Davis,logan.davis74@hotmail.com,United States,Organic Search,Mobile,Supplements,9,515,2,1,1,0,4,22,Purchase Intent,1
+HS-10272,Logan,Williams,logan.williams68@icloud.com,Australia,Email Campaign,Desktop,Pet Products,5,189,2,0,1,0,3,130,Consideration,0
+HS-10273,Charlotte,Harris,charlotte.harris6@protonmail.com,United Kingdom,Organic Search,Tablet,Home Decor,5,68,4,0,2,0,2,65,Purchase Intent,0
+HS-10274,Logan,Williams,logan.williams45@yahoo.com,France,Direct,Mobile,Fitness,1,435,3,0,0,0,1,169,Consideration,0
+HS-10275,Chloe,Robinson,chloe.robinson95@me.com,United States,Organic Search,Mobile,Apparel,3,153,1,0,0,0,2,35,Awareness,1
+HS-10276,Elijah,Taylor,elijah.taylor83@yahoo.com,Australia,Email Campaign,Mobile,Food & Beverage,7,301,6,2,3,0,1,119,Purchase Intent,0
+HS-10277,Oliver,Garcia,oliver.garcia18@gmail.com,Canada,Organic Search,Desktop,Fitness,8,186,2,1,1,0,3,118,Consideration,1
+HS-10278,Sophia,Johnson,sophia.johnson26@gmail.com,Canada,Paid Search,Tablet,Apparel,4,621,1,0,0,0,1,80,Consideration,0
+HS-10279,Lily,Thompson,lily.thompson61@outlook.com,United States,Paid Search,Desktop,Skincare,2,18,2,1,0,0,1,166,Awareness,0
+HS-10280,Logan,Johnson,logan.johnson84@outlook.com,United States,Social Media,Desktop,Apparel,11,433,7,2,0,0,5,32,Purchase Intent,0
+HS-10281,Lucas,Thomas,lucas.thomas96@hotmail.com,United States,Paid Search,Desktop,Home Decor,1,190,2,2,0,0,1,87,Awareness,0
+HS-10282,Oliver,Harris,oliver.harris48@me.com,United States,Email Campaign,Tablet,Pet Products,2,682,1,0,0,0,1,69,Consideration,0
+HS-10283,Henry,Jackson,henry.jackson11@hotmail.com,Italy,Social Media,Mobile,Pet Products,3,10,3,2,0,0,1,47,Awareness,0
+HS-10284,Mia,Brown,mia.brown11@outlook.com,United States,Email Campaign,Mobile,Fitness,4,286,3,0,0,0,1,76,Consideration,0
+HS-10285,Aiden,Jackson,aiden.jackson22@protonmail.com,United States,Email Campaign,Mobile,Home Decor,6,10,1,1,2,1,2,11,Consideration,0
+HS-10286,Michael,Anderson,michael.anderson79@hotmail.com,Germany,Social Media,Mobile,Apparel,5,106,0,0,1,0,4,15,Consideration,1
+HS-10287,Sarah,Thomas,sarah.thomas47@icloud.com,Australia,Social Media,Mobile,Food & Beverage,5,179,0,0,1,0,1,41,Consideration,0
+HS-10288,Ava,Clark,ava.clark87@me.com,United States,Paid Search,Tablet,Home Decor,4,60,0,0,1,1,3,18,Consideration,0
+HS-10289,Sarah,Anderson,sarah.anderson47@hotmail.com,Netherlands,Organic Search,Mobile,Pet Products,5,59,2,1,0,0,2,9,Awareness,0
+HS-10290,Jack,White,jack.white48@outlook.com,United States,Referral,Desktop,Home Decor,4,92,3,3,2,0,1,147,Purchase Intent,1
+HS-10291,Logan,Thomas,logan.thomas41@protonmail.com,Germany,Referral,Mobile,Apparel,3,186,2,1,0,0,1,64,Awareness,0
+HS-10292,Emma,Garcia,emma.garcia64@icloud.com,United States,Email Campaign,Mobile,Home Decor,3,370,0,0,0,0,1,144,Consideration,1
+HS-10293,Chloe,Wilson,chloe.wilson91@hotmail.com,Germany,Referral,Tablet,Supplements,5,97,1,1,1,0,1,74,Consideration,0
+HS-10294,Oliver,Miller,oliver.miller16@yahoo.com,Canada,Organic Search,Desktop,Food & Beverage,3,100,1,1,0,0,3,19,Awareness,0
+HS-10295,Zoey,White,zoey.white12@me.com,United States,Referral,Mobile,Fitness,4,121,0,0,0,0,1,82,Awareness,0
+HS-10296,Grace,Williams,grace.williams71@icloud.com,Sweden,Paid Search,Mobile,Apparel,2,141,1,0,0,0,1,77,Awareness,0
+HS-10297,Grace,Garcia,grace.garcia47@icloud.com,United Kingdom,Email Campaign,Mobile,Supplements,4,41,1,0,3,1,1,52,Purchase Intent,0
+HS-10298,Mason,Harris,mason.harris4@outlook.com,United States,Social Media,Mobile,Pet Products,9,200,1,0,1,0,2,120,Consideration,0
+HS-10299,Elijah,Jones,elijah.jones79@gmail.com,United States,Organic Search,Mobile,Skincare,7,129,1,0,0,0,1,80,Awareness,0
+HS-10300,Grace,Harris,grace.harris68@hotmail.com,Australia,Email Campaign,Mobile,Food & Beverage,2,120,1,0,0,0,1,105,Awareness,0
+HS-10301,Olivia,Jones,olivia.jones41@protonmail.com,Canada,Organic Search,Desktop,Skincare,13,69,3,2,2,1,2,175,Purchase Intent,1
+HS-10302,Ava,Thompson,ava.thompson82@icloud.com,Australia,Email Campaign,Desktop,Supplements,3,218,2,2,0,0,1,34,Awareness,0
+HS-10303,Michael,Johnson,michael.johnson16@icloud.com,United States,Paid Search,Mobile,Supplements,3,82,0,0,0,0,1,78,Awareness,0
+HS-10304,Mia,Davis,mia.davis45@icloud.com,United States,Organic Search,Desktop,Apparel,3,333,6,3,0,0,1,21,Consideration,0
+HS-10305,Sarah,Thompson,sarah.thompson36@yahoo.com,Germany,Email Campaign,Mobile,Fitness,1,92,3,0,0,0,1,78,Awareness,0
+HS-10306,Olivia,Martin,olivia.martin83@yahoo.com,Spain,Referral,Mobile,Pet Products,8,315,1,0,1,0,4,40,Consideration,1
+HS-10307,Aiden,Clark,aiden.clark44@me.com,United States,Influencer,Mobile,Pet Products,3,270,1,0,0,0,2,11,Awareness,0
+HS-10308,Emma,Williams,emma.williams6@protonmail.com,United Kingdom,Email Campaign,Mobile,Food & Beverage,3,128,1,0,0,0,2,148,Awareness,0
+HS-10309,Sophia,Robinson,sophia.robinson54@icloud.com,United States,Organic Search,Desktop,Fitness,5,186,7,3,0,0,4,8,Consideration,0
+HS-10310,Sarah,Thompson,sarah.thompson38@protonmail.com,Sweden,Email Campaign,Mobile,Apparel,1,79,3,3,0,0,1,124,Awareness,0
+HS-10311,Sebastian,Thomas,sebastian.thomas39@hotmail.com,United States,Email Campaign,Desktop,Skincare,7,96,10,6,1,0,3,41,Purchase Intent,1
+HS-10312,Oliver,White,oliver.white27@outlook.com,United States,Referral,Mobile,Pet Products,5,54,0,0,2,1,1,82,Consideration,0
+HS-10313,Daniel,Anderson,daniel.anderson52@yahoo.com,Australia,Influencer,Desktop,Food & Beverage,5,230,3,0,1,1,3,144,Consideration,1
+HS-10314,Mason,White,mason.white16@outlook.com,Netherlands,Organic Search,Desktop,Home Decor,3,300,1,1,0,0,3,64,Consideration,1
+HS-10315,Liam,Moore,liam.moore50@me.com,Spain,Email Campaign,Tablet,Pet Products,1,161,1,0,0,0,1,108,Awareness,0
+HS-10316,Daniel,Garcia,daniel.garcia42@icloud.com,Spain,Paid Search,Mobile,Fitness,5,45,2,0,0,0,5,81,Awareness,0
+HS-10317,Ethan,Harris,ethan.harris66@hotmail.com,Germany,Referral,Desktop,Home Decor,2,46,1,0,0,0,1,79,Awareness,0
+HS-10318,Olivia,Thomas,olivia.thomas65@hotmail.com,France,Paid Search,Desktop,Supplements,1,51,3,2,0,0,1,56,Awareness,0
+HS-10319,Liam,Johnson,liam.johnson37@hotmail.com,United Kingdom,Organic Search,Desktop,Pet Products,2,10,2,2,0,0,1,168,Awareness,0
+HS-10320,James,Thompson,james.thompson2@me.com,United States,Organic Search,Desktop,Skincare,4,14,0,0,3,1,1,68,Purchase Intent,0
+HS-10321,Chloe,Thomas,chloe.thomas47@gmail.com,Canada,Direct,Tablet,Home Decor,2,38,1,0,0,0,2,14,Awareness,0
+HS-10322,Sophia,Anderson,sophia.anderson71@outlook.com,United States,Paid Search,Tablet,Skincare,7,366,3,1,1,1,2,116,Purchase Intent,0
+HS-10323,Isabella,Clark,isabella.clark88@icloud.com,United Kingdom,Social Media,Mobile,Skincare,4,197,4,2,2,1,3,25,Purchase Intent,1
+HS-10324,Sebastian,Taylor,sebastian.taylor72@outlook.com,United Kingdom,Direct,Desktop,Food & Beverage,5,69,2,1,2,1,3,155,Purchase Intent,1
+HS-10325,Harper,Johnson,harper.johnson6@gmail.com,United States,Organic Search,Mobile,Supplements,3,145,3,2,0,0,1,86,Awareness,0
+HS-10326,Harper,White,harper.white20@icloud.com,United States,Paid Search,Mobile,Pet Products,9,110,1,1,3,1,1,157,Purchase Intent,1
+HS-10327,Charlotte,Clark,charlotte.clark95@me.com,Australia,Referral,Desktop,Apparel,1,266,2,0,0,0,1,152,Awareness,0
+HS-10328,Lily,Martin,lily.martin69@hotmail.com,United States,Influencer,Desktop,Fitness,1,149,0,0,0,0,1,145,Awareness,0
+HS-10329,Lily,Smith,lily.smith48@outlook.com,United States,Social Media,Desktop,Fitness,3,146,0,0,0,0,2,29,Awareness,0
+HS-10330,Evelyn,Moore,evelyn.moore93@me.com,Italy,Paid Search,Mobile,Fitness,6,367,0,0,1,0,3,153,Consideration,0
+HS-10331,Sarah,Robinson,sarah.robinson74@yahoo.com,United States,Social Media,Mobile,Fitness,11,18,0,0,0,0,5,14,Awareness,0
+HS-10332,Ethan,Martin,ethan.martin81@protonmail.com,United States,Email Campaign,Mobile,Pet Products,4,665,1,0,0,0,2,98,Consideration,1
+HS-10333,Jack,Davis,jack.davis5@icloud.com,United States,Social Media,Tablet,Fitness,7,107,0,0,3,1,2,5,Purchase Intent,1
+HS-10334,Lucas,Jones,lucas.jones53@protonmail.com,United States,Social Media,Mobile,Supplements,5,35,2,1,1,1,2,157,Consideration,0
+HS-10335,Daniel,Johnson,daniel.johnson91@yahoo.com,United States,Email Campaign,Mobile,Pet Products,4,29,5,3,0,0,1,54,Consideration,0
+HS-10336,Jack,Harris,jack.harris68@hotmail.com,United States,Organic Search,Mobile,Apparel,1,343,3,1,0,0,1,45,Consideration,0
+HS-10337,Elijah,Taylor,elijah.taylor70@outlook.com,United States,Direct,Desktop,Fitness,4,188,1,0,1,0,1,175,Consideration,0
+HS-10338,Grace,Wilson,grace.wilson79@hotmail.com,Sweden,Social Media,Mobile,Supplements,4,259,2,2,1,0,1,72,Consideration,0
+HS-10339,Mason,Moore,mason.moore99@outlook.com,Germany,Paid Search,Mobile,Fitness,9,39,1,1,1,1,3,126,Consideration,0
+HS-10340,Logan,Thompson,logan.thompson93@outlook.com,United States,Social Media,Tablet,Apparel,3,528,1,1,0,0,2,32,Consideration,0
+HS-10341,Elijah,Thomas,elijah.thomas51@me.com,United States,Social Media,Mobile,Apparel,3,49,0,0,0,0,1,38,Awareness,0
+HS-10342,James,Williams,james.williams45@hotmail.com,United States,Social Media,Desktop,Fitness,7,747,0,0,1,1,4,123,Consideration,0
+HS-10343,Lily,Thompson,lily.thompson35@icloud.com,United Kingdom,Social Media,Desktop,Fitness,2,235,6,1,0,0,1,70,Consideration,1
+HS-10344,Aiden,Robinson,aiden.robinson31@yahoo.com,Netherlands,Direct,Tablet,Skincare,7,10,1,0,1,0,1,136,Consideration,0
+HS-10345,Mason,Johnson,mason.johnson13@hotmail.com,United Kingdom,Organic Search,Desktop,Apparel,5,191,2,2,2,0,1,26,Purchase Intent,0
+HS-10346,Ava,Smith,ava.smith71@yahoo.com,United States,Social Media,Desktop,Home Decor,1,50,4,2,0,0,2,168,Awareness,0
+HS-10347,Zoey,Harris,zoey.harris62@protonmail.com,Australia,Social Media,Tablet,Supplements,2,58,1,1,0,0,1,74,Awareness,0
+HS-10348,Sarah,Johnson,sarah.johnson99@gmail.com,United Kingdom,Email Campaign,Desktop,Fitness,11,590,4,2,2,0,4,137,Purchase Intent,0
+HS-10349,Daniel,Johnson,daniel.johnson23@hotmail.com,France,Social Media,Mobile,Food & Beverage,3,862,0,0,0,0,1,46,Consideration,0
+HS-10350,Liam,Thomas,liam.thomas64@yahoo.com,United Kingdom,Referral,Desktop,Fitness,1,119,3,2,0,0,2,75,Awareness,0
+HS-10351,Emma,Moore,emma.moore73@icloud.com,United States,Social Media,Mobile,Skincare,2,55,0,0,0,0,1,86,Awareness,0
+HS-10352,Sarah,Thompson,sarah.thompson68@hotmail.com,Sweden,Direct,Tablet,Supplements,5,10,0,0,1,0,3,120,Consideration,0
+HS-10353,Sebastian,Brown,sebastian.brown43@yahoo.com,United Kingdom,Referral,Tablet,Fitness,3,301,1,1,0,0,1,118,Consideration,0
+HS-10354,Grace,Garcia,grace.garcia2@protonmail.com,Canada,Organic Search,Mobile,Apparel,2,295,4,4,0,0,1,76,Consideration,0
+HS-10355,Chloe,Miller,chloe.miller23@icloud.com,United Kingdom,Direct,Mobile,Food & Beverage,2,175,1,0,0,0,3,164,Awareness,0
+HS-10356,Lily,Jackson,lily.jackson66@outlook.com,United States,Social Media,Mobile,Skincare,1,101,1,1,0,0,1,103,Awareness,0
+HS-10357,Ethan,Jones,ethan.jones62@outlook.com,Germany,Organic Search,Tablet,Supplements,1,817,3,1,0,0,1,2,Consideration,0
+HS-10358,Mason,White,mason.white97@outlook.com,Australia,Organic Search,Mobile,Apparel,7,56,2,1,1,1,2,147,Consideration,1
+HS-10359,Sarah,Anderson,sarah.anderson89@yahoo.com,United Kingdom,Email Campaign,Tablet,Skincare,5,374,2,1,1,0,2,120,Consideration,0
+HS-10360,Charlotte,Martin,charlotte.martin91@me.com,Netherlands,Email Campaign,Desktop,Apparel,3,16,0,0,0,0,2,177,Awareness,0
+HS-10361,Michael,Moore,michael.moore48@icloud.com,United States,Affiliate,Mobile,Supplements,14,58,0,0,2,1,3,35,Purchase Intent,1
+HS-10362,Amelia,Clark,amelia.clark48@hotmail.com,United Kingdom,Paid Search,Mobile,Fitness,6,16,0,0,1,1,2,121,Consideration,0
+HS-10363,Sebastian,Miller,sebastian.miller98@yahoo.com,United States,Paid Search,Desktop,Fitness,1,10,2,0,0,0,1,153,Awareness,0
+HS-10364,Olivia,Martin,olivia.martin58@icloud.com,United States,Organic Search,Desktop,Fitness,10,45,0,0,3,1,4,145,Purchase Intent,1
+HS-10365,Lily,Thompson,lily.thompson65@yahoo.com,Canada,Paid Search,Desktop,Pet Products,1,369,1,1,0,0,1,138,Awareness,0
+HS-10366,Mia,Martin,mia.martin57@gmail.com,United Kingdom,Email Campaign,Mobile,Fitness,3,355,0,0,0,0,1,53,Awareness,0
+HS-10367,Oliver,Williams,oliver.williams66@hotmail.com,Canada,Social Media,Desktop,Food & Beverage,6,169,1,1,0,0,2,15,Awareness,0
+HS-10368,Harper,Jackson,harper.jackson59@icloud.com,Australia,Paid Search,Desktop,Skincare,4,330,5,2,4,0,1,173,Purchase Intent,0
+HS-10369,Henry,Smith,henry.smith51@outlook.com,United States,Email Campaign,Mobile,Food & Beverage,6,135,3,1,2,1,1,56,Purchase Intent,0
+HS-10370,Liam,Jackson,liam.jackson45@protonmail.com,Germany,Organic Search,Mobile,Skincare,1,33,4,0,0,0,1,139,Awareness,0
+HS-10371,Michael,Williams,michael.williams61@gmail.com,United Kingdom,Email Campaign,Mobile,Apparel,6,10,4,2,1,1,1,35,Consideration,0
+HS-10372,Henry,Jackson,henry.jackson48@hotmail.com,United States,Direct,Mobile,Home Decor,1,245,1,1,0,0,1,97,Awareness,0
+HS-10373,Jack,Thompson,jack.thompson18@protonmail.com,Canada,Direct,Mobile,Food & Beverage,6,71,1,1,1,1,1,46,Consideration,0
+HS-10374,Charlotte,Martin,charlotte.martin17@protonmail.com,United Kingdom,Organic Search,Mobile,Supplements,1,13,4,2,0,0,1,1,Awareness,0
+HS-10375,James,White,james.white87@protonmail.com,United States,Paid Search,Desktop,Pet Products,10,10,1,1,2,1,3,98,Purchase Intent,0
+HS-10376,Mason,White,mason.white45@yahoo.com,Netherlands,Paid Search,Desktop,Apparel,9,10,2,0,1,1,2,29,Consideration,1
+HS-10377,Jack,Jackson,jack.jackson79@me.com,Sweden,Paid Search,Tablet,Skincare,1,248,2,0,0,0,1,62,Awareness,0
+HS-10378,Noah,Clark,noah.clark5@hotmail.com,Canada,Direct,Mobile,Pet Products,1,166,2,2,0,0,1,173,Awareness,0
+HS-10379,Liam,Davis,liam.davis95@gmail.com,Canada,Organic Search,Desktop,Home Decor,2,54,4,1,0,0,1,113,Awareness,0
+HS-10380,Sophia,Johnson,sophia.johnson18@icloud.com,Australia,Social Media,Desktop,Apparel,1,10,2,2,0,0,1,60,Awareness,0
+HS-10381,Henry,Robinson,henry.robinson41@icloud.com,Sweden,Social Media,Mobile,Pet Products,1,156,0,0,0,0,1,173,Awareness,0
+HS-10382,Mason,Moore,mason.moore19@protonmail.com,Sweden,Organic Search,Mobile,Pet Products,1,772,2,0,0,0,1,57,Consideration,0
+HS-10383,Isabella,Johnson,isabella.johnson72@icloud.com,United States,Organic Search,Mobile,Fitness,5,86,5,2,0,0,1,45,Consideration,0
+HS-10384,Lucas,Thompson,lucas.thompson64@gmail.com,United Kingdom,Social Media,Desktop,Apparel,3,112,1,0,0,0,1,165,Awareness,0
+HS-10385,Sebastian,Martin,sebastian.martin41@protonmail.com,Australia,Referral,Mobile,Home Decor,5,39,0,0,0,0,4,105,Awareness,0
+HS-10386,Charlotte,Garcia,charlotte.garcia97@icloud.com,United States,Email Campaign,Mobile,Home Decor,3,311,1,1,0,0,1,62,Consideration,0
+HS-10387,James,Jones,james.jones60@gmail.com,United Kingdom,Referral,Desktop,Pet Products,2,44,3,1,0,0,1,106,Awareness,0
+HS-10388,Elijah,Martin,elijah.martin18@hotmail.com,United Kingdom,Organic Search,Mobile,Supplements,2,95,3,2,0,0,1,66,Awareness,0
+HS-10389,Sarah,Williams,sarah.williams58@me.com,Germany,Email Campaign,Desktop,Apparel,6,184,2,2,0,0,1,24,Consideration,0
+HS-10390,Lily,Miller,lily.miller7@outlook.com,Netherlands,Social Media,Desktop,Home Decor,1,379,1,0,0,0,1,173,Awareness,0
+HS-10391,Liam,Williams,liam.williams25@me.com,United Kingdom,Direct,Tablet,Food & Beverage,3,458,1,1,0,0,1,151,Consideration,0
+HS-10392,Elijah,Miller,elijah.miller62@yahoo.com,United Kingdom,Referral,Desktop,Food & Beverage,6,57,0,0,2,0,1,78,Consideration,0
+HS-10393,Emma,Miller,emma.miller25@protonmail.com,Sweden,Social Media,Mobile,Skincare,1,10,0,0,0,0,1,123,Awareness,0
+HS-10394,Grace,Clark,grace.clark91@yahoo.com,Canada,Social Media,Desktop,Home Decor,11,20,4,0,2,0,3,142,Purchase Intent,1
+HS-10395,James,Thomas,james.thomas60@icloud.com,France,Organic Search,Mobile,Fitness,6,144,0,0,0,0,2,92,Awareness,0
+HS-10396,Logan,Martin,logan.martin64@hotmail.com,Canada,Paid Search,Mobile,Skincare,8,43,2,2,2,0,5,121,Purchase Intent,0
+HS-10397,Mia,Miller,mia.miller48@outlook.com,United States,Paid Search,Desktop,Home Decor,2,290,1,1,0,0,1,12,Awareness,0
+HS-10398,Mason,Jones,mason.jones3@outlook.com,Spain,Email Campaign,Mobile,Pet Products,4,178,0,0,3,0,1,149,Purchase Intent,0
+HS-10399,James,Jones,james.jones26@outlook.com,Germany,Social Media,Tablet,Supplements,1,90,0,0,0,0,1,98,Awareness,0
+HS-10400,Mason,Harris,mason.harris71@protonmail.com,United States,Influencer,Mobile,Fitness,5,515,1,1,3,1,1,126,Purchase Intent,0
+HS-10401,Sarah,Harris,sarah.harris59@yahoo.com,United Kingdom,Social Media,Mobile,Fitness,3,304,1,0,0,0,1,91,Consideration,1
+HS-10402,Henry,Thompson,henry.thompson63@yahoo.com,United States,Organic Search,Mobile,Pet Products,10,85,2,1,3,0,3,16,Purchase Intent,1
+HS-10403,Lily,Williams,lily.williams86@gmail.com,United States,Paid Search,Mobile,Food & Beverage,1,146,1,1,0,0,1,2,Awareness,0
+HS-10404,Lily,Davis,lily.davis9@protonmail.com,United States,Direct,Mobile,Supplements,1,24,3,1,0,0,1,3,Awareness,0
+HS-10405,Amelia,Anderson,amelia.anderson8@icloud.com,Germany,Social Media,Mobile,Fitness,16,95,5,2,1,0,6,158,Purchase Intent,0
+HS-10406,Jack,Harris,jack.harris3@gmail.com,Australia,Organic Search,Desktop,Pet Products,2,214,1,1,0,0,1,142,Awareness,0
+HS-10407,Emma,Martin,emma.martin93@outlook.com,United Kingdom,Paid Search,Mobile,Pet Products,6,13,0,0,2,0,3,5,Consideration,0
+HS-10408,Grace,Jackson,grace.jackson23@gmail.com,Germany,Referral,Mobile,Skincare,1,40,1,0,0,0,1,135,Awareness,0
+HS-10409,Sophia,Clark,sophia.clark68@outlook.com,Canada,Paid Search,Mobile,Food & Beverage,3,214,1,1,0,0,2,91,Awareness,0
+HS-10410,Charlotte,Williams,charlotte.williams48@hotmail.com,Canada,Referral,Mobile,Home Decor,2,111,3,2,0,0,1,145,Awareness,0
+HS-10411,Grace,Davis,grace.davis39@protonmail.com,United Kingdom,Email Campaign,Desktop,Food & Beverage,5,10,1,1,2,0,3,168,Consideration,0
+HS-10412,Sarah,Johnson,sarah.johnson12@hotmail.com,United States,Paid Search,Mobile,Home Decor,2,46,0,0,0,0,1,97,Awareness,0
+HS-10413,Liam,Smith,liam.smith90@yahoo.com,United Kingdom,Affiliate,Mobile,Skincare,15,42,1,1,0,0,4,128,Consideration,0
+HS-10414,Sarah,Taylor,sarah.taylor73@me.com,Canada,Paid Search,Mobile,Skincare,2,766,1,1,0,0,1,136,Consideration,0
+HS-10415,Mason,Miller,mason.miller89@icloud.com,United Kingdom,Organic Search,Desktop,Home Decor,2,96,2,1,0,0,1,70,Awareness,1
+HS-10416,Olivia,Wilson,olivia.wilson70@icloud.com,Australia,Paid Search,Tablet,Fitness,3,589,1,1,0,0,1,9,Consideration,1
+HS-10417,Daniel,Taylor,daniel.taylor3@yahoo.com,United States,Organic Search,Mobile,Pet Products,5,563,2,2,0,0,2,37,Consideration,0
+HS-10418,Grace,Thomas,grace.thomas10@outlook.com,Spain,Affiliate,Desktop,Supplements,5,237,3,1,3,0,3,146,Purchase Intent,0
+HS-10419,Charlotte,Thompson,charlotte.thompson43@hotmail.com,United Kingdom,Organic Search,Mobile,Food & Beverage,4,432,1,0,2,0,2,177,Purchase Intent,0
+HS-10420,Harper,Anderson,harper.anderson7@gmail.com,Australia,Referral,Desktop,Home Decor,4,442,2,1,2,1,1,20,Purchase Intent,1
+HS-10421,Chloe,Clark,chloe.clark77@hotmail.com,Netherlands,Email Campaign,Desktop,Food & Beverage,4,89,1,1,0,0,1,84,Awareness,1
+HS-10422,Isabella,White,isabella.white63@yahoo.com,United States,Email Campaign,Desktop,Apparel,4,199,4,1,2,0,1,97,Purchase Intent,1
+HS-10423,Jack,Robinson,jack.robinson85@hotmail.com,United Kingdom,Paid Search,Desktop,Skincare,5,47,0,0,1,0,2,76,Consideration,0
+HS-10424,Grace,Williams,grace.williams11@outlook.com,Australia,Organic Search,Mobile,Supplements,2,109,4,2,0,0,1,98,Awareness,0
+HS-10425,Sarah,Jones,sarah.jones95@hotmail.com,Australia,Organic Search,Mobile,Apparel,9,10,8,2,0,0,3,93,Consideration,1
+HS-10426,Emma,Moore,emma.moore57@outlook.com,Germany,Organic Search,Desktop,Food & Beverage,2,45,0,0,0,0,1,70,Awareness,0
+HS-10427,Olivia,Garcia,olivia.garcia56@hotmail.com,Spain,Social Media,Mobile,Pet Products,3,54,5,4,0,0,2,143,Awareness,0
+HS-10428,Noah,Smith,noah.smith12@outlook.com,Netherlands,Social Media,Mobile,Pet Products,5,79,0,0,1,1,2,154,Consideration,0
+HS-10429,Daniel,Thomas,daniel.thomas2@outlook.com,United States,Social Media,Desktop,Home Decor,1,130,0,0,0,0,1,100,Awareness,0
+HS-10430,Henry,Thompson,henry.thompson32@icloud.com,United States,Paid Search,Mobile,Pet Products,3,121,3,0,0,0,1,44,Awareness,0
+HS-10431,Ethan,Jones,ethan.jones35@outlook.com,United States,Social Media,Mobile,Apparel,4,27,1,1,2,1,1,17,Consideration,1
+HS-10432,Isabella,Jackson,isabella.jackson39@hotmail.com,Canada,Direct,Mobile,Food & Beverage,5,116,3,2,0,0,1,20,Consideration,0
+HS-10433,Mason,Harris,mason.harris77@icloud.com,United States,Paid Search,Desktop,Supplements,8,13,1,0,1,1,4,35,Consideration,0
+HS-10434,Charlotte,Taylor,charlotte.taylor80@hotmail.com,United Kingdom,Social Media,Tablet,Food & Beverage,4,237,0,0,1,0,1,113,Consideration,0
+HS-10435,Lily,Clark,lily.clark18@outlook.com,Australia,Social Media,Mobile,Apparel,7,213,4,3,0,0,1,155,Consideration,0
+HS-10436,Sophia,Harris,sophia.harris41@yahoo.com,United States,Paid Search,Mobile,Home Decor,1,69,2,0,0,0,2,82,Awareness,0
+HS-10437,Grace,Harris,grace.harris74@me.com,United States,Organic Search,Mobile,Supplements,12,270,1,1,1,1,2,72,Purchase Intent,0
+HS-10438,Charlotte,Anderson,charlotte.anderson15@icloud.com,Canada,Referral,Mobile,Supplements,4,46,1,1,1,0,1,140,Consideration,1
+HS-10439,Chloe,Thompson,chloe.thompson4@protonmail.com,United States,Direct,Tablet,Home Decor,4,57,0,0,1,0,1,54,Consideration,0
+HS-10440,James,Williams,james.williams53@protonmail.com,United Kingdom,Social Media,Mobile,Home Decor,5,163,1,1,2,1,2,78,Purchase Intent,1
+HS-10441,Jack,Jones,jack.jones92@hotmail.com,Canada,Social Media,Mobile,Food & Beverage,5,74,0,0,0,0,4,97,Awareness,0
+HS-10442,Aiden,Harris,aiden.harris75@hotmail.com,Canada,Paid Search,Mobile,Pet Products,4,10,1,1,1,1,2,178,Consideration,0
+HS-10443,Liam,Anderson,liam.anderson90@me.com,United Kingdom,Paid Search,Desktop,Pet Products,6,228,0,0,1,0,1,22,Consideration,1
+HS-10444,Mason,Anderson,mason.anderson22@protonmail.com,United States,Social Media,Tablet,Pet Products,7,44,2,1,0,0,2,12,Awareness,0
+HS-10445,Sarah,Thomas,sarah.thomas97@outlook.com,United Kingdom,Social Media,Mobile,Food & Beverage,7,71,0,0,1,1,1,3,Consideration,1
+HS-10446,Mason,Martin,mason.martin96@icloud.com,United Kingdom,Email Campaign,Mobile,Pet Products,1,496,3,0,0,0,1,149,Consideration,0
+HS-10447,Mason,White,mason.white48@hotmail.com,Australia,Influencer,Mobile,Home Decor,1,116,5,4,0,0,1,174,Awareness,0
+HS-10448,Harper,Jones,harper.jones45@gmail.com,Canada,Email Campaign,Tablet,Home Decor,6,118,1,1,1,1,2,107,Consideration,0
+HS-10449,Olivia,Brown,olivia.brown94@yahoo.com,United Kingdom,Social Media,Mobile,Apparel,14,56,0,0,1,1,4,117,Consideration,0
+HS-10450,Harper,Harris,harper.harris45@hotmail.com,United Kingdom,Paid Search,Mobile,Skincare,3,553,6,2,0,0,1,113,Consideration,0
+HS-10451,Amelia,Taylor,amelia.taylor9@outlook.com,United Kingdom,Email Campaign,Desktop,Skincare,4,71,1,1,1,0,1,30,Consideration,1
+HS-10452,Mia,Brown,mia.brown87@me.com,Sweden,Paid Search,Desktop,Supplements,5,82,8,1,2,0,1,63,Purchase Intent,1
+HS-10453,Elijah,Garcia,elijah.garcia43@icloud.com,Germany,Paid Search,Mobile,Home Decor,4,180,0,0,1,0,1,60,Consideration,0
+HS-10454,Sarah,Garcia,sarah.garcia24@protonmail.com,Australia,Paid Search,Mobile,Fitness,1,14,2,1,0,0,1,111,Awareness,0
+HS-10455,Henry,Clark,henry.clark26@hotmail.com,United States,Social Media,Mobile,Pet Products,7,122,0,0,2,1,1,2,Purchase Intent,0
+HS-10456,Sophia,Wilson,sophia.wilson97@protonmail.com,United States,Paid Search,Desktop,Food & Beverage,9,36,2,1,1,0,3,148,Consideration,1
+HS-10457,Daniel,Thompson,daniel.thompson24@outlook.com,United Kingdom,Email Campaign,Mobile,Apparel,1,1161,2,2,0,0,1,51,Consideration,0
+HS-10458,Isabella,Harris,isabella.harris68@protonmail.com,United States,Referral,Desktop,Apparel,6,126,3,3,0,0,2,153,Consideration,0
+HS-10459,Charlotte,Robinson,charlotte.robinson15@outlook.com,France,Paid Search,Mobile,Apparel,6,143,0,0,1,0,1,159,Consideration,1
+HS-10460,Jack,Moore,jack.moore79@icloud.com,Australia,Paid Search,Desktop,Skincare,1,47,0,0,0,0,1,173,Awareness,0
+HS-10461,Noah,Davis,noah.davis40@gmail.com,United Kingdom,Organic Search,Desktop,Supplements,8,334,3,1,2,1,1,37,Purchase Intent,1
+HS-10462,Lucas,Clark,lucas.clark18@icloud.com,Australia,Organic Search,Mobile,Home Decor,2,634,0,0,0,0,1,109,Awareness,0
+HS-10463,Sarah,Thompson,sarah.thompson89@protonmail.com,United States,Referral,Mobile,Supplements,11,80,7,2,1,0,3,126,Purchase Intent,1
+HS-10464,Ethan,Taylor,ethan.taylor58@icloud.com,United States,Organic Search,Mobile,Skincare,1,35,2,1,0,0,1,92,Awareness,0
+HS-10465,Oliver,Jones,oliver.jones25@me.com,Sweden,Paid Search,Mobile,Home Decor,13,31,6,2,1,0,5,130,Purchase Intent,0
+HS-10466,Lucas,Harris,lucas.harris54@protonmail.com,Italy,Influencer,Mobile,Food & Beverage,5,76,1,0,0,0,1,114,Awareness,0
+HS-10467,Olivia,Robinson,olivia.robinson4@me.com,United Kingdom,Influencer,Mobile,Food & Beverage,8,74,4,0,0,0,3,57,Consideration,0
+HS-10468,Isabella,Davis,isabella.davis69@outlook.com,United States,Organic Search,Mobile,Supplements,2,93,2,2,0,0,1,118,Awareness,0
+HS-10469,Chloe,Harris,chloe.harris71@icloud.com,United States,Paid Search,Mobile,Skincare,1,266,0,0,0,0,1,147,Awareness,0
+HS-10470,Chloe,Thompson,chloe.thompson47@icloud.com,United Kingdom,Organic Search,Desktop,Food & Beverage,1,730,4,0,0,0,1,11,Consideration,0
+HS-10471,Amelia,Thompson,amelia.thompson28@hotmail.com,Australia,Paid Search,Mobile,Skincare,5,39,0,0,0,0,2,168,Awareness,0
+HS-10472,James,Johnson,james.johnson58@outlook.com,United States,Paid Search,Desktop,Apparel,2,51,7,2,0,0,1,23,Consideration,0
+HS-10473,Noah,Davis,noah.davis27@me.com,United States,Email Campaign,Mobile,Fitness,7,127,1,0,2,0,2,90,Purchase Intent,0
+HS-10474,Aiden,Jackson,aiden.jackson22@icloud.com,United States,Paid Search,Desktop,Supplements,5,298,3,0,0,0,1,53,Consideration,0
+HS-10475,Sebastian,Johnson,sebastian.johnson73@outlook.com,Canada,Organic Search,Desktop,Pet Products,2,33,1,1,0,0,1,72,Awareness,0
+HS-10476,Ethan,Taylor,ethan.taylor91@outlook.com,Spain,Referral,Mobile,Apparel,6,67,0,0,2,0,2,132,Consideration,0
+HS-10477,Jack,Brown,jack.brown18@me.com,Germany,Paid Search,Mobile,Food & Beverage,3,50,3,3,0,0,2,106,Awareness,0
+HS-10478,Isabella,Jones,isabella.jones90@me.com,Canada,Email Campaign,Tablet,Supplements,7,81,2,2,0,0,2,64,Consideration,1
+HS-10479,Mia,Davis,mia.davis98@me.com,United States,Social Media,Mobile,Fitness,6,202,1,1,4,1,1,37,Purchase Intent,0
+HS-10480,Isabella,Jackson,isabella.jackson49@hotmail.com,Germany,Paid Search,Desktop,Skincare,6,122,3,1,2,0,2,24,Purchase Intent,1
+HS-10481,Henry,Wilson,henry.wilson89@outlook.com,United States,Direct,Mobile,Home Decor,8,186,0,0,2,0,1,84,Purchase Intent,0
+HS-10482,Daniel,Williams,daniel.williams94@hotmail.com,Canada,Paid Search,Mobile,Fitness,2,100,3,1,0,0,1,171,Awareness,0
+HS-10483,Daniel,Williams,daniel.williams69@hotmail.com,Canada,Organic Search,Mobile,Supplements,9,227,2,0,2,0,2,55,Purchase Intent,1
+HS-10484,Mia,Moore,mia.moore44@icloud.com,United States,Paid Search,Mobile,Pet Products,1,33,2,1,0,0,1,34,Awareness,0
+HS-10485,Oliver,Taylor,oliver.taylor88@me.com,Sweden,Organic Search,Mobile,Skincare,4,105,3,1,0,0,1,12,Awareness,0
+HS-10486,Sebastian,White,sebastian.white3@gmail.com,United Kingdom,Email Campaign,Desktop,Food & Beverage,1,128,3,0,0,0,1,41,Awareness,0
+HS-10487,Emma,Jackson,emma.jackson26@protonmail.com,Australia,Email Campaign,Desktop,Supplements,6,26,2,1,0,0,4,167,Awareness,0
+HS-10488,Daniel,Wilson,daniel.wilson12@protonmail.com,Canada,Paid Search,Tablet,Apparel,1,304,3,2,0,0,2,65,Consideration,1
+HS-10489,Jack,Garcia,jack.garcia7@hotmail.com,United States,Paid Search,Mobile,Fitness,7,72,0,0,1,1,1,180,Consideration,0
+HS-10490,Lucas,Williams,lucas.williams91@gmail.com,United States,Organic Search,Tablet,Skincare,1,754,4,2,0,0,1,55,Consideration,0
+HS-10491,Ava,Robinson,ava.robinson29@icloud.com,Sweden,Organic Search,Mobile,Fitness,5,421,2,2,1,1,1,3,Consideration,0
+HS-10492,Lily,Brown,lily.brown55@protonmail.com,United States,Social Media,Mobile,Supplements,9,105,2,1,1,1,1,59,Consideration,0
+HS-10493,Henry,Brown,henry.brown14@outlook.com,Canada,Email Campaign,Mobile,Apparel,1,337,3,0,0,0,1,77,Consideration,1
+HS-10494,Chloe,Jones,chloe.jones83@protonmail.com,Italy,Paid Search,Desktop,Supplements,1,54,1,0,0,0,1,18,Awareness,0
+HS-10495,Emma,Clark,emma.clark84@yahoo.com,United States,Social Media,Mobile,Home Decor,7,176,0,0,0,0,3,90,Awareness,0
+HS-10496,Sarah,Jones,sarah.jones53@icloud.com,United Kingdom,Direct,Mobile,Fitness,8,46,5,4,0,0,3,114,Consideration,0
+HS-10497,Olivia,Brown,olivia.brown18@me.com,United Kingdom,Organic Search,Mobile,Skincare,5,88,1,1,2,0,1,99,Consideration,0
+HS-10498,Lucas,Taylor,lucas.taylor18@yahoo.com,United States,Email Campaign,Mobile,Apparel,5,41,1,1,3,0,1,64,Purchase Intent,0
+HS-10499,Aiden,Clark,aiden.clark37@me.com,Canada,Direct,Desktop,Fitness,1,204,2,1,0,0,1,7,Awareness,0
+HS-10500,Jack,Moore,jack.moore27@icloud.com,Germany,Organic Search,Mobile,Pet Products,1,156,2,1,0,0,1,131,Awareness,0
+HS-10501,Charlotte,Moore,charlotte.moore83@gmail.com,United Kingdom,Paid Search,Mobile,Food & Beverage,9,114,1,0,1,0,3,62,Consideration,0
+HS-10502,Noah,Davis,noah.davis64@protonmail.com,Canada,Referral,Mobile,Pet Products,2,20,0,0,0,0,1,19,Awareness,0
+HS-10503,Emma,Anderson,emma.anderson41@yahoo.com,United Kingdom,Organic Search,Mobile,Home Decor,2,336,8,6,0,0,1,146,Consideration,0
+HS-10504,Elijah,Garcia,elijah.garcia98@hotmail.com,Spain,Organic Search,Desktop,Food & Beverage,1,144,5,2,0,0,1,19,Consideration,1
+HS-10505,Olivia,Smith,olivia.smith34@yahoo.com,Canada,Organic Search,Desktop,Skincare,5,219,1,1,1,0,3,102,Consideration,0
+HS-10506,Sarah,Martin,sarah.martin99@hotmail.com,Germany,Paid Search,Mobile,Home Decor,5,86,6,6,1,0,1,22,Consideration,0
+HS-10507,Elijah,Clark,elijah.clark20@outlook.com,United Kingdom,Referral,Desktop,Skincare,10,10,4,1,0,0,2,80,Consideration,1
+HS-10508,Michael,Miller,michael.miller20@icloud.com,United States,Social Media,Desktop,Apparel,5,97,0,0,1,1,3,163,Consideration,0
+HS-10509,Sarah,Williams,sarah.williams40@protonmail.com,France,Organic Search,Desktop,Home Decor,3,76,10,3,0,0,1,62,Consideration,1
+HS-10510,Olivia,Jackson,olivia.jackson15@hotmail.com,United Kingdom,Social Media,Mobile,Pet Products,6,225,0,0,1,0,1,80,Consideration,0
+HS-10511,Jack,Garcia,jack.garcia16@gmail.com,Australia,Email Campaign,Mobile,Fitness,1,48,3,1,0,0,1,36,Awareness,0
+HS-10512,Ethan,Harris,ethan.harris45@icloud.com,United States,Organic Search,Desktop,Pet Products,7,187,1,1,2,0,4,67,Purchase Intent,1
+HS-10513,Ava,Wilson,ava.wilson94@gmail.com,Australia,Social Media,Mobile,Food & Beverage,4,148,2,2,3,0,3,86,Purchase Intent,0
+HS-10514,Isabella,Martin,isabella.martin9@outlook.com,United States,Paid Search,Mobile,Fitness,10,351,4,0,2,0,6,161,Purchase Intent,1
+HS-10515,Amelia,Martin,amelia.martin47@gmail.com,United States,Direct,Tablet,Home Decor,5,406,0,0,1,0,1,43,Consideration,0
+HS-10516,Isabella,Brown,isabella.brown74@protonmail.com,France,Email Campaign,Mobile,Fitness,1,194,1,1,0,0,1,30,Awareness,0
+HS-10517,Harper,Smith,harper.smith6@me.com,France,Social Media,Desktop,Food & Beverage,4,79,3,2,1,1,1,12,Consideration,0
+HS-10518,Charlotte,Jones,charlotte.jones23@me.com,United Kingdom,Social Media,Desktop,Skincare,4,152,0,0,0,0,1,142,Awareness,0
+HS-10519,Grace,Jackson,grace.jackson29@outlook.com,Netherlands,Referral,Tablet,Supplements,8,10,2,0,1,1,2,82,Consideration,0
+HS-10520,Olivia,Robinson,olivia.robinson48@gmail.com,United States,Organic Search,Mobile,Pet Products,6,109,3,3,0,0,5,173,Consideration,0
+HS-10521,Ethan,Davis,ethan.davis67@gmail.com,United States,Paid Search,Mobile,Home Decor,12,145,4,1,0,0,4,18,Consideration,0
+HS-10522,Daniel,Moore,daniel.moore40@outlook.com,Australia,Paid Search,Mobile,Skincare,3,81,2,0,0,0,1,142,Awareness,0
+HS-10523,Logan,Miller,logan.miller38@icloud.com,Germany,Organic Search,Mobile,Food & Beverage,17,10,0,0,2,1,5,160,Purchase Intent,1
+HS-10524,Logan,Robinson,logan.robinson64@me.com,United States,Paid Search,Desktop,Food & Beverage,7,43,0,0,2,1,3,140,Consideration,0
+HS-10525,Mason,Jones,mason.jones1@hotmail.com,Australia,Email Campaign,Mobile,Skincare,2,34,3,1,0,0,1,60,Awareness,0
+HS-10526,Sarah,Smith,sarah.smith43@gmail.com,Sweden,Affiliate,Mobile,Food & Beverage,3,322,0,0,0,0,1,169,Awareness,0
+HS-10527,Henry,Moore,henry.moore14@yahoo.com,United Kingdom,Social Media,Mobile,Pet Products,4,81,10,6,1,0,2,108,Purchase Intent,1
+HS-10528,Liam,Jones,liam.jones92@outlook.com,United Kingdom,Paid Search,Desktop,Skincare,3,537,2,2,0,0,1,12,Consideration,0
+HS-10529,Zoey,Martin,zoey.martin53@protonmail.com,Australia,Social Media,Mobile,Apparel,5,484,0,0,1,1,2,22,Consideration,0
+HS-10530,Harper,Jones,harper.jones82@me.com,United States,Referral,Mobile,Home Decor,1,43,5,2,0,0,1,20,Awareness,0
+HS-10531,Liam,Jackson,liam.jackson85@yahoo.com,United Kingdom,Referral,Mobile,Supplements,1,123,1,1,0,0,1,75,Awareness,0
+HS-10532,Mia,Thomas,mia.thomas90@me.com,United States,Email Campaign,Mobile,Fitness,5,38,1,0,1,1,2,116,Consideration,0
+HS-10533,Olivia,Miller,olivia.miller18@me.com,United States,Email Campaign,Mobile,Food & Beverage,6,133,2,0,1,0,1,40,Consideration,1
+HS-10534,Amelia,White,amelia.white41@hotmail.com,United States,Influencer,Mobile,Skincare,10,10,6,4,2,1,3,54,Purchase Intent,1
+HS-10535,Amelia,Wilson,amelia.wilson16@gmail.com,Canada,Paid Search,Mobile,Supplements,8,481,2,2,1,0,2,78,Purchase Intent,0
+HS-10536,Grace,Clark,grace.clark6@yahoo.com,United Kingdom,Referral,Mobile,Food & Beverage,13,32,0,0,2,0,7,38,Purchase Intent,1
+HS-10537,Mason,Anderson,mason.anderson51@icloud.com,France,Referral,Mobile,Skincare,3,64,0,0,0,0,1,174,Awareness,0
+HS-10538,Lily,Garcia,lily.garcia4@hotmail.com,Germany,Affiliate,Mobile,Food & Beverage,10,216,2,2,2,1,2,141,Purchase Intent,1
+HS-10539,Amelia,Brown,amelia.brown18@gmail.com,Germany,Social Media,Mobile,Skincare,9,83,1,1,1,1,4,57,Consideration,1
+HS-10540,Lily,Thomas,lily.thomas48@protonmail.com,Australia,Social Media,Mobile,Fitness,5,199,2,0,1,0,1,22,Consideration,0
+HS-10541,Isabella,Williams,isabella.williams3@gmail.com,France,Paid Search,Tablet,Supplements,6,42,0,0,2,0,6,114,Consideration,0
+HS-10542,Olivia,Taylor,olivia.taylor16@gmail.com,United States,Email Campaign,Tablet,Home Decor,5,29,4,2,3,1,1,147,Purchase Intent,1
+HS-10543,Henry,Thomas,henry.thomas64@gmail.com,Canada,Email Campaign,Tablet,Home Decor,1,27,1,1,0,0,1,175,Awareness,0
+HS-10544,Logan,Miller,logan.miller24@outlook.com,United Kingdom,Email Campaign,Mobile,Apparel,5,55,2,1,0,0,3,115,Awareness,0
+HS-10545,Liam,Clark,liam.clark80@icloud.com,United States,Organic Search,Desktop,Supplements,5,227,1,1,0,0,2,166,Consideration,0
+HS-10546,Lucas,Thompson,lucas.thompson62@gmail.com,United States,Paid Search,Desktop,Skincare,7,26,0,0,2,1,2,36,Consideration,0
+HS-10547,Sarah,Martin,sarah.martin32@protonmail.com,Spain,Organic Search,Desktop,Food & Beverage,3,10,0,0,0,0,1,140,Awareness,0
+HS-10548,Charlotte,Anderson,charlotte.anderson62@icloud.com,United Kingdom,Organic Search,Mobile,Food & Beverage,7,79,1,0,0,0,3,125,Awareness,0
+HS-10549,Evelyn,Martin,evelyn.martin42@hotmail.com,France,Organic Search,Desktop,Apparel,1,352,1,0,0,0,1,47,Awareness,1
+HS-10550,Aiden,Davis,aiden.davis4@me.com,Spain,Influencer,Mobile,Food & Beverage,1,57,1,0,0,0,1,72,Awareness,0
+HS-10551,Oliver,Martin,oliver.martin46@me.com,Canada,Email Campaign,Mobile,Pet Products,6,288,5,2,2,0,2,41,Purchase Intent,1
+HS-10552,Jack,Davis,jack.davis35@icloud.com,United Kingdom,Organic Search,Desktop,Food & Beverage,4,259,2,1,2,0,2,15,Purchase Intent,0
+HS-10553,Mason,Robinson,mason.robinson50@outlook.com,United States,Social Media,Mobile,Food & Beverage,1,18,2,2,0,0,1,45,Awareness,0
+HS-10554,Evelyn,Taylor,evelyn.taylor95@protonmail.com,Australia,Paid Search,Tablet,Apparel,3,38,4,3,0,0,2,152,Awareness,1
+HS-10555,Grace,Anderson,grace.anderson73@icloud.com,United Kingdom,Organic Search,Mobile,Supplements,5,91,0,0,1,0,2,49,Consideration,0
+HS-10556,Sebastian,Harris,sebastian.harris70@outlook.com,United States,Social Media,Mobile,Supplements,3,43,2,1,0,0,1,126,Awareness,1
+HS-10557,Liam,Davis,liam.davis78@yahoo.com,Germany,Social Media,Mobile,Skincare,10,92,7,2,1,1,5,1,Purchase Intent,1
+HS-10558,Aiden,Miller,aiden.miller17@outlook.com,France,Direct,Mobile,Fitness,3,177,0,0,0,0,2,46,Awareness,0
+HS-10559,Daniel,Taylor,daniel.taylor8@gmail.com,United States,Organic Search,Desktop,Supplements,3,416,4,2,0,0,1,151,Consideration,0
+HS-10560,Ava,Brown,ava.brown68@me.com,Germany,Social Media,Mobile,Apparel,10,339,0,0,1,0,2,96,Purchase Intent,0
+HS-10561,Jack,Thomas,jack.thomas76@gmail.com,United Kingdom,Organic Search,Desktop,Apparel,2,187,0,0,0,0,1,78,Awareness,0
+HS-10562,Ethan,Jackson,ethan.jackson82@hotmail.com,United States,Direct,Desktop,Fitness,10,43,7,1,1,1,4,144,Purchase Intent,0
+HS-10563,Michael,Clark,michael.clark46@yahoo.com,Germany,Paid Search,Mobile,Fitness,1,22,3,3,0,0,1,151,Awareness,0
+HS-10564,Charlotte,Moore,charlotte.moore94@protonmail.com,Netherlands,Paid Search,Mobile,Apparel,9,303,2,2,1,1,7,1,Purchase Intent,0
+HS-10565,Evelyn,Thomas,evelyn.thomas99@icloud.com,Germany,Paid Search,Desktop,Skincare,4,44,3,1,1,1,1,82,Consideration,0
+HS-10566,Aiden,Davis,aiden.davis82@icloud.com,United Kingdom,Organic Search,Desktop,Skincare,9,123,0,0,2,0,5,37,Purchase Intent,1
+HS-10567,Olivia,Davis,olivia.davis45@outlook.com,Australia,Paid Search,Mobile,Supplements,1,23,2,1,0,0,1,163,Awareness,0
+HS-10568,Olivia,Taylor,olivia.taylor58@gmail.com,Australia,Organic Search,Mobile,Apparel,3,186,2,1,0,0,2,54,Awareness,0
+HS-10569,Olivia,Anderson,olivia.anderson33@me.com,United States,Organic Search,Mobile,Skincare,7,213,1,1,2,0,1,13,Purchase Intent,1
+HS-10570,Henry,Jackson,henry.jackson22@hotmail.com,United States,Organic Search,Mobile,Home Decor,3,351,0,0,0,0,2,97,Awareness,0
+HS-10571,Charlotte,Brown,charlotte.brown62@me.com,France,Direct,Desktop,Food & Beverage,7,370,0,0,1,0,1,176,Consideration,0
+HS-10572,Amelia,Williams,amelia.williams5@outlook.com,United States,Affiliate,Tablet,Skincare,1,605,0,0,0,0,1,82,Awareness,0
+HS-10573,Noah,Williams,noah.williams44@yahoo.com,United Kingdom,Social Media,Mobile,Home Decor,4,74,1,1,2,1,3,20,Consideration,0
+HS-10574,Zoey,Williams,zoey.williams44@icloud.com,Canada,Email Campaign,Mobile,Pet Products,11,136,3,2,3,0,2,8,Purchase Intent,1
+HS-10575,Sarah,Garcia,sarah.garcia78@hotmail.com,United States,Social Media,Desktop,Supplements,8,33,1,0,1,1,3,85,Consideration,0
+HS-10576,Sophia,Jackson,sophia.jackson90@icloud.com,United States,Social Media,Mobile,Fitness,2,663,2,2,0,0,1,139,Consideration,0
+HS-10577,James,Moore,james.moore31@gmail.com,United Kingdom,Organic Search,Tablet,Skincare,4,332,1,1,1,1,1,141,Consideration,0
+HS-10578,Ava,Johnson,ava.johnson47@gmail.com,United States,Social Media,Mobile,Home Decor,5,119,6,3,2,1,1,170,Purchase Intent,0
+HS-10579,Oliver,Miller,oliver.miller13@gmail.com,United States,Email Campaign,Desktop,Supplements,8,18,2,1,1,1,2,75,Consideration,0
+HS-10580,Oliver,Brown,oliver.brown40@me.com,Netherlands,Social Media,Mobile,Home Decor,2,268,0,0,0,0,1,121,Awareness,0
+HS-10581,Jack,Wilson,jack.wilson12@protonmail.com,Spain,Organic Search,Desktop,Pet Products,4,473,4,3,2,1,1,95,Purchase Intent,0
+HS-10582,Logan,Garcia,logan.garcia58@gmail.com,Canada,Organic Search,Desktop,Apparel,10,376,0,0,1,1,4,68,Purchase Intent,1
+HS-10583,Isabella,Robinson,isabella.robinson8@yahoo.com,Australia,Organic Search,Mobile,Food & Beverage,6,149,2,2,1,0,3,25,Consideration,1
+HS-10584,Logan,Thompson,logan.thompson53@me.com,United Kingdom,Paid Search,Mobile,Pet Products,2,260,1,0,0,0,1,59,Awareness,0
+HS-10585,Lily,Thomas,lily.thomas67@hotmail.com,United States,Social Media,Desktop,Pet Products,5,371,9,2,0,0,2,176,Consideration,0
+HS-10586,Oliver,Robinson,oliver.robinson31@hotmail.com,Italy,Organic Search,Mobile,Apparel,9,171,1,0,1,1,2,9,Consideration,0
+HS-10587,Zoey,Martin,zoey.martin74@protonmail.com,France,Social Media,Tablet,Pet Products,1,10,2,0,0,0,1,38,Awareness,0
+HS-10588,Chloe,White,chloe.white23@yahoo.com,Canada,Paid Search,Mobile,Supplements,4,171,2,1,2,0,1,33,Purchase Intent,1
+HS-10589,Olivia,Jackson,olivia.jackson26@me.com,Italy,Email Campaign,Desktop,Fitness,4,13,2,1,1,1,1,153,Consideration,0
+HS-10590,Michael,Williams,michael.williams12@hotmail.com,Sweden,Social Media,Mobile,Pet Products,7,411,1,1,1,1,5,84,Consideration,0
+HS-10591,Harper,White,harper.white2@me.com,United States,Paid Search,Mobile,Fitness,7,115,4,0,2,0,1,134,Purchase Intent,0
+HS-10592,Noah,Jackson,noah.jackson20@yahoo.com,United States,Organic Search,Mobile,Pet Products,11,83,2,2,0,0,6,151,Consideration,0
+HS-10593,Noah,Brown,noah.brown73@me.com,United States,Social Media,Tablet,Skincare,3,10,0,0,0,0,1,74,Awareness,0
+HS-10594,Zoey,Anderson,zoey.anderson53@outlook.com,Netherlands,Social Media,Desktop,Home Decor,5,573,2,1,1,0,1,147,Consideration,0
+HS-10595,Liam,Garcia,liam.garcia36@hotmail.com,United Kingdom,Organic Search,Mobile,Supplements,2,280,2,1,0,0,3,159,Consideration,0
+HS-10596,Grace,Thomas,grace.thomas5@hotmail.com,United States,Organic Search,Mobile,Apparel,3,300,1,0,0,0,2,177,Consideration,0
+HS-10597,Henry,Harris,henry.harris35@outlook.com,United States,Social Media,Mobile,Skincare,5,29,3,1,1,1,3,78,Consideration,0
+HS-10598,Lily,Harris,lily.harris90@protonmail.com,Australia,Social Media,Tablet,Skincare,8,196,1,1,0,0,3,59,Consideration,1
+HS-10599,Henry,White,henry.white42@outlook.com,United Kingdom,Paid Search,Tablet,Fitness,1,21,4,2,0,0,1,107,Awareness,0
+HS-10600,Olivia,Miller,olivia.miller57@yahoo.com,France,Social Media,Desktop,Food & Beverage,6,36,1,1,0,0,1,105,Awareness,0
+HS-10601,Chloe,Martin,chloe.martin48@me.com,United States,Social Media,Tablet,Skincare,1,305,2,1,0,0,1,132,Awareness,0
+HS-10602,Olivia,Moore,olivia.moore91@icloud.com,United States,Email Campaign,Tablet,Home Decor,1,144,4,1,0,0,1,35,Awareness,0
+HS-10603,Harper,Robinson,harper.robinson4@yahoo.com,United States,Paid Search,Mobile,Supplements,3,11,2,1,0,0,1,52,Awareness,0
+HS-10604,Mason,Johnson,mason.johnson59@gmail.com,United States,Affiliate,Desktop,Apparel,8,359,2,2,1,0,4,71,Purchase Intent,1
+HS-10605,Amelia,Martin,amelia.martin51@protonmail.com,France,Email Campaign,Mobile,Skincare,1,172,0,0,0,0,1,175,Awareness,1
+HS-10606,Logan,Harris,logan.harris77@hotmail.com,United States,Organic Search,Desktop,Supplements,5,19,4,1,2,0,3,122,Purchase Intent,0
+HS-10607,Logan,Anderson,logan.anderson21@me.com,Netherlands,Social Media,Desktop,Apparel,5,615,0,0,1,0,1,177,Consideration,1
+HS-10608,Emma,Thomas,emma.thomas7@yahoo.com,United Kingdom,Paid Search,Mobile,Food & Beverage,9,10,3,1,1,0,7,55,Consideration,0
+HS-10609,Sarah,Davis,sarah.davis87@yahoo.com,United States,Paid Search,Mobile,Apparel,4,508,2,2,1,0,2,132,Consideration,1
+HS-10610,Chloe,Smith,chloe.smith61@yahoo.com,United States,Social Media,Desktop,Fitness,8,41,1,0,1,1,2,3,Consideration,0
+HS-10611,Aiden,Moore,aiden.moore92@protonmail.com,Australia,Organic Search,Mobile,Fitness,3,325,1,0,0,0,1,71,Consideration,0
+HS-10612,Charlotte,Anderson,charlotte.anderson59@outlook.com,Canada,Organic Search,Mobile,Supplements,3,91,5,2,0,0,2,120,Consideration,0
+HS-10613,Harper,Clark,harper.clark51@icloud.com,Australia,Social Media,Mobile,Skincare,4,287,0,0,0,0,2,2,Awareness,0
+HS-10614,Jack,Anderson,jack.anderson72@protonmail.com,United States,Organic Search,Desktop,Pet Products,6,151,1,1,0,0,1,156,Awareness,0
+HS-10615,Jack,Brown,jack.brown62@gmail.com,United States,Social Media,Tablet,Apparel,5,34,1,0,0,0,3,71,Awareness,0
+HS-10616,Daniel,Wilson,daniel.wilson34@protonmail.com,United States,Paid Search,Mobile,Fitness,4,80,5,4,2,0,3,167,Purchase Intent,1
+HS-10617,Ava,Martin,ava.martin98@yahoo.com,United States,Social Media,Desktop,Skincare,1,282,2,1,0,0,1,154,Awareness,0
+HS-10618,Mia,Jones,mia.jones93@gmail.com,United Kingdom,Social Media,Mobile,Fitness,3,163,2,0,0,0,1,128,Awareness,0
+HS-10619,Isabella,Jackson,isabella.jackson52@hotmail.com,Germany,Influencer,Mobile,Fitness,1,170,1,0,0,0,1,10,Awareness,0
+HS-10620,Evelyn,Miller,evelyn.miller44@protonmail.com,United States,Paid Search,Mobile,Fitness,3,56,0,0,0,0,1,57,Awareness,0
+HS-10621,Sarah,Harris,sarah.harris86@outlook.com,United Kingdom,Paid Search,Tablet,Pet Products,2,41,2,1,0,0,1,77,Awareness,0
+HS-10622,Lily,Thompson,lily.thompson24@outlook.com,United Kingdom,Social Media,Desktop,Skincare,4,572,2,0,2,1,2,67,Purchase Intent,0
+HS-10623,Elijah,Garcia,elijah.garcia88@outlook.com,United States,Organic Search,Mobile,Fitness,5,122,1,1,1,1,1,91,Consideration,0
+HS-10624,Daniel,Moore,daniel.moore54@me.com,France,Direct,Desktop,Apparel,9,127,1,1,1,1,4,150,Consideration,0
+HS-10625,Daniel,Brown,daniel.brown61@gmail.com,United Kingdom,Referral,Mobile,Food & Beverage,5,10,0,0,1,0,2,149,Consideration,0
+HS-10626,Olivia,Harris,olivia.harris25@icloud.com,United Kingdom,Referral,Desktop,Skincare,4,10,0,0,0,0,2,175,Awareness,0
+HS-10627,James,Jackson,james.jackson7@me.com,United States,Social Media,Tablet,Food & Beverage,1,10,3,3,0,0,1,39,Awareness,0
+HS-10628,Sophia,Taylor,sophia.taylor53@icloud.com,Netherlands,Influencer,Mobile,Home Decor,1,21,4,4,0,0,1,37,Awareness,0
+HS-10629,Grace,Garcia,grace.garcia11@hotmail.com,Sweden,Paid Search,Mobile,Apparel,8,362,1,0,0,0,1,162,Consideration,0
+HS-10630,Mia,Johnson,mia.johnson1@hotmail.com,United States,Paid Search,Mobile,Apparel,3,316,3,2,0,0,1,54,Consideration,0
+HS-10631,Ethan,Robinson,ethan.robinson98@yahoo.com,Canada,Affiliate,Mobile,Home Decor,1,159,0,0,0,0,1,23,Awareness,0
+HS-10632,Lucas,Jackson,lucas.jackson52@hotmail.com,Germany,Paid Search,Mobile,Home Decor,6,141,5,1,1,1,2,10,Consideration,0
+HS-10633,Henry,Anderson,henry.anderson2@outlook.com,United States,Influencer,Desktop,Food & Beverage,1,20,1,0,0,0,1,136,Awareness,0
+HS-10634,Jack,Smith,jack.smith81@protonmail.com,United Kingdom,Organic Search,Mobile,Supplements,7,103,1,1,3,1,2,89,Purchase Intent,1
+HS-10635,Noah,Thomas,noah.thomas65@icloud.com,United States,Social Media,Mobile,Apparel,12,171,3,3,0,0,3,43,Consideration,1
+HS-10636,Liam,Moore,liam.moore38@hotmail.com,United States,Email Campaign,Tablet,Fitness,2,77,1,0,0,0,1,134,Awareness,0
+HS-10637,Mia,Jackson,mia.jackson88@yahoo.com,United Kingdom,Social Media,Mobile,Apparel,3,136,1,0,0,0,2,126,Awareness,0
+HS-10638,Sophia,Garcia,sophia.garcia52@gmail.com,United States,Social Media,Mobile,Supplements,6,151,2,1,0,0,1,58,Consideration,0
+HS-10639,Ava,Miller,ava.miller94@gmail.com,United Kingdom,Social Media,Desktop,Pet Products,7,111,3,3,2,1,2,32,Purchase Intent,1
+HS-10640,Sarah,Johnson,sarah.johnson49@protonmail.com,United Kingdom,Email Campaign,Mobile,Apparel,8,217,1,0,1,0,3,160,Consideration,1
+HS-10641,Liam,Brown,liam.brown84@me.com,United States,Organic Search,Mobile,Skincare,3,227,1,1,0,0,2,13,Awareness,0
+HS-10642,Lucas,White,lucas.white49@gmail.com,United States,Organic Search,Desktop,Pet Products,4,174,5,2,0,0,1,65,Consideration,0
+HS-10643,Ava,Miller,ava.miller89@protonmail.com,United States,Organic Search,Tablet,Fitness,2,324,7,3,0,0,1,3,Consideration,0
+HS-10644,Jack,Brown,jack.brown85@icloud.com,United States,Organic Search,Mobile,Apparel,4,122,3,1,2,0,3,180,Purchase Intent,1
+HS-10645,Lily,Brown,lily.brown66@protonmail.com,United States,Paid Search,Desktop,Pet Products,4,125,1,1,0,0,1,31,Awareness,0
+HS-10646,Sebastian,Brown,sebastian.brown64@yahoo.com,Italy,Direct,Mobile,Pet Products,2,32,1,1,0,0,1,52,Awareness,0
+HS-10647,Lily,Martin,lily.martin26@outlook.com,United States,Social Media,Mobile,Fitness,6,66,1,0,0,0,1,105,Awareness,0
+HS-10648,Liam,Thompson,liam.thompson64@yahoo.com,Netherlands,Organic Search,Mobile,Fitness,1,797,8,2,0,0,1,124,Consideration,0
+HS-10649,Emma,Smith,emma.smith86@gmail.com,United States,Direct,Mobile,Skincare,7,71,3,3,1,0,4,172,Consideration,0
+HS-10650,Olivia,Martin,olivia.martin10@protonmail.com,Netherlands,Email Campaign,Mobile,Fitness,5,98,0,0,4,1,2,66,Purchase Intent,0
+HS-10651,Amelia,Moore,amelia.moore34@hotmail.com,United States,Email Campaign,Desktop,Skincare,5,114,5,2,0,0,4,26,Consideration,0
+HS-10652,Daniel,Johnson,daniel.johnson38@outlook.com,United Kingdom,Referral,Mobile,Food & Beverage,2,83,0,0,0,0,1,174,Awareness,0
+HS-10653,Henry,Brown,henry.brown13@me.com,United States,Organic Search,Tablet,Food & Beverage,10,95,0,0,1,0,4,3,Consideration,0
+HS-10654,Jack,Garcia,jack.garcia43@outlook.com,Netherlands,Paid Search,Mobile,Home Decor,4,372,1,1,1,0,2,69,Consideration,0
+HS-10655,Olivia,Anderson,olivia.anderson44@yahoo.com,United States,Social Media,Desktop,Skincare,4,79,1,1,0,0,3,103,Awareness,0
+HS-10656,Amelia,Wilson,amelia.wilson50@protonmail.com,United States,Influencer,Mobile,Food & Beverage,8,519,0,0,0,0,4,123,Consideration,0
+HS-10657,Sarah,Garcia,sarah.garcia15@yahoo.com,Canada,Organic Search,Mobile,Fitness,1,28,1,1,0,0,1,16,Awareness,0
+HS-10658,Daniel,Garcia,daniel.garcia14@hotmail.com,Netherlands,Paid Search,Mobile,Pet Products,4,335,1,1,0,0,2,124,Consideration,0
+HS-10659,Jack,White,jack.white24@icloud.com,United States,Organic Search,Desktop,Home Decor,12,107,0,0,1,0,4,157,Consideration,1
+HS-10660,Jack,Jones,jack.jones62@hotmail.com,Germany,Organic Search,Desktop,Skincare,4,10,10,5,0,0,2,106,Consideration,0
+HS-10661,Olivia,Wilson,olivia.wilson84@outlook.com,Germany,Social Media,Mobile,Skincare,2,46,5,2,0,0,1,174,Awareness,0
+HS-10662,Henry,Robinson,henry.robinson93@icloud.com,Spain,Referral,Mobile,Supplements,4,15,1,0,3,0,3,172,Purchase Intent,0
+HS-10663,Harper,Martin,harper.martin89@protonmail.com,United States,Paid Search,Mobile,Pet Products,3,15,1,0,0,0,3,25,Awareness,0
+HS-10664,Henry,Davis,henry.davis62@outlook.com,United States,Paid Search,Mobile,Fitness,2,112,1,1,0,0,1,174,Awareness,0
+HS-10665,Ava,Thompson,ava.thompson79@gmail.com,United States,Social Media,Desktop,Skincare,9,78,0,0,2,0,2,41,Purchase Intent,1
+HS-10666,Oliver,Harris,oliver.harris22@gmail.com,United States,Paid Search,Desktop,Food & Beverage,5,608,1,0,1,1,1,62,Consideration,0
+HS-10667,Isabella,Johnson,isabella.johnson65@yahoo.com,Germany,Organic Search,Mobile,Pet Products,4,51,0,0,1,0,1,104,Consideration,0
+HS-10668,Olivia,White,olivia.white57@me.com,United States,Social Media,Mobile,Pet Products,7,58,0,0,2,1,2,128,Consideration,0
+HS-10669,Noah,Harris,noah.harris96@protonmail.com,United States,Social Media,Tablet,Skincare,2,94,0,0,0,0,2,27,Awareness,0
+HS-10670,Liam,Thompson,liam.thompson71@gmail.com,Germany,Paid Search,Desktop,Food & Beverage,11,52,1,0,2,1,7,155,Purchase Intent,0
+HS-10671,Sarah,Moore,sarah.moore66@icloud.com,Spain,Organic Search,Mobile,Supplements,5,339,8,1,1,0,1,117,Purchase Intent,0
+HS-10672,Logan,Johnson,logan.johnson29@me.com,Canada,Organic Search,Mobile,Home Decor,1,707,5,1,0,0,1,85,Consideration,0
+HS-10673,Aiden,Clark,aiden.clark61@protonmail.com,United States,Organic Search,Tablet,Fitness,8,187,0,0,3,1,1,116,Purchase Intent,1
+HS-10674,Chloe,Davis,chloe.davis1@outlook.com,Australia,Email Campaign,Tablet,Apparel,3,164,0,0,0,0,1,163,Awareness,0
+HS-10675,James,Thompson,james.thompson67@outlook.com,France,Paid Search,Mobile,Fitness,2,14,1,1,0,0,1,28,Awareness,1
+HS-10676,Ethan,Harris,ethan.harris18@me.com,Netherlands,Social Media,Mobile,Fitness,6,719,3,1,3,0,1,105,Purchase Intent,1
+HS-10677,Aiden,Miller,aiden.miller25@gmail.com,Spain,Organic Search,Desktop,Food & Beverage,3,11,0,0,0,0,1,101,Awareness,0
+HS-10678,Lily,Miller,lily.miller92@outlook.com,Canada,Email Campaign,Mobile,Skincare,2,13,0,0,0,0,1,107,Awareness,1
+HS-10679,Sarah,Robinson,sarah.robinson16@me.com,Netherlands,Organic Search,Desktop,Home Decor,17,76,0,0,1,1,4,151,Consideration,0
+HS-10680,Ava,Harris,ava.harris1@icloud.com,Spain,Organic Search,Mobile,Fitness,14,65,1,0,2,1,4,111,Purchase Intent,0
+HS-10681,Oliver,Martin,oliver.martin23@protonmail.com,United States,Paid Search,Mobile,Pet Products,5,192,0,0,1,1,2,33,Consideration,1
+HS-10682,Jack,Clark,jack.clark78@outlook.com,United States,Organic Search,Desktop,Pet Products,1,128,2,0,0,0,1,99,Awareness,0
+HS-10683,Aiden,Davis,aiden.davis36@hotmail.com,France,Paid Search,Mobile,Apparel,3,17,0,0,0,0,1,76,Awareness,0
+HS-10684,Ava,Jones,ava.jones53@icloud.com,France,Organic Search,Mobile,Fitness,5,68,3,3,1,0,2,132,Consideration,0
+HS-10685,Grace,Thompson,grace.thompson41@protonmail.com,United Kingdom,Referral,Mobile,Fitness,9,10,3,0,0,0,4,142,Consideration,0
+HS-10686,Sophia,Miller,sophia.miller80@protonmail.com,United Kingdom,Social Media,Mobile,Apparel,1,219,5,1,0,0,1,176,Consideration,0
+HS-10687,Jack,Jones,jack.jones91@protonmail.com,France,Paid Search,Desktop,Supplements,2,315,4,2,0,0,1,129,Consideration,0
+HS-10688,Sarah,Taylor,sarah.taylor91@gmail.com,Germany,Email Campaign,Mobile,Food & Beverage,2,38,2,1,0,0,2,91,Awareness,0
+HS-10689,Evelyn,Robinson,evelyn.robinson86@protonmail.com,Canada,Paid Search,Desktop,Home Decor,1,44,3,1,0,0,1,173,Awareness,0
+HS-10690,Lily,Thompson,lily.thompson37@me.com,United States,Email Campaign,Mobile,Home Decor,2,49,0,0,0,0,1,4,Awareness,0
+HS-10691,Emma,Thomas,emma.thomas19@gmail.com,Germany,Email Campaign,Mobile,Fitness,5,26,0,0,1,1,4,69,Consideration,0
+HS-10692,Ethan,Moore,ethan.moore88@outlook.com,United States,Organic Search,Mobile,Supplements,1,109,1,1,0,0,1,16,Awareness,0
+HS-10693,James,Miller,james.miller97@icloud.com,France,Referral,Tablet,Skincare,12,201,2,1,0,0,6,92,Consideration,0
+HS-10694,Noah,Clark,noah.clark87@protonmail.com,France,Organic Search,Desktop,Pet Products,2,101,2,1,0,0,1,58,Awareness,0
+HS-10695,Elijah,Thomas,elijah.thomas31@icloud.com,United States,Social Media,Desktop,Food & Beverage,6,86,1,1,3,0,1,179,Purchase Intent,1
+HS-10696,Jack,Johnson,jack.johnson49@hotmail.com,France,Direct,Mobile,Home Decor,7,91,2,1,3,0,2,176,Purchase Intent,1
+HS-10697,Elijah,Johnson,elijah.johnson2@protonmail.com,United States,Email Campaign,Desktop,Apparel,5,425,1,1,1,1,3,114,Consideration,0
+HS-10698,Michael,Anderson,michael.anderson97@icloud.com,United States,Organic Search,Desktop,Pet Products,3,324,1,0,0,0,1,155,Consideration,1
+HS-10699,Henry,Miller,henry.miller38@hotmail.com,Australia,Paid Search,Mobile,Supplements,2,133,4,0,0,0,1,175,Awareness,0
+HS-10700,Ethan,Martin,ethan.martin16@hotmail.com,United States,Organic Search,Mobile,Skincare,5,123,1,1,3,1,1,143,Purchase Intent,1
+HS-10701,Ethan,Robinson,ethan.robinson33@gmail.com,United Kingdom,Email Campaign,Mobile,Apparel,1,363,0,0,0,0,1,120,Awareness,0
+HS-10702,Ava,Johnson,ava.johnson20@outlook.com,United States,Social Media,Desktop,Pet Products,2,257,1,1,0,0,1,14,Awareness,0
+HS-10703,Sarah,Clark,sarah.clark85@outlook.com,Australia,Organic Search,Mobile,Home Decor,8,344,0,0,1,0,1,141,Consideration,0
+HS-10704,Sebastian,Taylor,sebastian.taylor68@yahoo.com,United Kingdom,Paid Search,Desktop,Supplements,11,16,2,1,1,1,7,130,Consideration,1
+HS-10705,Elijah,Thompson,elijah.thompson52@gmail.com,United States,Email Campaign,Mobile,Apparel,4,192,4,1,1,1,2,55,Consideration,0
+HS-10706,Mia,Anderson,mia.anderson38@yahoo.com,United Kingdom,Email Campaign,Desktop,Food & Beverage,12,747,3,1,0,0,5,159,Consideration,0
+HS-10707,Elijah,Smith,elijah.smith15@protonmail.com,Germany,Organic Search,Mobile,Apparel,4,280,0,0,3,1,2,165,Purchase Intent,0
+HS-10708,Aiden,Davis,aiden.davis6@protonmail.com,Germany,Email Campaign,Mobile,Apparel,3,140,2,1,0,0,1,98,Awareness,0
+HS-10709,Noah,Thomas,noah.thomas33@icloud.com,United States,Paid Search,Mobile,Fitness,1,485,1,1,0,0,1,73,Awareness,1
+HS-10710,Harper,Anderson,harper.anderson66@me.com,United States,Paid Search,Tablet,Pet Products,6,10,7,3,1,1,1,12,Consideration,0
+HS-10711,Sarah,Miller,sarah.miller42@icloud.com,Italy,Organic Search,Mobile,Skincare,17,169,3,1,3,0,4,43,Purchase Intent,0
+HS-10712,Chloe,Thompson,chloe.thompson69@gmail.com,France,Direct,Mobile,Fitness,9,242,0,0,1,1,3,172,Consideration,0
+HS-10713,Sophia,Jackson,sophia.jackson14@yahoo.com,France,Paid Search,Mobile,Pet Products,10,125,1,1,1,0,1,112,Consideration,0
+HS-10714,Olivia,Jones,olivia.jones4@hotmail.com,United Kingdom,Paid Search,Mobile,Fitness,1,127,2,1,0,0,1,85,Awareness,1
+HS-10715,Olivia,Johnson,olivia.johnson23@me.com,Australia,Paid Search,Mobile,Apparel,2,155,4,3,0,0,2,143,Awareness,0
+HS-10716,Lily,Davis,lily.davis34@hotmail.com,United Kingdom,Direct,Mobile,Home Decor,5,202,3,1,2,1,2,104,Purchase Intent,1
+HS-10717,Emma,Thomas,emma.thomas87@gmail.com,Sweden,Email Campaign,Mobile,Pet Products,4,527,2,2,0,0,1,2,Consideration,0
+HS-10718,Aiden,Williams,aiden.williams97@protonmail.com,United Kingdom,Organic Search,Mobile,Pet Products,1,41,2,0,0,0,1,12,Awareness,0
+HS-10719,Olivia,Anderson,olivia.anderson65@gmail.com,United States,Social Media,Desktop,Apparel,1,239,8,3,0,0,1,176,Consideration,0
+HS-10720,Olivia,Moore,olivia.moore98@hotmail.com,United Kingdom,Social Media,Mobile,Home Decor,4,26,0,0,1,1,1,170,Consideration,1
+HS-10721,Ethan,Thompson,ethan.thompson29@yahoo.com,United States,Referral,Mobile,Fitness,12,1200,1,0,1,1,4,140,Purchase Intent,1
+HS-10722,Sarah,Jones,sarah.jones39@protonmail.com,United States,Affiliate,Mobile,Food & Beverage,6,255,1,1,1,0,3,166,Consideration,0
+HS-10723,Emma,Thompson,emma.thompson72@yahoo.com,United States,Organic Search,Mobile,Skincare,1,748,10,6,0,0,1,11,Consideration,1
+HS-10724,Aiden,Thomas,aiden.thomas69@icloud.com,Canada,Social Media,Mobile,Skincare,8,31,2,1,1,1,3,89,Consideration,0
+HS-10725,Zoey,Martin,zoey.martin19@yahoo.com,Netherlands,Social Media,Desktop,Supplements,2,17,0,0,0,0,1,57,Awareness,0
+HS-10726,Isabella,Miller,isabella.miller15@yahoo.com,Canada,Organic Search,Tablet,Fitness,1,75,2,1,0,0,1,146,Awareness,0
+HS-10727,Daniel,Thompson,daniel.thompson60@protonmail.com,United States,Organic Search,Desktop,Pet Products,5,65,1,1,0,0,1,19,Awareness,0
+HS-10728,Olivia,Wilson,olivia.wilson13@yahoo.com,Canada,Direct,Desktop,Fitness,4,43,2,1,1,0,1,85,Consideration,0
+HS-10729,Jack,Davis,jack.davis13@outlook.com,United Kingdom,Social Media,Mobile,Pet Products,6,21,0,0,2,1,6,50,Consideration,0
+HS-10730,Amelia,Taylor,amelia.taylor79@protonmail.com,Australia,Influencer,Mobile,Apparel,6,104,2,0,0,0,1,178,Awareness,0
+HS-10731,Evelyn,Robinson,evelyn.robinson47@me.com,Germany,Organic Search,Mobile,Apparel,2,133,1,1,0,0,1,110,Awareness,0
+HS-10732,Mia,Davis,mia.davis29@protonmail.com,Australia,Paid Search,Mobile,Fitness,2,51,2,1,0,0,1,165,Awareness,0
+HS-10733,Lily,Anderson,lily.anderson18@protonmail.com,United Kingdom,Organic Search,Mobile,Fitness,5,134,1,0,1,1,4,123,Consideration,0
+HS-10734,Logan,Moore,logan.moore63@icloud.com,United States,Organic Search,Mobile,Skincare,4,103,1,1,3,1,1,156,Purchase Intent,1
+HS-10735,Isabella,Jones,isabella.jones69@yahoo.com,United States,Referral,Mobile,Apparel,3,462,5,2,0,0,1,161,Consideration,1
+HS-10736,Olivia,Smith,olivia.smith65@protonmail.com,United States,Social Media,Mobile,Skincare,1,94,10,8,0,0,1,149,Consideration,0
+HS-10737,Chloe,Robinson,chloe.robinson28@gmail.com,France,Email Campaign,Desktop,Pet Products,8,166,1,1,2,1,1,139,Purchase Intent,1
+HS-10738,Chloe,Jones,chloe.jones47@hotmail.com,United States,Referral,Mobile,Supplements,7,673,0,0,1,0,3,151,Consideration,0
+HS-10739,James,Jones,james.jones60@icloud.com,United States,Social Media,Mobile,Pet Products,1,229,4,2,0,0,1,24,Consideration,0
+HS-10740,Harper,Smith,harper.smith85@yahoo.com,Netherlands,Paid Search,Desktop,Food & Beverage,3,15,0,0,0,0,1,158,Awareness,0
+HS-10741,Chloe,Martin,chloe.martin18@hotmail.com,United Kingdom,Organic Search,Desktop,Supplements,6,10,6,4,1,1,3,145,Consideration,0
+HS-10742,Ava,Harris,ava.harris46@gmail.com,Germany,Social Media,Desktop,Supplements,2,238,1,1,0,0,1,125,Awareness,0
+HS-10743,Isabella,Anderson,isabella.anderson30@gmail.com,United States,Email Campaign,Desktop,Fitness,3,222,1,0,0,0,1,53,Awareness,0
+HS-10744,Sebastian,Anderson,sebastian.anderson50@hotmail.com,Canada,Affiliate,Desktop,Home Decor,1,217,5,2,0,0,1,12,Consideration,1
+HS-10745,Sarah,Taylor,sarah.taylor14@protonmail.com,United Kingdom,Paid Search,Desktop,Pet Products,1,204,0,0,0,0,1,163,Awareness,0
+HS-10746,Lily,Wilson,lily.wilson75@icloud.com,United States,Referral,Desktop,Pet Products,4,127,4,1,1,1,4,168,Consideration,0
+HS-10747,Evelyn,Williams,evelyn.williams67@outlook.com,United States,Email Campaign,Mobile,Home Decor,3,10,2,2,0,0,3,58,Awareness,0
+HS-10748,Logan,Anderson,logan.anderson63@me.com,United Kingdom,Organic Search,Mobile,Home Decor,2,84,1,1,0,0,1,155,Awareness,1
+HS-10749,Zoey,Jones,zoey.jones57@yahoo.com,France,Social Media,Mobile,Supplements,4,55,4,1,0,0,3,20,Awareness,0
+HS-10750,Isabella,Miller,isabella.miller20@yahoo.com,United States,Organic Search,Desktop,Supplements,1,77,5,3,0,0,1,93,Awareness,0
+HS-10751,Lily,Brown,lily.brown85@yahoo.com,United States,Organic Search,Mobile,Home Decor,3,32,1,1,0,0,2,85,Awareness,0
+HS-10752,Oliver,Harris,oliver.harris62@yahoo.com,United States,Social Media,Mobile,Pet Products,1,10,2,0,0,0,1,42,Awareness,0
+HS-10753,Lucas,Smith,lucas.smith32@gmail.com,United States,Referral,Desktop,Supplements,3,275,1,1,0,0,1,147,Awareness,0
+HS-10754,Ava,Martin,ava.martin6@icloud.com,United States,Direct,Mobile,Supplements,9,100,1,1,0,0,5,15,Consideration,1
+HS-10755,Michael,Garcia,michael.garcia67@hotmail.com,United States,Influencer,Desktop,Pet Products,2,48,0,0,0,0,1,145,Awareness,0
+HS-10756,Zoey,Moore,zoey.moore11@yahoo.com,United States,Paid Search,Mobile,Home Decor,6,172,2,1,3,0,2,121,Purchase Intent,0
+HS-10757,Ethan,Davis,ethan.davis53@icloud.com,United States,Email Campaign,Desktop,Supplements,5,136,3,1,0,0,1,150,Consideration,0
+HS-10758,Ethan,Clark,ethan.clark85@icloud.com,United States,Paid Search,Mobile,Apparel,2,516,2,2,0,0,1,43,Consideration,0
+HS-10759,Mia,White,mia.white77@icloud.com,United Kingdom,Email Campaign,Mobile,Skincare,5,53,0,0,3,1,3,99,Purchase Intent,1
+HS-10760,Emma,Miller,emma.miller67@me.com,United States,Organic Search,Mobile,Pet Products,8,20,1,1,1,0,2,39,Consideration,0
+HS-10761,Ethan,Harris,ethan.harris79@icloud.com,United States,Organic Search,Desktop,Skincare,3,52,2,1,0,0,1,137,Awareness,0
+HS-10762,Noah,Williams,noah.williams62@protonmail.com,Spain,Referral,Mobile,Supplements,4,122,1,1,0,0,1,155,Awareness,0
+HS-10763,Emma,Jackson,emma.jackson67@hotmail.com,Germany,Direct,Mobile,Apparel,9,57,2,2,1,0,2,179,Consideration,0
+HS-10764,Mason,Harris,mason.harris99@hotmail.com,Canada,Direct,Mobile,Apparel,5,105,1,1,0,0,2,151,Awareness,0
+HS-10765,Michael,Robinson,michael.robinson13@hotmail.com,United States,Social Media,Mobile,Supplements,5,70,4,0,0,0,1,66,Consideration,0
+HS-10766,Mason,Williams,mason.williams37@icloud.com,United Kingdom,Paid Search,Mobile,Pet Products,3,124,2,1,0,0,1,105,Awareness,0
+HS-10767,Emma,Smith,emma.smith74@icloud.com,United States,Paid Search,Mobile,Skincare,2,41,3,2,0,0,1,134,Awareness,1
+HS-10768,Sarah,Miller,sarah.miller89@me.com,United States,Social Media,Desktop,Apparel,2,380,2,0,0,0,1,105,Consideration,0
+HS-10769,Ava,Jackson,ava.jackson84@icloud.com,Netherlands,Organic Search,Mobile,Apparel,4,27,1,1,1,1,2,138,Consideration,0
+HS-10770,Logan,Clark,logan.clark36@protonmail.com,United States,Paid Search,Mobile,Home Decor,5,198,5,4,1,0,4,106,Consideration,0
+HS-10771,Elijah,Harris,elijah.harris23@outlook.com,United States,Email Campaign,Desktop,Pet Products,8,499,4,0,1,0,1,65,Purchase Intent,0
+HS-10772,Evelyn,Anderson,evelyn.anderson91@hotmail.com,Spain,Organic Search,Mobile,Fitness,1,89,0,0,0,0,4,36,Awareness,0
+HS-10773,Jack,Brown,jack.brown96@yahoo.com,Australia,Organic Search,Mobile,Home Decor,4,361,6,4,0,0,2,180,Consideration,0
+HS-10774,Noah,Miller,noah.miller66@hotmail.com,Sweden,Organic Search,Desktop,Food & Beverage,7,81,1,0,2,1,1,141,Purchase Intent,0
+HS-10775,Jack,Johnson,jack.johnson21@hotmail.com,United States,Organic Search,Mobile,Fitness,4,271,0,0,1,1,5,24,Consideration,0
+HS-10776,Oliver,Clark,oliver.clark56@gmail.com,Sweden,Paid Search,Desktop,Skincare,3,344,2,2,0,0,1,68,Consideration,0
+HS-10777,Olivia,Clark,olivia.clark5@protonmail.com,United Kingdom,Referral,Mobile,Home Decor,6,47,1,0,1,0,4,103,Consideration,0
+HS-10778,Harper,Moore,harper.moore92@icloud.com,Australia,Influencer,Tablet,Skincare,1,108,2,0,0,0,1,45,Awareness,0
+HS-10779,Amelia,Smith,amelia.smith26@me.com,United States,Direct,Tablet,Fitness,12,64,5,2,2,0,4,133,Purchase Intent,1
+HS-10780,Liam,Clark,liam.clark66@icloud.com,Canada,Referral,Tablet,Fitness,1,349,7,3,0,0,1,60,Consideration,0
+HS-10781,Jack,Johnson,jack.johnson47@yahoo.com,Sweden,Social Media,Tablet,Fitness,12,271,3,3,1,1,4,41,Purchase Intent,1
+HS-10782,Isabella,Thomas,isabella.thomas46@protonmail.com,United Kingdom,Paid Search,Desktop,Home Decor,5,523,1,1,0,0,1,104,Consideration,0
+HS-10783,Harper,Smith,harper.smith95@protonmail.com,Australia,Paid Search,Desktop,Skincare,3,64,2,1,0,0,1,24,Awareness,0
+HS-10784,Henry,Thompson,henry.thompson75@outlook.com,United States,Paid Search,Mobile,Apparel,5,206,6,2,0,0,1,71,Consideration,0
+HS-10785,Sophia,White,sophia.white52@icloud.com,Germany,Referral,Mobile,Skincare,2,69,2,1,0,0,1,67,Awareness,0
+HS-10786,Harper,Brown,harper.brown72@gmail.com,Netherlands,Social Media,Desktop,Pet Products,9,160,0,0,1,1,2,30,Consideration,0
+HS-10787,Isabella,Thompson,isabella.thompson74@outlook.com,United States,Organic Search,Mobile,Fitness,9,498,3,3,1,1,3,97,Purchase Intent,0
+HS-10788,Chloe,Davis,chloe.davis97@outlook.com,Australia,Email Campaign,Desktop,Food & Beverage,2,15,0,0,0,0,1,118,Awareness,0
+HS-10789,Zoey,Robinson,zoey.robinson4@hotmail.com,United States,Social Media,Mobile,Skincare,2,89,2,1,0,0,1,67,Awareness,0
+HS-10790,Sarah,Davis,sarah.davis87@protonmail.com,United Kingdom,Organic Search,Mobile,Supplements,4,371,0,0,1,0,1,106,Consideration,0
+HS-10791,Harper,Thompson,harper.thompson2@protonmail.com,United States,Paid Search,Desktop,Food & Beverage,2,542,1,1,0,0,2,68,Consideration,0
+HS-10792,Olivia,Thomas,olivia.thomas87@protonmail.com,United States,Social Media,Tablet,Food & Beverage,11,206,0,0,1,1,4,142,Consideration,0
+HS-10793,Oliver,Taylor,oliver.taylor46@yahoo.com,Canada,Email Campaign,Desktop,Pet Products,1,212,7,4,0,0,1,69,Consideration,1
+HS-10794,Henry,Miller,henry.miller64@protonmail.com,Italy,Email Campaign,Desktop,Supplements,4,118,1,0,1,1,1,62,Consideration,0
+HS-10795,Sophia,Davis,sophia.davis26@me.com,Germany,Organic Search,Mobile,Supplements,2,101,0,0,0,0,1,159,Awareness,0
+HS-10796,Chloe,Brown,chloe.brown16@gmail.com,Italy,Paid Search,Mobile,Fitness,2,23,1,1,0,0,1,170,Awareness,0
+HS-10797,Emma,Thompson,emma.thompson6@me.com,United States,Paid Search,Desktop,Home Decor,3,370,2,0,0,0,1,96,Consideration,0
+HS-10798,Oliver,Robinson,oliver.robinson36@hotmail.com,Germany,Referral,Mobile,Supplements,13,585,2,1,2,0,4,131,Purchase Intent,1
+HS-10799,Mason,Robinson,mason.robinson17@gmail.com,United Kingdom,Email Campaign,Mobile,Pet Products,2,31,8,4,0,0,1,109,Consideration,0
+HS-10800,Elijah,Johnson,elijah.johnson65@outlook.com,Netherlands,Direct,Mobile,Home Decor,2,720,1,1,0,0,1,176,Consideration,0
+HS-10801,Amelia,Brown,amelia.brown90@icloud.com,Canada,Referral,Mobile,Home Decor,1,86,3,1,0,0,1,81,Awareness,0
+HS-10802,Emma,Miller,emma.miller49@icloud.com,Canada,Email Campaign,Mobile,Skincare,8,10,2,0,3,1,5,157,Purchase Intent,0
+HS-10803,Ethan,Thompson,ethan.thompson34@yahoo.com,United Kingdom,Email Campaign,Desktop,Apparel,1,90,1,0,0,0,1,121,Awareness,0
+HS-10804,Mia,Anderson,mia.anderson24@hotmail.com,United States,Referral,Mobile,Home Decor,3,10,4,1,0,0,1,54,Awareness,0
+HS-10805,Chloe,Anderson,chloe.anderson47@me.com,Australia,Organic Search,Desktop,Home Decor,3,159,5,0,0,0,1,72,Consideration,0
+HS-10806,Evelyn,Jones,evelyn.jones74@protonmail.com,Canada,Organic Search,Desktop,Supplements,3,68,0,0,0,0,2,26,Awareness,0
+HS-10807,Sebastian,Davis,sebastian.davis72@hotmail.com,Canada,Organic Search,Desktop,Food & Beverage,14,84,3,0,2,1,3,38,Purchase Intent,0
+HS-10808,Henry,Jones,henry.jones61@me.com,Canada,Referral,Tablet,Skincare,7,284,1,1,2,1,4,128,Purchase Intent,1
+HS-10809,Zoey,Martin,zoey.martin69@protonmail.com,Sweden,Organic Search,Mobile,Apparel,2,256,6,2,0,0,1,125,Consideration,0
+HS-10810,Elijah,Robinson,elijah.robinson7@hotmail.com,United Kingdom,Organic Search,Mobile,Skincare,6,626,0,0,0,0,7,177,Consideration,1
+HS-10811,Sophia,Wilson,sophia.wilson61@me.com,Spain,Email Campaign,Mobile,Fitness,6,132,0,0,1,1,1,86,Consideration,0
+HS-10812,Logan,Thompson,logan.thompson72@me.com,Canada,Organic Search,Mobile,Apparel,5,161,5,3,2,1,1,106,Purchase Intent,1
+HS-10813,Daniel,Clark,daniel.clark26@icloud.com,Netherlands,Organic Search,Desktop,Pet Products,4,60,0,0,2,0,1,138,Consideration,1
+HS-10814,Chloe,Moore,chloe.moore46@outlook.com,United States,Email Campaign,Desktop,Fitness,1,345,8,6,0,0,1,131,Consideration,0
+HS-10815,Henry,White,henry.white11@hotmail.com,United States,Organic Search,Desktop,Pet Products,2,195,2,1,0,0,1,74,Awareness,0
+HS-10816,Ava,Garcia,ava.garcia82@me.com,Australia,Influencer,Mobile,Apparel,1,549,0,0,0,0,1,108,Awareness,0
+HS-10817,Evelyn,Thomas,evelyn.thomas10@gmail.com,United States,Influencer,Desktop,Supplements,5,55,0,0,1,1,1,81,Consideration,0
+HS-10818,James,Wilson,james.wilson78@protonmail.com,France,Social Media,Desktop,Home Decor,6,77,1,0,2,1,6,114,Purchase Intent,0
+HS-10819,Logan,Robinson,logan.robinson67@hotmail.com,United Kingdom,Organic Search,Desktop,Home Decor,6,421,3,0,1,1,3,6,Purchase Intent,1
+HS-10820,Mason,Wilson,mason.wilson96@protonmail.com,United Kingdom,Social Media,Mobile,Fitness,3,26,4,3,0,0,3,21,Awareness,0
+HS-10821,Charlotte,Brown,charlotte.brown13@gmail.com,United States,Paid Search,Tablet,Home Decor,6,280,4,3,1,1,1,7,Purchase Intent,0
+HS-10822,Harper,Williams,harper.williams14@outlook.com,United States,Affiliate,Desktop,Pet Products,3,153,2,0,0,0,1,40,Awareness,0
+HS-10823,Michael,Thomas,michael.thomas40@yahoo.com,United Kingdom,Organic Search,Mobile,Supplements,2,201,4,2,0,0,1,73,Consideration,0
+HS-10824,Ava,Jones,ava.jones68@me.com,Canada,Organic Search,Mobile,Supplements,12,206,0,0,2,1,2,170,Purchase Intent,1
+HS-10825,Michael,Taylor,michael.taylor61@hotmail.com,Australia,Email Campaign,Tablet,Food & Beverage,8,141,0,0,1,1,2,70,Consideration,0
+HS-10826,Ava,Thompson,ava.thompson23@icloud.com,United Kingdom,Referral,Desktop,Pet Products,4,216,6,2,0,0,1,117,Consideration,0
+HS-10827,Sarah,Robinson,sarah.robinson56@icloud.com,Italy,Social Media,Desktop,Fitness,14,49,2,1,1,0,4,80,Purchase Intent,0
+HS-10828,Oliver,Thompson,oliver.thompson30@me.com,United States,Organic Search,Desktop,Skincare,1,93,3,1,0,0,1,114,Awareness,0
+HS-10829,Lucas,Wilson,lucas.wilson20@outlook.com,United Kingdom,Social Media,Mobile,Skincare,2,175,0,0,0,0,1,1,Awareness,0
+HS-10830,Chloe,Jones,chloe.jones45@outlook.com,United States,Social Media,Tablet,Home Decor,4,17,7,3,1,1,1,177,Consideration,0
+HS-10831,Chloe,Harris,chloe.harris39@gmail.com,United Kingdom,Social Media,Mobile,Food & Beverage,8,627,4,1,1,1,2,75,Purchase Intent,0
+HS-10832,Sebastian,Smith,sebastian.smith71@outlook.com,France,Social Media,Mobile,Supplements,5,80,5,3,1,1,5,144,Consideration,0
+HS-10833,Mason,Garcia,mason.garcia92@protonmail.com,Australia,Paid Search,Mobile,Fitness,2,33,4,2,0,0,1,100,Awareness,0
+HS-10834,Mason,Wilson,mason.wilson11@hotmail.com,United States,Organic Search,Desktop,Fitness,2,56,1,1,0,0,1,62,Awareness,0
+HS-10835,Sebastian,Clark,sebastian.clark89@protonmail.com,Italy,Organic Search,Mobile,Apparel,4,105,1,1,2,1,1,137,Consideration,0
+HS-10836,Lucas,Miller,lucas.miller9@yahoo.com,United States,Paid Search,Mobile,Supplements,14,150,5,1,1,1,1,164,Purchase Intent,1
+HS-10837,Amelia,Wilson,amelia.wilson90@icloud.com,Australia,Paid Search,Desktop,Home Decor,5,125,7,6,1,1,1,5,Purchase Intent,1
+HS-10838,Elijah,Smith,elijah.smith24@gmail.com,Italy,Email Campaign,Desktop,Apparel,4,21,0,0,0,0,2,69,Awareness,0
+HS-10839,Amelia,Smith,amelia.smith30@gmail.com,United Kingdom,Social Media,Tablet,Supplements,3,28,1,0,0,0,1,4,Awareness,0
+HS-10840,Mia,Jackson,mia.jackson40@me.com,Canada,Paid Search,Tablet,Food & Beverage,3,20,2,1,0,0,1,128,Awareness,0
+HS-10841,Amelia,Johnson,amelia.johnson43@gmail.com,United States,Social Media,Tablet,Food & Beverage,1,88,0,0,0,0,1,38,Awareness,0
+HS-10842,Chloe,Thomas,chloe.thomas10@icloud.com,United Kingdom,Organic Search,Tablet,Home Decor,3,75,1,1,0,0,2,47,Awareness,0
+HS-10843,Lily,Wilson,lily.wilson49@me.com,France,Paid Search,Mobile,Skincare,3,458,6,2,0,0,1,32,Consideration,0
+HS-10844,Grace,Davis,grace.davis50@me.com,France,Organic Search,Mobile,Home Decor,9,145,2,1,1,1,4,9,Consideration,1
+HS-10845,Henry,Brown,henry.brown67@protonmail.com,France,Influencer,Mobile,Supplements,13,30,4,2,1,1,8,175,Purchase Intent,0
+HS-10846,Michael,Taylor,michael.taylor21@protonmail.com,Germany,Organic Search,Mobile,Fitness,3,55,1,1,0,0,1,11,Awareness,0
+HS-10847,Elijah,Martin,elijah.martin16@outlook.com,Germany,Organic Search,Mobile,Home Decor,5,127,1,1,1,0,1,51,Consideration,0
+HS-10848,Liam,Miller,liam.miller15@yahoo.com,United States,Email Campaign,Mobile,Fitness,2,10,10,4,0,0,1,112,Consideration,0
+HS-10849,Ethan,Wilson,ethan.wilson75@gmail.com,United Kingdom,Organic Search,Mobile,Home Decor,9,49,1,1,0,0,3,63,Awareness,1
+HS-10850,Liam,Robinson,liam.robinson89@hotmail.com,United Kingdom,Affiliate,Tablet,Fitness,3,223,1,1,0,0,1,153,Awareness,0
+HS-10851,Chloe,Williams,chloe.williams32@yahoo.com,Canada,Paid Search,Mobile,Home Decor,9,11,5,2,2,1,3,159,Purchase Intent,1
+HS-10852,Chloe,Johnson,chloe.johnson8@outlook.com,France,Organic Search,Mobile,Fitness,4,168,1,1,2,1,1,138,Purchase Intent,0
+HS-10853,Ava,Harris,ava.harris30@outlook.com,United States,Social Media,Desktop,Pet Products,13,102,1,0,1,0,2,89,Consideration,0
+HS-10854,Amelia,Miller,amelia.miller3@protonmail.com,United States,Organic Search,Tablet,Home Decor,3,22,2,0,0,0,2,92,Awareness,0
+HS-10855,Isabella,Johnson,isabella.johnson63@protonmail.com,Canada,Organic Search,Mobile,Home Decor,6,78,0,0,1,0,1,139,Consideration,0
+HS-10856,Sophia,Robinson,sophia.robinson24@icloud.com,United States,Paid Search,Mobile,Apparel,2,231,0,0,0,0,1,83,Awareness,0
+HS-10857,Isabella,Clark,isabella.clark71@yahoo.com,Germany,Affiliate,Tablet,Skincare,1,220,0,0,0,0,1,136,Awareness,0
+HS-10858,James,Wilson,james.wilson70@outlook.com,United States,Paid Search,Desktop,Home Decor,5,21,0,0,1,1,1,164,Consideration,0
+HS-10859,Henry,Garcia,henry.garcia3@icloud.com,United States,Organic Search,Mobile,Food & Beverage,2,354,3,1,0,0,1,94,Consideration,0
+HS-10860,Mason,Taylor,mason.taylor93@gmail.com,United States,Referral,Desktop,Fitness,3,514,1,1,0,0,1,138,Consideration,0
+HS-10861,Sophia,Martin,sophia.martin88@hotmail.com,United States,Paid Search,Mobile,Food & Beverage,4,54,1,1,1,0,1,157,Consideration,0
+HS-10862,Lucas,Taylor,lucas.taylor15@gmail.com,United Kingdom,Paid Search,Mobile,Pet Products,7,87,2,1,3,0,3,12,Purchase Intent,0
+HS-10863,Ava,Garcia,ava.garcia5@yahoo.com,United States,Organic Search,Desktop,Skincare,2,509,1,1,0,0,1,125,Consideration,1
+HS-10864,Liam,Robinson,liam.robinson83@me.com,United States,Paid Search,Desktop,Home Decor,8,173,5,3,1,0,1,135,Purchase Intent,0
+HS-10865,Evelyn,Wilson,evelyn.wilson7@outlook.com,United States,Direct,Desktop,Supplements,2,102,3,1,0,0,1,156,Awareness,0
+HS-10866,Emma,Miller,emma.miller84@hotmail.com,United States,Email Campaign,Mobile,Food & Beverage,5,231,5,1,2,1,1,164,Purchase Intent,1
+HS-10867,Elijah,Jackson,elijah.jackson48@me.com,United Kingdom,Email Campaign,Desktop,Fitness,10,196,6,1,1,1,7,158,Purchase Intent,1
+HS-10868,Liam,Williams,liam.williams39@gmail.com,Australia,Social Media,Desktop,Supplements,5,384,2,2,0,0,1,133,Consideration,1
+HS-10869,Henry,Davis,henry.davis69@hotmail.com,Sweden,Organic Search,Desktop,Supplements,5,400,5,4,2,1,3,169,Purchase Intent,1
+HS-10870,Sarah,Garcia,sarah.garcia72@protonmail.com,France,Social Media,Mobile,Pet Products,6,83,2,1,1,1,1,28,Consideration,0
+HS-10871,Evelyn,Anderson,evelyn.anderson87@hotmail.com,Spain,Paid Search,Mobile,Fitness,2,21,0,0,0,0,1,171,Awareness,0
+HS-10872,Noah,Garcia,noah.garcia24@icloud.com,United States,Organic Search,Mobile,Home Decor,8,208,2,1,1,1,5,169,Consideration,1
+HS-10873,Aiden,White,aiden.white46@outlook.com,Netherlands,Paid Search,Mobile,Pet Products,2,178,4,2,0,0,1,84,Consideration,0
+HS-10874,Lucas,Jackson,lucas.jackson93@outlook.com,United States,Email Campaign,Desktop,Pet Products,8,15,3,1,2,1,1,140,Purchase Intent,1
+HS-10875,Chloe,Thompson,chloe.thompson96@outlook.com,United States,Paid Search,Mobile,Apparel,12,152,0,0,1,0,1,115,Consideration,0
+HS-10876,Emma,Johnson,emma.johnson37@icloud.com,Canada,Email Campaign,Mobile,Skincare,5,119,2,0,1,1,2,78,Consideration,1
+HS-10877,Mason,Miller,mason.miller41@gmail.com,Australia,Paid Search,Mobile,Food & Beverage,1,18,1,1,0,0,1,177,Awareness,0
+HS-10878,Michael,Thompson,michael.thompson66@icloud.com,United States,Organic Search,Mobile,Pet Products,1,65,4,2,0,0,1,147,Awareness,0
+HS-10879,Liam,White,liam.white46@yahoo.com,United Kingdom,Organic Search,Desktop,Supplements,4,10,1,0,1,1,2,150,Consideration,0
+HS-10880,Isabella,Moore,isabella.moore12@icloud.com,Spain,Referral,Mobile,Home Decor,3,568,3,2,0,0,1,146,Consideration,0
+HS-10881,Henry,Williams,henry.williams93@outlook.com,United Kingdom,Email Campaign,Mobile,Food & Beverage,1,490,0,0,0,0,1,124,Awareness,0
+HS-10882,Lily,Robinson,lily.robinson13@icloud.com,United States,Organic Search,Desktop,Fitness,2,19,4,4,0,0,1,77,Awareness,1
+HS-10883,Sebastian,Robinson,sebastian.robinson49@gmail.com,United States,Social Media,Desktop,Food & Beverage,12,126,0,0,1,1,2,86,Consideration,0
+HS-10884,Lily,Jackson,lily.jackson54@me.com,United States,Influencer,Mobile,Skincare,9,44,1,1,1,0,1,59,Consideration,0
+HS-10885,Daniel,Clark,daniel.clark2@protonmail.com,Australia,Email Campaign,Mobile,Food & Beverage,1,315,4,0,0,0,2,162,Consideration,0
+HS-10886,James,Martin,james.martin6@outlook.com,Canada,Social Media,Tablet,Pet Products,6,164,1,1,2,0,1,84,Purchase Intent,1
+HS-10887,Mason,Jones,mason.jones7@protonmail.com,Australia,Email Campaign,Mobile,Fitness,8,38,0,0,2,0,1,115,Consideration,0
+HS-10888,Evelyn,Martin,evelyn.martin12@yahoo.com,France,Organic Search,Mobile,Home Decor,3,84,6,2,0,0,2,75,Consideration,0
+HS-10889,Ava,Jones,ava.jones44@gmail.com,United States,Social Media,Desktop,Home Decor,6,127,3,0,0,0,3,147,Consideration,0
+HS-10890,Elijah,Thomas,elijah.thomas34@gmail.com,Canada,Email Campaign,Mobile,Home Decor,5,227,1,0,1,1,2,179,Consideration,1
+HS-10891,Ava,Harris,ava.harris72@yahoo.com,Netherlands,Organic Search,Mobile,Home Decor,8,72,1,1,1,1,5,147,Consideration,1
+HS-10892,Aiden,Martin,aiden.martin32@yahoo.com,Australia,Social Media,Mobile,Skincare,1,160,7,4,0,0,1,69,Consideration,0
+HS-10893,Mia,Robinson,mia.robinson12@gmail.com,United Kingdom,Organic Search,Mobile,Fitness,5,216,2,2,2,1,1,94,Purchase Intent,1
+HS-10894,Mia,Anderson,mia.anderson77@protonmail.com,United States,Organic Search,Mobile,Skincare,1,216,2,1,0,0,1,79,Awareness,0
+HS-10895,Logan,Clark,logan.clark57@icloud.com,Canada,Referral,Mobile,Supplements,5,439,3,1,3,1,1,60,Purchase Intent,1
+HS-10896,Logan,Jones,logan.jones97@protonmail.com,United States,Affiliate,Desktop,Food & Beverage,5,322,4,1,1,1,1,14,Purchase Intent,1
+HS-10897,Aiden,Jones,aiden.jones37@gmail.com,Australia,Paid Search,Mobile,Apparel,7,139,8,6,3,0,2,29,Purchase Intent,1
+HS-10898,Oliver,Smith,oliver.smith43@yahoo.com,Australia,Social Media,Mobile,Fitness,4,112,2,2,1,1,2,53,Consideration,0
+HS-10899,Chloe,Wilson,chloe.wilson71@hotmail.com,United States,Paid Search,Mobile,Pet Products,6,458,3,1,0,0,1,37,Consideration,0
+HS-10900,Jack,Smith,jack.smith49@icloud.com,United States,Social Media,Desktop,Fitness,7,195,0,0,0,0,1,135,Awareness,1
+HS-10901,Ethan,Johnson,ethan.johnson37@yahoo.com,Australia,Organic Search,Desktop,Food & Beverage,1,57,1,0,0,0,1,179,Awareness,0
+HS-10902,Liam,White,liam.white84@gmail.com,United States,Direct,Desktop,Skincare,4,67,5,1,2,1,2,70,Purchase Intent,0
+HS-10903,Michael,Anderson,michael.anderson14@gmail.com,Sweden,Affiliate,Mobile,Apparel,14,10,3,1,0,0,2,167,Consideration,0
+HS-10904,Charlotte,Martin,charlotte.martin91@gmail.com,United States,Influencer,Mobile,Apparel,11,91,3,2,2,1,6,153,Purchase Intent,1
+HS-10905,Ethan,Miller,ethan.miller65@hotmail.com,United States,Social Media,Mobile,Pet Products,2,155,2,0,0,0,1,6,Awareness,1
+HS-10906,Michael,Martin,michael.martin40@outlook.com,United Kingdom,Organic Search,Mobile,Home Decor,3,15,2,2,0,0,1,101,Awareness,0
+HS-10907,Emma,Anderson,emma.anderson88@outlook.com,Australia,Influencer,Mobile,Apparel,4,21,0,0,3,0,1,61,Purchase Intent,0
+HS-10908,Harper,Wilson,harper.wilson8@protonmail.com,United Kingdom,Referral,Desktop,Apparel,3,121,4,2,0,0,1,100,Consideration,0
+HS-10909,Lily,Smith,lily.smith72@outlook.com,United States,Paid Search,Desktop,Supplements,4,257,1,1,2,1,1,101,Purchase Intent,0
+HS-10910,Olivia,Thomas,olivia.thomas67@protonmail.com,United Kingdom,Influencer,Mobile,Pet Products,8,342,3,0,0,0,2,161,Consideration,0
+HS-10911,Lucas,Davis,lucas.davis74@yahoo.com,United Kingdom,Organic Search,Desktop,Home Decor,3,360,5,2,0,0,1,80,Consideration,0
+HS-10912,Mia,White,mia.white70@yahoo.com,United States,Organic Search,Desktop,Supplements,6,14,3,0,2,0,2,149,Purchase Intent,1
+HS-10913,Sebastian,Miller,sebastian.miller18@outlook.com,United States,Paid Search,Mobile,Fitness,4,203,0,0,0,0,3,135,Awareness,0
+HS-10914,Lucas,Jones,lucas.jones84@icloud.com,United States,Paid Search,Desktop,Supplements,5,40,1,0,0,0,5,82,Awareness,0
+HS-10915,Elijah,Brown,elijah.brown24@outlook.com,United States,Direct,Desktop,Food & Beverage,1,37,0,0,0,0,1,38,Awareness,0
+HS-10916,Chloe,Taylor,chloe.taylor53@hotmail.com,United States,Social Media,Mobile,Apparel,7,20,2,2,0,0,2,114,Awareness,0
+HS-10917,Lily,Wilson,lily.wilson20@me.com,Canada,Social Media,Mobile,Supplements,5,718,2,1,1,1,1,48,Consideration,1
+HS-10918,Aiden,Clark,aiden.clark35@icloud.com,United States,Social Media,Desktop,Pet Products,6,65,1,1,2,0,4,153,Purchase Intent,1
+HS-10919,Jack,Smith,jack.smith46@gmail.com,United States,Paid Search,Desktop,Fitness,8,39,2,1,0,0,2,123,Awareness,0
+HS-10920,Daniel,Clark,daniel.clark61@protonmail.com,United States,Organic Search,Desktop,Fitness,4,225,6,3,0,0,3,96,Consideration,1
+HS-10921,Charlotte,Harris,charlotte.harris61@yahoo.com,United States,Email Campaign,Tablet,Supplements,1,73,0,0,0,0,2,50,Awareness,0
+HS-10922,Lucas,Smith,lucas.smith35@hotmail.com,United Kingdom,Influencer,Mobile,Supplements,5,41,1,1,1,0,1,52,Consideration,0
+HS-10923,Olivia,Garcia,olivia.garcia57@me.com,United States,Social Media,Desktop,Pet Products,4,10,1,1,1,1,2,84,Consideration,0
+HS-10924,Zoey,Davis,zoey.davis55@hotmail.com,United Kingdom,Organic Search,Mobile,Food & Beverage,1,250,3,1,0,0,1,11,Awareness,0
+HS-10925,Lily,Thomas,lily.thomas93@outlook.com,United Kingdom,Direct,Desktop,Home Decor,8,243,3,1,1,0,5,147,Purchase Intent,0
+HS-10926,Harper,Johnson,harper.johnson67@gmail.com,Australia,Social Media,Mobile,Home Decor,4,764,4,1,3,1,1,11,Purchase Intent,0
+HS-10927,Mason,Martin,mason.martin69@hotmail.com,United Kingdom,Organic Search,Mobile,Fitness,11,157,1,0,0,0,6,11,Consideration,0
+HS-10928,Harper,Johnson,harper.johnson25@outlook.com,United States,Referral,Desktop,Home Decor,1,267,2,2,0,0,1,102,Awareness,0
+HS-10929,Chloe,Moore,chloe.moore60@yahoo.com,United Kingdom,Email Campaign,Desktop,Home Decor,7,107,1,1,4,1,4,14,Purchase Intent,0
+HS-10930,Zoey,Jones,zoey.jones60@me.com,Australia,Social Media,Desktop,Fitness,5,128,3,1,2,1,3,129,Purchase Intent,1
+HS-10931,Chloe,Robinson,chloe.robinson90@icloud.com,United Kingdom,Social Media,Mobile,Supplements,1,71,0,0,0,0,1,101,Awareness,0
+HS-10932,Amelia,Smith,amelia.smith23@hotmail.com,United States,Email Campaign,Desktop,Pet Products,11,101,2,1,1,0,3,52,Consideration,0
+HS-10933,Olivia,Wilson,olivia.wilson42@protonmail.com,United States,Organic Search,Mobile,Fitness,6,93,1,0,1,0,1,42,Consideration,0
+HS-10934,Noah,Williams,noah.williams15@protonmail.com,United States,Organic Search,Mobile,Home Decor,3,642,5,2,0,0,1,163,Consideration,0
+HS-10935,Harper,Thomas,harper.thomas94@me.com,Netherlands,Direct,Mobile,Pet Products,2,10,4,4,0,0,1,157,Awareness,0
+HS-10936,Charlotte,Thompson,charlotte.thompson49@gmail.com,Australia,Referral,Mobile,Food & Beverage,10,75,0,0,1,1,4,86,Consideration,0
+HS-10937,Jack,Jones,jack.jones21@me.com,United States,Organic Search,Tablet,Supplements,3,381,1,1,0,0,1,46,Consideration,0
+HS-10938,Liam,Jackson,liam.jackson40@outlook.com,Australia,Paid Search,Mobile,Fitness,2,160,2,2,0,0,1,115,Awareness,0
+HS-10939,Ethan,Brown,ethan.brown17@yahoo.com,Canada,Organic Search,Mobile,Skincare,9,32,0,0,4,0,3,65,Purchase Intent,1
+HS-10940,Oliver,Harris,oliver.harris70@me.com,United States,Social Media,Desktop,Skincare,1,14,2,1,0,0,1,156,Awareness,0
+HS-10941,Mason,Miller,mason.miller76@protonmail.com,Germany,Referral,Desktop,Home Decor,1,61,3,0,0,0,1,117,Awareness,0
+HS-10942,Olivia,Clark,olivia.clark77@gmail.com,United Kingdom,Social Media,Mobile,Supplements,6,322,0,0,1,0,2,72,Consideration,0
+HS-10943,Elijah,Miller,elijah.miller7@yahoo.com,Australia,Paid Search,Desktop,Supplements,1,86,3,2,0,0,1,15,Awareness,0
+HS-10944,Liam,Jones,liam.jones5@protonmail.com,Canada,Social Media,Mobile,Pet Products,14,172,0,0,1,0,3,77,Purchase Intent,1
+HS-10945,Olivia,Johnson,olivia.johnson14@hotmail.com,United States,Organic Search,Mobile,Supplements,2,207,4,2,0,0,1,42,Consideration,0
+HS-10946,Aiden,Clark,aiden.clark74@me.com,Canada,Paid Search,Mobile,Pet Products,1,313,1,0,0,0,1,46,Awareness,0
+HS-10947,Henry,Robinson,henry.robinson47@gmail.com,United Kingdom,Paid Search,Desktop,Skincare,8,96,9,1,1,0,3,83,Purchase Intent,1
+HS-10948,Charlotte,Williams,charlotte.williams98@hotmail.com,Canada,Paid Search,Desktop,Food & Beverage,1,258,2,2,0,0,1,141,Awareness,0
+HS-10949,Oliver,Jones,oliver.jones16@protonmail.com,United Kingdom,Paid Search,Mobile,Food & Beverage,5,13,0,0,1,1,1,135,Consideration,0
+HS-10950,Sophia,Miller,sophia.miller79@gmail.com,Canada,Referral,Desktop,Skincare,4,265,0,0,1,0,1,162,Consideration,0
+HS-10951,Olivia,Harris,olivia.harris93@protonmail.com,Italy,Direct,Mobile,Pet Products,1,294,3,2,0,0,1,74,Consideration,0
+HS-10952,Daniel,Taylor,daniel.taylor34@icloud.com,United States,Influencer,Desktop,Pet Products,2,128,5,3,0,0,1,160,Consideration,0
+HS-10953,Ava,Clark,ava.clark73@hotmail.com,United States,Organic Search,Mobile,Pet Products,1,135,1,1,0,0,1,162,Awareness,0
+HS-10954,Sebastian,Garcia,sebastian.garcia79@yahoo.com,Australia,Influencer,Mobile,Fitness,3,79,2,1,0,0,1,75,Awareness,0
+HS-10955,Emma,Brown,emma.brown4@hotmail.com,Sweden,Email Campaign,Desktop,Fitness,5,210,0,0,1,0,2,54,Consideration,0
+HS-10956,Lucas,Jackson,lucas.jackson6@outlook.com,United States,Organic Search,Mobile,Apparel,2,19,0,0,0,0,1,144,Awareness,0
+HS-10957,Sophia,Smith,sophia.smith82@yahoo.com,United States,Direct,Tablet,Fitness,1,161,0,0,0,0,1,73,Awareness,0
+HS-10958,Olivia,Moore,olivia.moore39@icloud.com,Australia,Organic Search,Desktop,Pet Products,2,17,4,1,0,0,1,83,Awareness,0
+HS-10959,Noah,Taylor,noah.taylor44@hotmail.com,United Kingdom,Social Media,Tablet,Fitness,11,57,7,2,0,0,5,146,Consideration,0
+HS-10960,Emma,Garcia,emma.garcia25@outlook.com,Netherlands,Paid Search,Desktop,Food & Beverage,8,76,3,2,0,0,1,87,Consideration,0
+HS-10961,Oliver,Harris,oliver.harris5@protonmail.com,United States,Paid Search,Mobile,Supplements,4,201,1,0,0,0,1,124,Awareness,0
+HS-10962,Amelia,Thompson,amelia.thompson43@hotmail.com,Germany,Organic Search,Desktop,Food & Beverage,3,40,1,0,0,0,1,106,Awareness,0
+HS-10963,Liam,Martin,liam.martin39@icloud.com,United States,Social Media,Tablet,Fitness,1,27,9,4,0,0,1,174,Consideration,0
+HS-10964,Elijah,Smith,elijah.smith27@icloud.com,United States,Social Media,Desktop,Fitness,5,286,2,1,1,1,3,91,Consideration,1
+HS-10965,Ava,Wilson,ava.wilson4@outlook.com,Canada,Social Media,Mobile,Home Decor,4,25,5,3,1,0,1,43,Consideration,0
+HS-10966,Charlotte,Garcia,charlotte.garcia77@gmail.com,United Kingdom,Organic Search,Mobile,Food & Beverage,4,60,1,1,1,0,1,79,Consideration,0
+HS-10967,Mia,Johnson,mia.johnson35@hotmail.com,United States,Paid Search,Mobile,Skincare,2,189,4,0,0,0,1,128,Consideration,0
+HS-10968,Logan,White,logan.white39@yahoo.com,Canada,Paid Search,Mobile,Pet Products,10,524,1,0,1,1,4,29,Purchase Intent,1
+HS-10969,Liam,Miller,liam.miller12@hotmail.com,United States,Organic Search,Mobile,Pet Products,5,10,3,1,0,0,2,7,Awareness,0
+HS-10970,Zoey,Martin,zoey.martin20@yahoo.com,United States,Social Media,Mobile,Apparel,3,10,4,3,0,0,1,124,Awareness,0
+HS-10971,Harper,Moore,harper.moore42@yahoo.com,France,Social Media,Desktop,Food & Beverage,1,138,1,0,0,0,1,26,Awareness,0
+HS-10972,Harper,Jones,harper.jones27@protonmail.com,France,Referral,Mobile,Skincare,12,104,1,1,2,1,3,134,Purchase Intent,1
+HS-10973,James,Johnson,james.johnson88@me.com,Canada,Paid Search,Mobile,Pet Products,6,73,1,1,2,0,1,86,Purchase Intent,1
+HS-10974,Liam,Brown,liam.brown67@me.com,France,Email Campaign,Desktop,Fitness,4,347,3,1,2,0,1,6,Purchase Intent,0
+HS-10975,James,Miller,james.miller42@yahoo.com,United States,Influencer,Mobile,Supplements,2,754,2,0,0,0,1,74,Consideration,0
+HS-10976,Mia,White,mia.white86@gmail.com,Canada,Organic Search,Desktop,Apparel,12,77,2,2,1,1,4,71,Consideration,1
+HS-10977,Aiden,Thompson,aiden.thompson66@gmail.com,United States,Paid Search,Desktop,Supplements,6,70,0,0,2,1,2,141,Consideration,0
+HS-10978,Ava,Moore,ava.moore74@yahoo.com,Canada,Referral,Mobile,Supplements,3,175,1,0,0,0,1,19,Awareness,0
+HS-10979,Zoey,Taylor,zoey.taylor70@hotmail.com,United States,Direct,Mobile,Skincare,4,77,3,1,0,0,2,34,Awareness,1
+HS-10980,Zoey,Johnson,zoey.johnson14@hotmail.com,Canada,Organic Search,Desktop,Skincare,8,10,3,2,0,0,1,23,Consideration,0
+HS-10981,Ethan,Clark,ethan.clark76@protonmail.com,United States,Paid Search,Mobile,Food & Beverage,4,458,4,2,0,0,1,177,Consideration,0
+HS-10982,Aiden,Anderson,aiden.anderson40@outlook.com,Spain,Organic Search,Mobile,Food & Beverage,5,103,1,1,0,0,3,51,Awareness,0
+HS-10983,Jack,Thompson,jack.thompson11@me.com,United States,Email Campaign,Desktop,Food & Beverage,7,166,0,0,1,1,2,34,Consideration,1
+HS-10984,Sebastian,White,sebastian.white13@hotmail.com,United States,Paid Search,Mobile,Apparel,3,67,0,0,0,0,1,176,Awareness,0
+HS-10985,Chloe,White,chloe.white61@yahoo.com,Spain,Affiliate,Tablet,Supplements,3,99,0,0,0,0,1,37,Awareness,0
+HS-10986,Aiden,Wilson,aiden.wilson47@hotmail.com,Spain,Organic Search,Desktop,Supplements,5,10,0,0,0,0,1,180,Awareness,0
+HS-10987,Mia,Taylor,mia.taylor59@hotmail.com,United States,Organic Search,Mobile,Skincare,8,163,4,1,0,0,3,17,Consideration,0
+HS-10988,Logan,Harris,logan.harris60@me.com,France,Social Media,Mobile,Supplements,4,122,1,1,0,0,1,73,Awareness,0
+HS-10989,Aiden,Robinson,aiden.robinson17@icloud.com,Germany,Email Campaign,Mobile,Skincare,8,387,8,2,1,1,3,28,Purchase Intent,1
+HS-10990,Sarah,Williams,sarah.williams39@icloud.com,United States,Paid Search,Mobile,Home Decor,4,214,4,1,0,0,2,103,Consideration,0
+HS-10991,Mason,Clark,mason.clark32@icloud.com,United States,Influencer,Desktop,Supplements,8,82,1,1,1,0,3,99,Consideration,1
+HS-10992,Sophia,Robinson,sophia.robinson56@me.com,France,Social Media,Mobile,Home Decor,4,195,1,1,2,0,3,88,Purchase Intent,1
+HS-10993,Mason,Garcia,mason.garcia85@protonmail.com,Netherlands,Social Media,Mobile,Skincare,3,93,2,0,0,0,2,147,Awareness,0
+HS-10994,Noah,Robinson,noah.robinson77@hotmail.com,Italy,Social Media,Tablet,Apparel,6,43,4,1,1,0,3,114,Consideration,1
+HS-10995,Charlotte,Williams,charlotte.williams77@gmail.com,United Kingdom,Organic Search,Desktop,Fitness,7,482,1,1,0,0,5,153,Consideration,0
+HS-10996,Charlotte,Taylor,charlotte.taylor64@protonmail.com,Netherlands,Organic Search,Mobile,Fitness,6,274,2,1,1,1,2,56,Consideration,0
+HS-10997,Zoey,Robinson,zoey.robinson97@protonmail.com,United States,Social Media,Mobile,Food & Beverage,5,81,2,2,0,0,3,1,Awareness,0
+HS-10998,Jack,Jones,jack.jones58@icloud.com,Spain,Paid Search,Desktop,Apparel,4,93,0,0,2,1,4,148,Consideration,0
+HS-10999,Sophia,Taylor,sophia.taylor39@icloud.com,United States,Social Media,Mobile,Food & Beverage,1,627,3,1,0,0,1,174,Consideration,0
+HS-11000,Michael,Jackson,michael.jackson92@outlook.com,Spain,Organic Search,Mobile,Skincare,7,70,1,1,2,0,2,157,Purchase Intent,0
+HS-11001,Charlotte,Jones,charlotte.jones38@gmail.com,Sweden,Organic Search,Desktop,Apparel,5,302,1,1,2,0,4,14,Purchase Intent,1
+HS-11002,Elijah,Anderson,elijah.anderson15@me.com,United States,Email Campaign,Tablet,Apparel,1,123,5,4,0,0,1,8,Awareness,0
+HS-11003,Grace,Robinson,grace.robinson51@protonmail.com,United States,Organic Search,Mobile,Apparel,4,80,5,1,1,0,4,104,Consideration,0
+HS-11004,Elijah,Miller,elijah.miller85@yahoo.com,Spain,Email Campaign,Tablet,Home Decor,7,118,2,1,1,1,1,143,Consideration,0
+HS-11005,Michael,Anderson,michael.anderson54@yahoo.com,United States,Paid Search,Tablet,Apparel,19,313,3,1,0,0,7,172,Purchase Intent,1
+HS-11006,Emma,Williams,emma.williams83@gmail.com,United States,Social Media,Tablet,Supplements,3,314,2,1,0,0,1,125,Consideration,0
+HS-11007,Ava,Williams,ava.williams18@protonmail.com,France,Referral,Mobile,Food & Beverage,1,66,0,0,0,0,1,107,Awareness,0
+HS-11008,Zoey,Clark,zoey.clark55@icloud.com,United States,Email Campaign,Mobile,Supplements,8,138,5,2,1,1,2,109,Purchase Intent,0
+HS-11009,Amelia,Thomas,amelia.thomas46@yahoo.com,Canada,Email Campaign,Mobile,Supplements,1,52,5,0,0,0,2,109,Awareness,0
+HS-11010,Evelyn,Harris,evelyn.harris94@yahoo.com,Canada,Email Campaign,Mobile,Fitness,2,274,1,0,0,0,1,129,Awareness,0
+HS-11011,Michael,Thompson,michael.thompson74@outlook.com,United States,Email Campaign,Mobile,Skincare,2,185,1,0,0,0,1,10,Awareness,0
+HS-11012,Grace,Anderson,grace.anderson15@icloud.com,United Kingdom,Referral,Desktop,Home Decor,2,241,4,3,0,0,1,177,Consideration,1
+HS-11013,Henry,Martin,henry.martin97@me.com,United States,Social Media,Desktop,Apparel,3,218,1,1,0,0,2,120,Awareness,0
+HS-11014,Harper,Clark,harper.clark12@yahoo.com,United States,Organic Search,Desktop,Home Decor,8,33,1,1,0,0,2,162,Awareness,0
+HS-11015,Jack,Williams,jack.williams88@protonmail.com,United Kingdom,Organic Search,Mobile,Pet Products,4,38,0,0,1,0,2,80,Consideration,0
+HS-11016,Zoey,Taylor,zoey.taylor69@me.com,United States,Email Campaign,Desktop,Skincare,4,169,5,1,3,1,1,132,Purchase Intent,0
+HS-11017,Evelyn,Taylor,evelyn.taylor54@outlook.com,United States,Email Campaign,Mobile,Food & Beverage,4,10,0,0,1,1,3,43,Consideration,1
+HS-11018,Michael,Clark,michael.clark96@outlook.com,United States,Organic Search,Desktop,Fitness,1,138,0,0,0,0,1,145,Awareness,0
+HS-11019,Sarah,Harris,sarah.harris75@yahoo.com,United States,Influencer,Desktop,Pet Products,4,124,1,1,1,1,1,75,Consideration,0
+HS-11020,Aiden,Smith,aiden.smith37@hotmail.com,United States,Paid Search,Desktop,Skincare,4,18,1,0,1,1,1,20,Consideration,0
+HS-11021,Isabella,Wilson,isabella.wilson17@icloud.com,United Kingdom,Referral,Desktop,Apparel,1,289,4,2,0,0,1,71,Consideration,0
+HS-11022,Emma,Brown,emma.brown78@yahoo.com,United States,Paid Search,Mobile,Pet Products,8,195,1,1,0,0,3,39,Consideration,0
+HS-11023,Logan,Garcia,logan.garcia34@me.com,Canada,Referral,Tablet,Fitness,4,53,0,0,1,1,1,47,Consideration,0
+HS-11024,Daniel,Johnson,daniel.johnson44@gmail.com,United States,Social Media,Mobile,Supplements,4,12,1,1,3,0,1,40,Purchase Intent,0
+HS-11025,Chloe,Jackson,chloe.jackson99@hotmail.com,Australia,Organic Search,Desktop,Supplements,2,132,4,0,0,0,2,170,Awareness,0
+HS-11026,Sarah,Garcia,sarah.garcia27@icloud.com,Australia,Organic Search,Mobile,Fitness,6,237,4,1,1,0,4,14,Consideration,0
+HS-11027,Chloe,Brown,chloe.brown7@yahoo.com,United States,Paid Search,Mobile,Home Decor,3,217,1,1,0,0,1,103,Awareness,0
+HS-11028,Oliver,Thompson,oliver.thompson30@hotmail.com,Australia,Organic Search,Desktop,Fitness,22,247,3,1,2,0,3,122,Purchase Intent,1
+HS-11029,Harper,Jackson,harper.jackson2@outlook.com,Spain,Social Media,Mobile,Food & Beverage,4,16,1,1,0,0,5,115,Awareness,0
+HS-11030,Mia,Martin,mia.martin88@gmail.com,United States,Direct,Mobile,Skincare,3,321,2,2,0,0,1,137,Consideration,0
+HS-11031,Daniel,Jackson,daniel.jackson79@protonmail.com,United States,Social Media,Mobile,Food & Beverage,1,357,0,0,0,0,1,70,Awareness,0
+HS-11032,Isabella,Brown,isabella.brown33@protonmail.com,Germany,Paid Search,Mobile,Pet Products,4,112,4,3,1,1,2,173,Consideration,0
+HS-11033,Henry,Robinson,henry.robinson99@yahoo.com,Canada,Paid Search,Mobile,Pet Products,5,99,3,2,0,0,3,87,Awareness,0
+HS-11034,Ethan,Taylor,ethan.taylor71@gmail.com,Canada,Organic Search,Tablet,Fitness,6,36,1,1,2,1,6,18,Consideration,1
+HS-11035,Noah,Martin,noah.martin14@protonmail.com,United States,Referral,Mobile,Home Decor,4,355,0,0,1,1,1,73,Consideration,0
+HS-11036,Liam,Smith,liam.smith80@gmail.com,United States,Referral,Desktop,Skincare,9,12,1,1,0,0,2,153,Awareness,0
+HS-11037,Lily,Miller,lily.miller77@protonmail.com,Sweden,Email Campaign,Mobile,Skincare,4,10,1,1,3,0,1,31,Purchase Intent,1
+HS-11038,Aiden,Jones,aiden.jones49@protonmail.com,United States,Social Media,Desktop,Food & Beverage,3,113,0,0,0,0,1,166,Awareness,0
+HS-11039,Ethan,Brown,ethan.brown90@yahoo.com,United States,Influencer,Desktop,Apparel,8,354,2,1,2,1,3,170,Purchase Intent,0
+HS-11040,Sarah,White,sarah.white36@me.com,Germany,Organic Search,Mobile,Home Decor,6,126,0,0,4,0,3,171,Purchase Intent,0
+HS-11041,Mia,Wilson,mia.wilson21@me.com,United States,Email Campaign,Mobile,Skincare,1,90,1,0,0,0,1,71,Awareness,0
+HS-11042,Charlotte,Thomas,charlotte.thomas43@gmail.com,Canada,Email Campaign,Mobile,Apparel,9,122,3,1,3,0,2,68,Purchase Intent,1
+HS-11043,Olivia,Harris,olivia.harris26@icloud.com,United States,Direct,Tablet,Home Decor,14,199,4,3,2,1,5,126,Purchase Intent,1
+HS-11044,Elijah,Jackson,elijah.jackson28@icloud.com,United States,Organic Search,Mobile,Fitness,2,168,0,0,0,0,2,28,Awareness,0
+HS-11045,Grace,Wilson,grace.wilson14@gmail.com,Germany,Paid Search,Mobile,Skincare,2,69,0,0,0,0,3,19,Awareness,0
+HS-11046,Isabella,White,isabella.white3@hotmail.com,United States,Social Media,Mobile,Supplements,4,135,1,0,2,0,1,1,Consideration,0
+HS-11047,Jack,Thomas,jack.thomas35@yahoo.com,Australia,Social Media,Mobile,Fitness,9,18,4,2,1,1,3,101,Consideration,0
+HS-11048,Harper,Harris,harper.harris62@hotmail.com,Canada,Email Campaign,Desktop,Home Decor,1,19,4,2,0,0,1,18,Awareness,0
+HS-11049,Emma,Thomas,emma.thomas89@me.com,United States,Paid Search,Desktop,Food & Beverage,1,216,4,3,0,0,1,124,Consideration,1
+HS-11050,Elijah,Anderson,elijah.anderson43@protonmail.com,United States,Email Campaign,Mobile,Apparel,1,209,0,0,0,0,1,103,Awareness,0
+HS-11051,Sarah,Williams,sarah.williams47@icloud.com,Australia,Referral,Mobile,Food & Beverage,1,483,6,1,0,0,1,88,Consideration,1
+HS-11052,Amelia,Moore,amelia.moore83@yahoo.com,Australia,Affiliate,Mobile,Supplements,4,206,5,1,3,0,1,99,Purchase Intent,0
+HS-11053,James,Thomas,james.thomas14@protonmail.com,United States,Paid Search,Desktop,Fitness,2,218,2,0,0,0,1,92,Awareness,0
+HS-11054,Zoey,White,zoey.white95@yahoo.com,Australia,Email Campaign,Desktop,Supplements,12,150,2,2,1,1,3,7,Purchase Intent,0
+HS-11055,Evelyn,Davis,evelyn.davis63@hotmail.com,United Kingdom,Social Media,Desktop,Skincare,9,27,0,0,0,0,4,139,Awareness,0
+HS-11056,Oliver,Thompson,oliver.thompson58@gmail.com,Sweden,Paid Search,Desktop,Skincare,4,280,0,0,2,1,1,87,Purchase Intent,0
+HS-11057,Liam,Thomas,liam.thomas16@yahoo.com,United Kingdom,Referral,Mobile,Food & Beverage,3,176,4,3,0,0,1,168,Consideration,0
+HS-11058,Amelia,Thompson,amelia.thompson20@protonmail.com,Canada,Email Campaign,Mobile,Pet Products,3,84,0,0,0,0,2,60,Awareness,0
+HS-11059,Liam,Jones,liam.jones63@protonmail.com,Sweden,Affiliate,Desktop,Skincare,3,555,3,2,0,0,1,121,Consideration,0
+HS-11060,Aiden,Johnson,aiden.johnson32@protonmail.com,United Kingdom,Paid Search,Mobile,Fitness,6,319,3,2,3,1,2,45,Purchase Intent,0
+HS-11061,Zoey,Moore,zoey.moore13@hotmail.com,Australia,Social Media,Mobile,Pet Products,4,493,1,1,0,0,1,44,Consideration,0
+HS-11062,Olivia,Brown,olivia.brown15@hotmail.com,Germany,Email Campaign,Mobile,Pet Products,1,480,1,0,0,0,1,158,Awareness,0
+HS-11063,Sebastian,Miller,sebastian.miller55@outlook.com,Sweden,Email Campaign,Mobile,Food & Beverage,2,193,1,0,0,0,1,174,Awareness,0
+HS-11064,Noah,Robinson,noah.robinson70@yahoo.com,France,Email Campaign,Mobile,Apparel,2,118,2,2,0,0,2,55,Awareness,0
+HS-11065,Evelyn,Garcia,evelyn.garcia43@gmail.com,Australia,Organic Search,Desktop,Skincare,4,97,0,0,2,1,2,107,Consideration,1
+HS-11066,Logan,Thompson,logan.thompson22@hotmail.com,Germany,Paid Search,Tablet,Supplements,2,309,3,2,0,0,1,149,Consideration,1
+HS-11067,Noah,Clark,noah.clark49@me.com,United States,Organic Search,Desktop,Supplements,12,94,8,2,0,0,3,5,Consideration,0
+HS-11068,Olivia,Smith,olivia.smith1@yahoo.com,France,Paid Search,Desktop,Skincare,8,10,2,0,1,0,4,152,Consideration,0
+HS-11069,Lucas,Harris,lucas.harris89@yahoo.com,United States,Social Media,Tablet,Supplements,3,414,0,0,0,0,4,37,Consideration,0
+HS-11070,Harper,White,harper.white53@yahoo.com,Netherlands,Direct,Mobile,Supplements,1,27,0,0,0,0,1,157,Awareness,0
+HS-11071,Aiden,Garcia,aiden.garcia92@hotmail.com,Netherlands,Direct,Tablet,Pet Products,2,158,5,4,0,0,1,23,Consideration,0
+HS-11072,Sebastian,Moore,sebastian.moore45@hotmail.com,Netherlands,Social Media,Desktop,Skincare,5,621,2,2,0,0,1,143,Consideration,0
+HS-11073,Noah,Martin,noah.martin13@icloud.com,United Kingdom,Social Media,Mobile,Apparel,3,139,1,0,0,0,2,139,Awareness,0
+HS-11074,Amelia,Miller,amelia.miller36@gmail.com,Netherlands,Social Media,Tablet,Supplements,4,505,0,0,1,1,1,39,Consideration,0
+HS-11075,Michael,Harris,michael.harris64@yahoo.com,United Kingdom,Social Media,Mobile,Supplements,5,166,1,0,2,0,3,12,Purchase Intent,1
+HS-11076,Logan,Moore,logan.moore27@hotmail.com,United States,Referral,Desktop,Apparel,7,598,4,1,0,0,2,86,Consideration,0
+HS-11077,Zoey,White,zoey.white6@gmail.com,Australia,Paid Search,Desktop,Fitness,11,364,0,0,1,1,4,138,Purchase Intent,1
+HS-11078,Sebastian,Smith,sebastian.smith63@icloud.com,United Kingdom,Paid Search,Tablet,Skincare,2,277,1,0,0,0,1,19,Awareness,0
+HS-11079,Henry,White,henry.white76@icloud.com,Canada,Email Campaign,Desktop,Apparel,3,170,1,1,0,0,1,108,Awareness,0
+HS-11080,Jack,Taylor,jack.taylor30@me.com,United Kingdom,Referral,Desktop,Skincare,10,179,0,0,2,1,2,26,Purchase Intent,1
+HS-11081,Lucas,Miller,lucas.miller49@yahoo.com,United States,Organic Search,Mobile,Skincare,1,195,1,1,0,0,1,121,Awareness,0
+HS-11082,Liam,Jackson,liam.jackson19@yahoo.com,Australia,Organic Search,Desktop,Pet Products,2,47,1,1,0,0,1,117,Awareness,0
+HS-11083,Logan,Jones,logan.jones59@protonmail.com,Netherlands,Referral,Desktop,Supplements,10,223,0,0,1,0,3,70,Consideration,0
+HS-11084,Ava,Johnson,ava.johnson89@icloud.com,United States,Social Media,Desktop,Skincare,6,91,0,0,1,1,1,29,Consideration,0
+HS-11085,Amelia,Jackson,amelia.jackson22@me.com,Australia,Organic Search,Tablet,Apparel,4,347,1,1,3,1,2,76,Purchase Intent,0
+HS-11086,Sebastian,Clark,sebastian.clark22@icloud.com,France,Organic Search,Desktop,Pet Products,5,93,0,0,2,0,1,23,Consideration,0
+HS-11087,Harper,Harris,harper.harris28@icloud.com,Germany,Paid Search,Mobile,Home Decor,2,115,1,1,0,0,1,119,Awareness,0
+HS-11088,Henry,Jackson,henry.jackson95@me.com,Sweden,Organic Search,Desktop,Supplements,6,45,1,0,1,1,1,112,Consideration,0
+HS-11089,Zoey,Robinson,zoey.robinson20@icloud.com,United States,Social Media,Desktop,Skincare,4,63,1,1,0,0,1,107,Awareness,0
+HS-11090,Liam,Harris,liam.harris94@me.com,United States,Direct,Desktop,Pet Products,3,392,5,3,0,0,1,9,Consideration,0
+HS-11091,Charlotte,Harris,charlotte.harris90@me.com,Canada,Email Campaign,Tablet,Skincare,3,10,0,0,0,0,1,116,Awareness,0
+HS-11092,Olivia,Thompson,olivia.thompson97@gmail.com,France,Direct,Mobile,Fitness,7,182,3,2,3,0,1,56,Purchase Intent,1
+HS-11093,James,Davis,james.davis83@gmail.com,Germany,Paid Search,Mobile,Skincare,6,286,0,0,2,1,1,79,Purchase Intent,1
+HS-11094,Amelia,Robinson,amelia.robinson96@icloud.com,United Kingdom,Direct,Mobile,Skincare,6,242,1,1,0,0,1,117,Consideration,0
+HS-11095,Ava,Thomas,ava.thomas24@me.com,United States,Affiliate,Desktop,Food & Beverage,8,61,0,0,0,0,2,95,Awareness,0
+HS-11096,Grace,Smith,grace.smith81@gmail.com,United States,Paid Search,Mobile,Home Decor,10,213,5,3,2,0,2,86,Purchase Intent,1
+HS-11097,James,Jackson,james.jackson97@outlook.com,Australia,Organic Search,Desktop,Fitness,3,467,1,0,0,0,1,157,Consideration,0
+HS-11098,Sebastian,Miller,sebastian.miller88@gmail.com,Germany,Paid Search,Desktop,Pet Products,9,33,7,1,1,0,3,15,Purchase Intent,1
+HS-11099,Michael,Anderson,michael.anderson7@gmail.com,United States,Direct,Desktop,Home Decor,5,62,0,0,1,1,3,159,Consideration,1
+HS-11100,Logan,Garcia,logan.garcia83@icloud.com,United States,Referral,Desktop,Fitness,3,163,4,0,0,0,1,18,Consideration,0
+HS-11101,Chloe,Miller,chloe.miller18@outlook.com,United States,Paid Search,Desktop,Supplements,2,77,1,0,0,0,1,139,Awareness,0
+HS-11102,Oliver,Robinson,oliver.robinson90@yahoo.com,United States,Paid Search,Tablet,Food & Beverage,7,102,1,0,1,0,3,58,Consideration,0
+HS-11103,Zoey,Wilson,zoey.wilson65@protonmail.com,United States,Organic Search,Mobile,Home Decor,1,249,4,2,0,0,1,71,Consideration,1
+HS-11104,Logan,Anderson,logan.anderson58@hotmail.com,United Kingdom,Social Media,Mobile,Pet Products,9,131,0,0,1,1,2,32,Consideration,0
+HS-11105,Elijah,Thompson,elijah.thompson38@hotmail.com,Australia,Paid Search,Mobile,Pet Products,11,79,1,1,3,1,1,173,Purchase Intent,0
+HS-11106,Sebastian,Williams,sebastian.williams25@hotmail.com,United Kingdom,Email Campaign,Mobile,Skincare,3,90,2,0,0,0,3,21,Awareness,0
+HS-11107,Ethan,Moore,ethan.moore10@gmail.com,United Kingdom,Email Campaign,Desktop,Supplements,4,77,2,0,0,0,2,71,Awareness,0
+HS-11108,Ava,Harris,ava.harris20@me.com,France,Paid Search,Desktop,Supplements,5,92,2,1,2,1,2,161,Purchase Intent,1
+HS-11109,Lucas,Thompson,lucas.thompson17@hotmail.com,United States,Influencer,Mobile,Apparel,8,242,3,2,1,1,1,166,Purchase Intent,1
+HS-11110,Sophia,Williams,sophia.williams3@me.com,United States,Social Media,Desktop,Food & Beverage,3,57,1,1,0,0,1,60,Awareness,0
+HS-11111,Harper,Taylor,harper.taylor53@icloud.com,Canada,Social Media,Tablet,Apparel,2,420,7,3,0,0,1,168,Consideration,0
+HS-11112,Mia,Harris,mia.harris76@protonmail.com,United States,Organic Search,Mobile,Fitness,2,26,2,1,0,0,1,136,Awareness,0
+HS-11113,Amelia,White,amelia.white39@icloud.com,Australia,Paid Search,Desktop,Supplements,5,118,0,0,1,0,1,79,Consideration,1
+HS-11114,Isabella,Davis,isabella.davis62@outlook.com,France,Paid Search,Mobile,Apparel,6,49,1,1,2,0,1,13,Consideration,1
+HS-11115,James,White,james.white22@icloud.com,United States,Organic Search,Desktop,Supplements,1,72,4,2,0,0,2,138,Awareness,0
+HS-11116,Ethan,Jones,ethan.jones21@yahoo.com,Canada,Organic Search,Mobile,Skincare,7,116,0,0,0,0,4,11,Awareness,0
+HS-11117,Evelyn,Jones,evelyn.jones57@outlook.com,Canada,Paid Search,Mobile,Apparel,4,97,7,3,3,1,2,144,Purchase Intent,0
+HS-11118,Jack,Taylor,jack.taylor45@yahoo.com,United States,Organic Search,Mobile,Apparel,2,60,0,0,0,0,1,115,Awareness,0
+HS-11119,Ethan,Thompson,ethan.thompson39@gmail.com,Italy,Organic Search,Desktop,Skincare,10,23,2,2,2,1,3,128,Purchase Intent,0
+HS-11120,Amelia,Taylor,amelia.taylor20@gmail.com,United States,Social Media,Mobile,Fitness,7,75,5,3,2,1,1,130,Purchase Intent,1
+HS-11121,Grace,Moore,grace.moore61@outlook.com,United Kingdom,Organic Search,Mobile,Food & Beverage,5,70,6,4,0,0,1,147,Consideration,0
+HS-11122,Sebastian,Robinson,sebastian.robinson94@hotmail.com,Sweden,Organic Search,Tablet,Apparel,3,265,0,0,0,0,1,177,Awareness,0
+HS-11123,Oliver,Johnson,oliver.johnson18@protonmail.com,Australia,Paid Search,Desktop,Pet Products,7,105,5,3,2,1,3,7,Purchase Intent,1
+HS-11124,Lily,Davis,lily.davis58@outlook.com,Australia,Social Media,Desktop,Skincare,10,82,0,0,1,1,5,156,Consideration,0
+HS-11125,Evelyn,Martin,evelyn.martin29@me.com,United States,Social Media,Desktop,Food & Beverage,2,619,1,1,0,0,1,72,Consideration,1
+HS-11126,Olivia,Thompson,olivia.thompson58@protonmail.com,Canada,Direct,Desktop,Fitness,9,32,2,2,2,0,5,132,Purchase Intent,1
+HS-11127,Oliver,Taylor,oliver.taylor78@icloud.com,Australia,Paid Search,Mobile,Pet Products,4,92,4,2,3,0,2,171,Purchase Intent,1
+HS-11128,Ava,Jackson,ava.jackson48@hotmail.com,Australia,Paid Search,Mobile,Apparel,13,18,0,0,2,1,6,89,Purchase Intent,1
+HS-11129,Amelia,Thompson,amelia.thompson12@yahoo.com,Canada,Email Campaign,Mobile,Fitness,2,111,1,0,0,0,1,114,Awareness,0
+HS-11130,Lucas,White,lucas.white37@yahoo.com,Spain,Social Media,Desktop,Food & Beverage,7,38,3,0,1,0,2,109,Consideration,0
+HS-11131,Lucas,Jones,lucas.jones76@icloud.com,United Kingdom,Social Media,Mobile,Skincare,1,282,0,0,0,0,1,37,Awareness,0
+HS-11132,Oliver,Martin,oliver.martin43@gmail.com,France,Social Media,Mobile,Pet Products,10,686,0,0,0,0,3,97,Consideration,1
+HS-11133,Lucas,Wilson,lucas.wilson54@yahoo.com,Spain,Email Campaign,Mobile,Pet Products,4,509,2,0,1,1,3,146,Consideration,0
+HS-11134,Ava,Miller,ava.miller24@me.com,Spain,Referral,Mobile,Home Decor,2,53,1,0,0,0,1,75,Awareness,0
+HS-11135,Liam,Moore,liam.moore75@outlook.com,Netherlands,Paid Search,Mobile,Home Decor,9,28,3,1,0,0,1,144,Consideration,0
+HS-11136,Mason,Smith,mason.smith1@yahoo.com,United States,Paid Search,Tablet,Apparel,6,71,0,0,1,1,3,164,Consideration,0
+HS-11137,Oliver,Brown,oliver.brown84@protonmail.com,France,Email Campaign,Mobile,Apparel,8,310,1,0,1,1,4,126,Consideration,0
+HS-11138,Sarah,Davis,sarah.davis4@gmail.com,United States,Organic Search,Mobile,Food & Beverage,1,37,2,2,0,0,1,71,Awareness,0
+HS-11139,Olivia,Clark,olivia.clark96@outlook.com,United States,Referral,Desktop,Pet Products,5,62,1,1,0,0,3,124,Awareness,0
+HS-11140,Daniel,Wilson,daniel.wilson81@protonmail.com,United States,Referral,Desktop,Home Decor,8,43,0,0,1,0,1,31,Consideration,0
+HS-11141,Henry,Robinson,henry.robinson3@me.com,United States,Referral,Desktop,Apparel,10,387,0,0,1,1,3,15,Purchase Intent,1
+HS-11142,Amelia,Jones,amelia.jones46@yahoo.com,Canada,Email Campaign,Desktop,Skincare,3,67,4,1,0,0,1,70,Awareness,0
+HS-11143,Sarah,Anderson,sarah.anderson7@outlook.com,United States,Social Media,Desktop,Apparel,2,90,1,0,0,0,1,136,Awareness,0
+HS-11144,Olivia,Martin,olivia.martin25@me.com,United States,Organic Search,Desktop,Fitness,8,10,5,2,1,1,3,25,Consideration,0
+HS-11145,Ethan,Thompson,ethan.thompson42@me.com,Canada,Organic Search,Mobile,Apparel,8,192,3,1,2,0,2,176,Purchase Intent,0
+HS-11146,Isabella,Anderson,isabella.anderson13@icloud.com,United States,Social Media,Mobile,Pet Products,2,591,0,0,0,0,1,91,Awareness,0
+HS-11147,Emma,Jones,emma.jones67@outlook.com,United States,Direct,Tablet,Apparel,2,14,4,1,0,0,1,125,Awareness,0
+HS-11148,Michael,Garcia,michael.garcia14@yahoo.com,United States,Paid Search,Desktop,Supplements,3,41,0,0,0,0,1,129,Awareness,0
+HS-11149,Sophia,Thompson,sophia.thompson79@protonmail.com,United States,Social Media,Tablet,Food & Beverage,4,39,0,0,1,0,1,137,Consideration,0
+HS-11150,Grace,Brown,grace.brown54@hotmail.com,United States,Influencer,Mobile,Skincare,6,233,2,1,0,0,1,30,Consideration,0
+HS-11151,Michael,Smith,michael.smith62@outlook.com,United States,Paid Search,Desktop,Apparel,2,90,2,0,0,0,1,177,Awareness,0
+HS-11152,Lily,White,lily.white77@icloud.com,Australia,Email Campaign,Mobile,Food & Beverage,2,174,3,2,0,0,1,88,Awareness,0
+HS-11153,James,Smith,james.smith96@me.com,United Kingdom,Influencer,Mobile,Skincare,4,183,2,1,4,1,2,178,Purchase Intent,1
+HS-11154,Mason,Moore,mason.moore17@yahoo.com,Australia,Organic Search,Mobile,Supplements,10,24,1,1,1,0,3,109,Consideration,0
+HS-11155,Sebastian,Brown,sebastian.brown10@gmail.com,Italy,Affiliate,Desktop,Food & Beverage,1,405,4,3,0,0,1,124,Consideration,0
+HS-11156,Liam,Miller,liam.miller14@gmail.com,United States,Email Campaign,Mobile,Food & Beverage,17,151,2,1,0,0,7,169,Consideration,0
+HS-11157,Liam,Harris,liam.harris16@outlook.com,Canada,Organic Search,Mobile,Skincare,16,60,0,0,2,1,6,171,Purchase Intent,1
+HS-11158,Noah,Brown,noah.brown78@yahoo.com,United States,Social Media,Mobile,Pet Products,7,191,3,3,1,0,1,48,Consideration,0
+HS-11159,Emma,Williams,emma.williams19@me.com,Australia,Organic Search,Mobile,Fitness,3,52,1,0,0,0,1,72,Awareness,0
+HS-11160,Logan,Anderson,logan.anderson21@me.com,Canada,Paid Search,Mobile,Pet Products,3,234,2,2,0,0,1,157,Awareness,0
+HS-11161,Evelyn,Williams,evelyn.williams13@me.com,United Kingdom,Organic Search,Mobile,Pet Products,18,199,0,0,2,0,4,136,Purchase Intent,1
+HS-11162,Sophia,Moore,sophia.moore22@me.com,United States,Paid Search,Desktop,Pet Products,1,199,2,1,0,0,1,2,Awareness,0
+HS-11163,Noah,Miller,noah.miller65@me.com,United Kingdom,Email Campaign,Desktop,Fitness,2,199,2,0,0,0,1,122,Awareness,0
+HS-11164,Evelyn,Garcia,evelyn.garcia57@protonmail.com,United States,Affiliate,Desktop,Skincare,7,12,3,2,0,0,1,47,Awareness,0
+HS-11165,Charlotte,Jackson,charlotte.jackson28@icloud.com,Australia,Organic Search,Desktop,Supplements,10,57,1,0,2,1,7,81,Purchase Intent,1
+HS-11166,Noah,Martin,noah.martin18@hotmail.com,Germany,Social Media,Desktop,Food & Beverage,8,50,2,0,1,1,1,74,Consideration,0
+HS-11167,Liam,Williams,liam.williams42@hotmail.com,United Kingdom,Social Media,Mobile,Skincare,1,24,1,0,0,0,1,99,Awareness,0
+HS-11168,Aiden,Moore,aiden.moore88@me.com,Germany,Paid Search,Mobile,Home Decor,1,177,5,2,0,0,1,58,Consideration,0
+HS-11169,James,Jackson,james.jackson25@me.com,United States,Direct,Desktop,Skincare,9,353,1,0,0,0,2,122,Consideration,0
+HS-11170,Logan,Garcia,logan.garcia2@protonmail.com,Spain,Email Campaign,Desktop,Home Decor,8,82,0,0,1,0,9,102,Consideration,0
+HS-11171,Jack,Williams,jack.williams16@yahoo.com,United States,Organic Search,Tablet,Home Decor,5,179,1,1,1,1,4,152,Consideration,0
+HS-11172,Henry,Garcia,henry.garcia9@outlook.com,United States,Email Campaign,Desktop,Supplements,1,38,5,2,0,0,2,87,Awareness,0
+HS-11173,Daniel,Thomas,daniel.thomas16@yahoo.com,United States,Paid Search,Mobile,Food & Beverage,4,10,1,1,1,1,1,128,Consideration,0
+HS-11174,Grace,Robinson,grace.robinson76@outlook.com,Canada,Referral,Mobile,Food & Beverage,7,151,0,0,1,0,3,165,Consideration,0
+HS-11175,Logan,Harris,logan.harris86@icloud.com,United Kingdom,Social Media,Desktop,Home Decor,1,11,2,0,0,0,1,125,Awareness,0
+HS-11176,Ava,White,ava.white14@gmail.com,United States,Influencer,Mobile,Apparel,4,325,0,0,1,1,1,60,Consideration,0
+HS-11177,Ava,Smith,ava.smith13@protonmail.com,France,Email Campaign,Mobile,Skincare,1,172,2,0,0,0,1,18,Awareness,0
+HS-11178,Emma,Garcia,emma.garcia49@icloud.com,Canada,Affiliate,Desktop,Fitness,4,104,2,1,2,1,2,78,Purchase Intent,0
+HS-11179,Noah,Williams,noah.williams85@me.com,Italy,Referral,Mobile,Pet Products,5,20,0,0,2,0,1,120,Consideration,0
+HS-11180,Jack,Harris,jack.harris63@icloud.com,Germany,Affiliate,Desktop,Apparel,8,10,2,1,1,1,3,139,Consideration,0
+HS-11181,Chloe,Johnson,chloe.johnson56@gmail.com,Australia,Referral,Tablet,Home Decor,3,129,2,0,0,0,1,116,Awareness,0
+HS-11182,Charlotte,White,charlotte.white59@gmail.com,Australia,Email Campaign,Desktop,Skincare,5,31,2,1,1,1,2,169,Consideration,0
+HS-11183,James,Garcia,james.garcia63@hotmail.com,Australia,Paid Search,Tablet,Supplements,3,139,2,0,0,0,1,80,Awareness,0
+HS-11184,Oliver,Brown,oliver.brown73@protonmail.com,Germany,Paid Search,Mobile,Home Decor,5,358,4,2,1,0,2,176,Purchase Intent,1
+HS-11185,Oliver,Harris,oliver.harris72@me.com,Canada,Paid Search,Mobile,Supplements,1,19,2,1,0,0,1,130,Awareness,0
+HS-11186,Isabella,Harris,isabella.harris76@hotmail.com,Italy,Social Media,Mobile,Pet Products,10,78,0,0,1,0,5,73,Consideration,0
+HS-11187,Emma,Robinson,emma.robinson6@yahoo.com,Germany,Organic Search,Mobile,Food & Beverage,3,151,3,0,0,0,1,94,Awareness,0
+HS-11188,Henry,Robinson,henry.robinson4@me.com,United States,Paid Search,Tablet,Fitness,3,265,0,0,0,0,3,88,Awareness,0
+HS-11189,Lucas,Anderson,lucas.anderson46@hotmail.com,United States,Social Media,Mobile,Apparel,4,24,1,0,0,0,2,15,Awareness,0
+HS-11190,Mason,Davis,mason.davis83@outlook.com,France,Email Campaign,Mobile,Pet Products,1,143,2,1,0,0,1,22,Awareness,0
+HS-11191,Olivia,Moore,olivia.moore15@outlook.com,United States,Paid Search,Desktop,Supplements,2,137,2,2,0,0,1,6,Awareness,0
+HS-11192,Liam,White,liam.white85@me.com,Netherlands,Organic Search,Tablet,Home Decor,5,177,1,1,0,0,1,146,Awareness,0
+HS-11193,Lucas,Wilson,lucas.wilson3@protonmail.com,United States,Paid Search,Mobile,Home Decor,5,315,0,0,3,0,1,82,Purchase Intent,1
+HS-11194,Charlotte,Taylor,charlotte.taylor74@gmail.com,Netherlands,Organic Search,Mobile,Food & Beverage,7,45,0,0,3,1,2,177,Purchase Intent,0
+HS-11195,Mia,Harris,mia.harris65@me.com,United States,Social Media,Desktop,Food & Beverage,5,106,0,0,1,0,4,43,Consideration,0
+HS-11196,Logan,Jackson,logan.jackson26@hotmail.com,United States,Social Media,Desktop,Fitness,2,92,8,3,0,0,1,20,Consideration,0
+HS-11197,Elijah,Miller,elijah.miller37@outlook.com,United States,Paid Search,Desktop,Skincare,7,297,1,0,2,1,7,147,Purchase Intent,1
+HS-11198,Mason,Clark,mason.clark96@gmail.com,Canada,Social Media,Desktop,Fitness,4,348,2,1,3,0,1,25,Purchase Intent,0
+HS-11199,Isabella,Williams,isabella.williams73@me.com,Canada,Direct,Mobile,Pet Products,1,251,10,2,0,0,1,122,Consideration,0
+HS-11200,Logan,Williams,logan.williams84@me.com,Sweden,Social Media,Desktop,Apparel,5,37,1,0,1,1,5,77,Consideration,0
+HS-11201,Elijah,Taylor,elijah.taylor26@hotmail.com,United States,Direct,Desktop,Home Decor,8,10,3,1,2,1,4,132,Purchase Intent,1
+HS-11202,Chloe,Thompson,chloe.thompson24@gmail.com,United Kingdom,Email Campaign,Desktop,Fitness,5,76,0,0,1,0,1,48,Consideration,0
+HS-11203,Sophia,White,sophia.white35@protonmail.com,United Kingdom,Organic Search,Mobile,Pet Products,4,20,1,1,3,0,2,112,Purchase Intent,0
+HS-11204,Henry,Johnson,henry.johnson67@yahoo.com,Canada,Affiliate,Mobile,Apparel,7,25,3,0,1,1,2,62,Consideration,1
+HS-11205,Jack,Moore,jack.moore56@hotmail.com,United States,Email Campaign,Tablet,Apparel,8,220,1,0,1,0,2,17,Consideration,0
+HS-11206,Daniel,Jackson,daniel.jackson35@me.com,Canada,Social Media,Tablet,Apparel,5,43,1,0,0,0,1,166,Awareness,0
+HS-11207,Jack,Clark,jack.clark31@hotmail.com,Canada,Organic Search,Mobile,Supplements,4,243,5,3,3,1,1,50,Purchase Intent,1
+HS-11208,Sebastian,Moore,sebastian.moore60@hotmail.com,United States,Paid Search,Mobile,Pet Products,3,10,0,0,0,0,1,112,Awareness,0
+HS-11209,Zoey,Johnson,zoey.johnson26@yahoo.com,Australia,Organic Search,Tablet,Apparel,4,328,0,0,1,1,4,67,Consideration,0
+HS-11210,Isabella,Thompson,isabella.thompson23@protonmail.com,United States,Organic Search,Desktop,Food & Beverage,1,197,8,1,0,0,2,11,Consideration,0
+HS-11211,Oliver,Smith,oliver.smith8@me.com,Australia,Organic Search,Mobile,Skincare,3,189,5,3,0,0,2,81,Consideration,0
+HS-11212,Daniel,Williams,daniel.williams53@outlook.com,United Kingdom,Email Campaign,Mobile,Fitness,4,190,2,1,3,0,5,24,Purchase Intent,1
+HS-11213,Lily,Jones,lily.jones31@gmail.com,Sweden,Organic Search,Mobile,Pet Products,3,116,4,1,0,0,1,129,Awareness,0
+HS-11214,Harper,Robinson,harper.robinson68@outlook.com,Spain,Organic Search,Desktop,Home Decor,1,897,2,2,0,0,1,24,Consideration,0
+HS-11215,Noah,Taylor,noah.taylor43@me.com,Germany,Email Campaign,Mobile,Pet Products,9,69,2,0,0,0,2,100,Consideration,0
+HS-11216,Henry,Davis,henry.davis55@yahoo.com,Sweden,Social Media,Mobile,Supplements,3,100,2,1,0,0,2,28,Awareness,0
+HS-11217,Isabella,White,isabella.white53@outlook.com,Canada,Paid Search,Desktop,Food & Beverage,1,299,0,0,0,0,1,151,Awareness,0
+HS-11218,Elijah,Anderson,elijah.anderson90@gmail.com,Spain,Social Media,Mobile,Apparel,2,91,2,1,0,0,1,140,Awareness,0
+HS-11219,Jack,Davis,jack.davis36@me.com,Canada,Email Campaign,Desktop,Supplements,6,42,2,2,2,1,1,95,Purchase Intent,0
+HS-11220,Emma,Clark,emma.clark5@me.com,Germany,Paid Search,Mobile,Fitness,3,69,1,1,0,0,2,170,Awareness,0
+HS-11221,Liam,Davis,liam.davis33@icloud.com,United States,Organic Search,Mobile,Home Decor,1,166,2,1,0,0,1,80,Awareness,0
+HS-11222,Grace,Anderson,grace.anderson88@gmail.com,United Kingdom,Direct,Desktop,Pet Products,5,10,4,3,2,0,1,114,Purchase Intent,1
+HS-11223,Michael,Thomas,michael.thomas33@outlook.com,United Kingdom,Organic Search,Mobile,Skincare,1,24,4,3,0,0,1,61,Awareness,0
+HS-11224,Daniel,Garcia,daniel.garcia57@protonmail.com,Germany,Email Campaign,Mobile,Apparel,6,27,4,3,1,0,2,165,Consideration,0
+HS-11225,Liam,Wilson,liam.wilson11@me.com,Netherlands,Email Campaign,Desktop,Food & Beverage,2,70,1,1,0,0,1,126,Awareness,0
+HS-11226,Lucas,Taylor,lucas.taylor92@hotmail.com,Australia,Social Media,Desktop,Food & Beverage,4,54,1,0,0,0,2,26,Awareness,0
+HS-11227,Grace,Wilson,grace.wilson65@gmail.com,Spain,Social Media,Mobile,Apparel,5,292,0,0,1,1,1,141,Consideration,0
+HS-11228,Amelia,Smith,amelia.smith98@gmail.com,United States,Organic Search,Mobile,Fitness,5,39,0,0,2,0,2,162,Consideration,0
+HS-11229,Sarah,Jones,sarah.jones1@hotmail.com,Canada,Paid Search,Mobile,Supplements,3,409,1,1,0,0,1,161,Consideration,0
+HS-11230,Evelyn,Williams,evelyn.williams15@yahoo.com,Netherlands,Social Media,Tablet,Supplements,1,386,1,0,0,0,1,133,Awareness,0
+HS-11231,Chloe,Jones,chloe.jones77@protonmail.com,Germany,Paid Search,Mobile,Home Decor,7,317,2,2,0,0,2,82,Consideration,0
+HS-11232,Daniel,Jones,daniel.jones34@yahoo.com,Germany,Organic Search,Desktop,Fitness,2,76,2,1,0,0,1,152,Awareness,0
+HS-11233,Sebastian,Moore,sebastian.moore26@gmail.com,United Kingdom,Affiliate,Mobile,Home Decor,11,122,2,1,2,1,3,101,Purchase Intent,0
+HS-11234,Lily,Robinson,lily.robinson29@gmail.com,Australia,Paid Search,Desktop,Skincare,16,517,1,1,1,0,6,166,Purchase Intent,0
+HS-11235,Mason,Williams,mason.williams60@yahoo.com,United States,Direct,Desktop,Apparel,1,416,0,0,0,0,1,180,Awareness,0
+HS-11236,Liam,Thomas,liam.thomas80@hotmail.com,Spain,Organic Search,Mobile,Pet Products,4,136,4,1,0,0,2,67,Consideration,1
+HS-11237,Logan,Garcia,logan.garcia73@gmail.com,United Kingdom,Email Campaign,Mobile,Skincare,7,184,1,1,0,0,4,135,Consideration,0
+HS-11238,Michael,White,michael.white87@hotmail.com,United Kingdom,Affiliate,Mobile,Skincare,2,180,2,1,0,0,1,58,Awareness,0
+HS-11239,Sophia,Wilson,sophia.wilson37@protonmail.com,Canada,Email Campaign,Mobile,Home Decor,2,93,4,2,0,0,1,98,Awareness,0
+HS-11240,Daniel,Miller,daniel.miller77@yahoo.com,United States,Paid Search,Mobile,Food & Beverage,7,10,1,0,1,1,6,174,Consideration,1
+HS-11241,Ethan,Jackson,ethan.jackson19@gmail.com,United States,Organic Search,Tablet,Apparel,9,78,1,0,1,0,3,61,Consideration,0
+HS-11242,Michael,Davis,michael.davis48@icloud.com,Canada,Organic Search,Mobile,Fitness,4,129,2,0,0,0,1,166,Awareness,0
+HS-11243,Emma,Harris,emma.harris18@me.com,United States,Social Media,Mobile,Apparel,7,71,0,0,1,0,3,102,Consideration,0
+HS-11244,Grace,Thomas,grace.thomas91@hotmail.com,United Kingdom,Organic Search,Mobile,Fitness,1,44,1,1,0,0,1,153,Awareness,0
+HS-11245,Noah,Thompson,noah.thompson8@gmail.com,Sweden,Referral,Desktop,Apparel,5,104,0,0,3,0,1,121,Purchase Intent,0
+HS-11246,Aiden,Clark,aiden.clark91@protonmail.com,United States,Direct,Desktop,Food & Beverage,3,64,3,1,0,0,1,12,Awareness,1
+HS-11247,Harper,Clark,harper.clark49@outlook.com,United States,Referral,Mobile,Home Decor,3,167,2,0,0,0,1,172,Awareness,0
+HS-11248,Zoey,Thompson,zoey.thompson6@icloud.com,United Kingdom,Organic Search,Mobile,Supplements,4,48,1,1,0,0,1,67,Awareness,0
+HS-11249,Oliver,Taylor,oliver.taylor60@yahoo.com,United Kingdom,Email Campaign,Desktop,Skincare,1,100,1,0,0,0,1,82,Awareness,0
+HS-11250,Lucas,Jones,lucas.jones34@gmail.com,United States,Social Media,Tablet,Apparel,1,34,4,2,0,0,1,12,Awareness,0
+HS-11251,Oliver,Wilson,oliver.wilson96@outlook.com,United States,Direct,Mobile,Home Decor,1,37,3,2,0,0,1,73,Awareness,0
+HS-11252,Isabella,Clark,isabella.clark98@outlook.com,Canada,Email Campaign,Mobile,Pet Products,2,328,9,4,0,0,1,81,Consideration,0
+HS-11253,Ethan,Taylor,ethan.taylor95@hotmail.com,Canada,Social Media,Desktop,Food & Beverage,4,10,0,0,2,0,2,143,Consideration,0
+HS-11254,Jack,White,jack.white7@yahoo.com,Australia,Paid Search,Mobile,Supplements,9,390,2,2,2,1,1,47,Purchase Intent,1
+HS-11255,Isabella,Garcia,isabella.garcia91@hotmail.com,United Kingdom,Organic Search,Desktop,Home Decor,1,78,1,1,0,0,1,30,Awareness,0
+HS-11256,Michael,Harris,michael.harris6@hotmail.com,United States,Paid Search,Mobile,Apparel,4,116,5,1,2,0,1,144,Purchase Intent,1
+HS-11257,Oliver,Brown,oliver.brown93@me.com,United States,Referral,Desktop,Supplements,5,199,0,0,0,0,2,32,Awareness,0
+HS-11258,Sophia,Moore,sophia.moore24@me.com,Canada,Organic Search,Desktop,Supplements,1,108,3,2,0,0,1,131,Awareness,0
+HS-11259,Evelyn,Robinson,evelyn.robinson28@icloud.com,United States,Social Media,Mobile,Skincare,6,419,1,0,3,1,1,147,Purchase Intent,1
+HS-11260,Michael,Williams,michael.williams32@me.com,Canada,Social Media,Mobile,Home Decor,1,81,3,1,0,0,1,174,Awareness,0
+HS-11261,Mia,Smith,mia.smith37@protonmail.com,United States,Paid Search,Desktop,Fitness,2,252,1,0,0,0,1,32,Awareness,0
+HS-11262,Evelyn,Brown,evelyn.brown42@yahoo.com,United States,Organic Search,Mobile,Skincare,1,763,2,0,0,0,1,21,Consideration,0
+HS-11263,Grace,Harris,grace.harris59@protonmail.com,United Kingdom,Email Campaign,Mobile,Apparel,1,140,1,1,0,0,1,153,Awareness,0
+HS-11264,Mia,Johnson,mia.johnson84@icloud.com,Canada,Organic Search,Tablet,Home Decor,4,53,2,1,3,1,1,146,Purchase Intent,1
+HS-11265,Daniel,Johnson,daniel.johnson83@outlook.com,United Kingdom,Paid Search,Mobile,Apparel,5,222,3,3,1,0,1,19,Consideration,0
+HS-11266,Aiden,Thomas,aiden.thomas12@hotmail.com,United States,Email Campaign,Desktop,Apparel,2,669,0,0,0,0,1,46,Awareness,0
+HS-11267,Chloe,Thomas,chloe.thomas12@gmail.com,Italy,Paid Search,Mobile,Food & Beverage,9,50,4,2,1,1,1,100,Consideration,0
+HS-11268,James,Jones,james.jones16@outlook.com,France,Email Campaign,Mobile,Home Decor,5,136,1,0,1,0,2,80,Consideration,0
+HS-11269,Aiden,Jones,aiden.jones46@protonmail.com,Australia,Email Campaign,Tablet,Skincare,2,23,3,0,0,0,1,95,Awareness,0
+HS-11270,Oliver,White,oliver.white50@hotmail.com,Australia,Referral,Mobile,Apparel,5,130,3,2,1,0,1,109,Consideration,1
+HS-11271,Lucas,Anderson,lucas.anderson79@yahoo.com,United States,Email Campaign,Mobile,Home Decor,8,125,0,0,2,0,2,24,Purchase Intent,1
+HS-11272,Mia,White,mia.white87@yahoo.com,Netherlands,Paid Search,Desktop,Fitness,10,234,0,0,1,0,7,40,Consideration,0
+HS-11273,Harper,Martin,harper.martin11@outlook.com,Canada,Organic Search,Mobile,Home Decor,8,44,1,0,2,1,1,123,Purchase Intent,1
+HS-11274,Ava,Moore,ava.moore32@icloud.com,United States,Paid Search,Mobile,Home Decor,9,55,5,4,2,1,4,13,Purchase Intent,0
+HS-11275,Michael,Johnson,michael.johnson66@gmail.com,Italy,Organic Search,Desktop,Pet Products,3,10,5,3,0,0,1,109,Awareness,0
+HS-11276,Amelia,Robinson,amelia.robinson33@outlook.com,Canada,Paid Search,Desktop,Apparel,5,33,0,0,0,0,1,150,Awareness,0
+HS-11277,Harper,Smith,harper.smith15@protonmail.com,United States,Paid Search,Desktop,Fitness,4,27,1,0,2,1,1,47,Consideration,0
+HS-11278,Liam,Williams,liam.williams54@protonmail.com,Australia,Social Media,Tablet,Apparel,5,211,7,1,1,1,2,117,Purchase Intent,0
+HS-11279,Amelia,Clark,amelia.clark34@outlook.com,Australia,Paid Search,Desktop,Food & Beverage,6,82,5,2,1,0,2,55,Consideration,1
+HS-11280,Henry,Clark,henry.clark34@me.com,Canada,Social Media,Desktop,Fitness,3,218,0,0,0,0,1,28,Awareness,0
+HS-11281,Emma,Smith,emma.smith51@gmail.com,United States,Social Media,Mobile,Skincare,5,174,2,2,0,0,1,44,Consideration,0
+HS-11282,Amelia,Thomas,amelia.thomas85@protonmail.com,United States,Email Campaign,Mobile,Pet Products,3,923,4,1,0,0,1,125,Consideration,0
+HS-11283,Lily,Clark,lily.clark47@protonmail.com,United Kingdom,Email Campaign,Desktop,Fitness,1,238,2,0,0,0,1,177,Awareness,0
+HS-11284,Sebastian,Moore,sebastian.moore12@yahoo.com,United States,Paid Search,Desktop,Supplements,4,49,2,0,1,1,2,29,Consideration,0
+HS-11285,Grace,Miller,grace.miller4@yahoo.com,Canada,Referral,Mobile,Home Decor,8,164,5,1,0,0,2,167,Consideration,1
+HS-11286,Mason,Jackson,mason.jackson81@me.com,Australia,Organic Search,Mobile,Food & Beverage,1,89,3,2,0,0,1,138,Awareness,0
+HS-11287,James,White,james.white19@hotmail.com,Germany,Social Media,Mobile,Home Decor,4,87,3,2,0,0,1,6,Awareness,0
+HS-11288,Zoey,Jones,zoey.jones95@protonmail.com,Australia,Email Campaign,Desktop,Home Decor,6,10,0,0,1,0,1,121,Consideration,1
+HS-11289,Amelia,Robinson,amelia.robinson32@yahoo.com,Germany,Social Media,Desktop,Apparel,1,93,0,0,0,0,1,146,Awareness,0
+HS-11290,Charlotte,Johnson,charlotte.johnson43@gmail.com,United States,Email Campaign,Mobile,Skincare,7,189,2,1,2,0,1,111,Purchase Intent,0
+HS-11291,Daniel,Harris,daniel.harris95@icloud.com,France,Email Campaign,Mobile,Pet Products,1,359,1,1,0,0,1,142,Awareness,0
+HS-11292,Liam,Harris,liam.harris52@hotmail.com,Netherlands,Email Campaign,Tablet,Pet Products,3,218,2,2,0,0,1,152,Awareness,0
+HS-11293,Michael,Harris,michael.harris30@protonmail.com,United States,Organic Search,Tablet,Skincare,11,90,2,1,0,0,2,136,Consideration,1
+HS-11294,Evelyn,Taylor,evelyn.taylor71@gmail.com,United Kingdom,Social Media,Mobile,Apparel,11,78,2,2,1,0,4,107,Consideration,0
+HS-11295,Noah,Harris,noah.harris80@protonmail.com,United States,Paid Search,Desktop,Apparel,3,518,1,1,0,0,1,115,Consideration,0
+HS-11296,Emma,Garcia,emma.garcia37@protonmail.com,United Kingdom,Paid Search,Mobile,Supplements,4,127,10,3,2,1,1,113,Purchase Intent,1
+HS-11297,Mason,Robinson,mason.robinson88@outlook.com,United Kingdom,Social Media,Desktop,Pet Products,7,85,1,1,1,0,6,169,Consideration,0
+HS-11298,Zoey,Moore,zoey.moore93@protonmail.com,United States,Social Media,Mobile,Home Decor,5,302,6,4,2,0,2,173,Purchase Intent,0
+HS-11299,Logan,Harris,logan.harris21@icloud.com,United States,Referral,Tablet,Supplements,1,139,3,1,0,0,1,73,Awareness,0
+HS-11300,Olivia,Harris,olivia.harris17@yahoo.com,Canada,Paid Search,Desktop,Supplements,1,219,0,0,0,0,1,41,Awareness,0
+HS-11301,Noah,Jackson,noah.jackson64@outlook.com,Canada,Email Campaign,Mobile,Supplements,4,606,2,0,0,0,1,54,Consideration,0
+HS-11302,Emma,Anderson,emma.anderson34@outlook.com,Germany,Affiliate,Mobile,Fitness,4,50,1,1,0,0,2,41,Awareness,0
+HS-11303,Daniel,Martin,daniel.martin5@me.com,United Kingdom,Referral,Mobile,Skincare,2,10,2,2,0,0,1,87,Awareness,0
+HS-11304,Aiden,Davis,aiden.davis16@icloud.com,United States,Social Media,Desktop,Supplements,2,68,1,1,0,0,1,125,Awareness,0
+HS-11305,Mia,Anderson,mia.anderson99@gmail.com,Germany,Social Media,Mobile,Food & Beverage,10,184,8,2,0,0,1,143,Consideration,0
+HS-11306,Ava,Martin,ava.martin78@protonmail.com,United States,Direct,Desktop,Skincare,7,680,3,0,2,0,1,113,Purchase Intent,0
+HS-11307,Lily,Brown,lily.brown14@me.com,United Kingdom,Referral,Desktop,Pet Products,4,137,0,0,2,0,1,27,Consideration,0
+HS-11308,Liam,Martin,liam.martin14@yahoo.com,Australia,Email Campaign,Mobile,Fitness,1,31,3,2,0,0,1,31,Awareness,0
+HS-11309,Michael,Anderson,michael.anderson21@protonmail.com,Canada,Organic Search,Mobile,Apparel,4,459,2,0,1,0,3,130,Consideration,0
+HS-11310,Daniel,Brown,daniel.brown20@protonmail.com,United States,Organic Search,Tablet,Apparel,2,124,0,0,0,0,1,86,Awareness,0
+HS-11311,Noah,Miller,noah.miller57@hotmail.com,United States,Social Media,Mobile,Food & Beverage,3,605,8,2,0,0,1,2,Consideration,0
+HS-11312,Sebastian,Harris,sebastian.harris44@outlook.com,Australia,Organic Search,Mobile,Pet Products,9,39,3,2,1,1,4,69,Consideration,0
+HS-11313,Chloe,Jackson,chloe.jackson47@protonmail.com,United States,Email Campaign,Desktop,Fitness,6,224,0,0,2,1,1,136,Purchase Intent,1
+HS-11314,Mason,Jones,mason.jones55@hotmail.com,United States,Paid Search,Desktop,Home Decor,6,24,7,0,1,0,1,133,Consideration,0
+HS-11315,Logan,Smith,logan.smith57@yahoo.com,United Kingdom,Referral,Mobile,Food & Beverage,1,106,1,0,0,0,1,3,Awareness,0
+HS-11316,Harper,Williams,harper.williams11@outlook.com,Netherlands,Organic Search,Desktop,Apparel,13,133,5,1,2,1,2,43,Purchase Intent,1
+HS-11317,Charlotte,Johnson,charlotte.johnson85@protonmail.com,Australia,Social Media,Mobile,Supplements,7,45,1,1,1,0,1,15,Consideration,0
+HS-11318,Grace,Martin,grace.martin38@hotmail.com,Netherlands,Referral,Mobile,Home Decor,6,182,1,1,3,0,1,180,Purchase Intent,0
+HS-11319,James,Taylor,james.taylor45@gmail.com,United States,Organic Search,Desktop,Food & Beverage,11,327,2,0,1,1,1,136,Purchase Intent,0
+HS-11320,Ava,Thomas,ava.thomas58@protonmail.com,Canada,Email Campaign,Mobile,Supplements,2,58,0,0,0,0,1,140,Awareness,0
+HS-11321,Aiden,White,aiden.white90@outlook.com,United Kingdom,Email Campaign,Mobile,Food & Beverage,5,88,2,0,1,0,1,104,Consideration,0
+HS-11322,Zoey,Moore,zoey.moore11@gmail.com,United States,Paid Search,Mobile,Pet Products,3,185,1,0,0,0,3,86,Awareness,0
+HS-11323,Henry,Jones,henry.jones67@icloud.com,Netherlands,Organic Search,Mobile,Apparel,1,29,1,0,0,0,1,55,Awareness,0
+HS-11324,Elijah,Moore,elijah.moore67@outlook.com,United States,Organic Search,Mobile,Food & Beverage,5,195,4,1,2,0,1,6,Purchase Intent,1
+HS-11325,Sebastian,Thompson,sebastian.thompson76@outlook.com,Canada,Email Campaign,Mobile,Supplements,3,135,0,0,0,0,1,78,Awareness,0
+HS-11326,Harper,Brown,harper.brown94@gmail.com,United States,Organic Search,Mobile,Food & Beverage,1,272,0,0,0,0,1,96,Awareness,0
+HS-11327,Harper,Anderson,harper.anderson16@gmail.com,United States,Direct,Desktop,Food & Beverage,4,19,2,0,1,0,1,32,Consideration,0
+HS-11328,Evelyn,Smith,evelyn.smith59@outlook.com,Germany,Social Media,Desktop,Supplements,2,69,0,0,0,0,1,149,Awareness,0
+HS-11329,Zoey,Thompson,zoey.thompson77@yahoo.com,Germany,Social Media,Mobile,Apparel,7,147,1,1,0,0,1,77,Consideration,0
+HS-11330,Sebastian,Robinson,sebastian.robinson87@yahoo.com,Germany,Referral,Desktop,Fitness,4,69,1,1,2,1,3,64,Consideration,1
+HS-11331,Harper,Robinson,harper.robinson25@me.com,United States,Organic Search,Desktop,Food & Beverage,7,17,4,1,2,1,2,26,Purchase Intent,1
+HS-11332,Lucas,Jackson,lucas.jackson11@gmail.com,United States,Email Campaign,Mobile,Skincare,10,308,1,0,1,1,3,34,Purchase Intent,1
+HS-11333,Amelia,Williams,amelia.williams48@protonmail.com,United Kingdom,Paid Search,Tablet,Pet Products,3,182,3,1,0,0,1,104,Consideration,0
+HS-11334,Harper,Thomas,harper.thomas34@icloud.com,United Kingdom,Email Campaign,Desktop,Home Decor,2,181,2,2,0,0,1,163,Awareness,0
+HS-11335,Amelia,Harris,amelia.harris94@hotmail.com,United States,Organic Search,Mobile,Food & Beverage,8,40,3,1,1,1,3,130,Consideration,1
+HS-11336,Grace,White,grace.white17@protonmail.com,United Kingdom,Referral,Mobile,Pet Products,4,430,1,0,1,0,2,31,Consideration,0
+HS-11337,Amelia,Harris,amelia.harris5@protonmail.com,Germany,Paid Search,Desktop,Supplements,2,10,0,0,0,0,1,144,Awareness,0
+HS-11338,Noah,Clark,noah.clark53@gmail.com,Canada,Influencer,Mobile,Skincare,9,34,4,2,0,0,4,95,Consideration,0
+HS-11339,Liam,Martin,liam.martin20@gmail.com,United States,Organic Search,Desktop,Apparel,6,199,2,1,2,1,3,96,Purchase Intent,1
+HS-11340,Oliver,Smith,oliver.smith19@yahoo.com,United States,Social Media,Tablet,Food & Beverage,5,215,4,2,1,0,2,13,Consideration,0
+HS-11341,James,Moore,james.moore28@yahoo.com,United States,Organic Search,Mobile,Food & Beverage,2,72,3,0,0,0,1,126,Awareness,1
+HS-11342,Elijah,Anderson,elijah.anderson9@me.com,Germany,Organic Search,Mobile,Skincare,11,550,2,1,0,0,5,107,Consideration,0
+HS-11343,James,Robinson,james.robinson58@outlook.com,Germany,Organic Search,Desktop,Food & Beverage,3,141,3,1,0,0,1,97,Awareness,0
+HS-11344,Henry,Clark,henry.clark17@me.com,United States,Social Media,Mobile,Supplements,2,530,1,1,0,0,1,130,Consideration,0
+HS-11345,Chloe,White,chloe.white86@hotmail.com,United Kingdom,Referral,Desktop,Supplements,2,128,0,0,0,0,1,84,Awareness,0
+HS-11346,Aiden,Clark,aiden.clark53@hotmail.com,United States,Social Media,Mobile,Supplements,2,444,0,0,0,0,1,102,Awareness,0
+HS-11347,Liam,White,liam.white95@outlook.com,United Kingdom,Paid Search,Desktop,Fitness,2,124,1,1,0,0,1,23,Awareness,0
+HS-11348,Grace,Smith,grace.smith74@protonmail.com,Canada,Influencer,Desktop,Food & Beverage,6,10,2,0,1,0,4,80,Consideration,0
+HS-11349,Noah,Thompson,noah.thompson11@yahoo.com,United Kingdom,Affiliate,Mobile,Pet Products,1,344,1,1,0,0,1,139,Awareness,0
+HS-11350,Liam,Robinson,liam.robinson67@yahoo.com,Germany,Paid Search,Mobile,Food & Beverage,1,128,1,1,0,0,1,122,Awareness,0
+HS-11351,Emma,Brown,emma.brown85@icloud.com,United States,Paid Search,Mobile,Supplements,4,111,1,1,0,0,2,5,Awareness,0
+HS-11352,Sophia,Davis,sophia.davis91@me.com,United States,Paid Search,Mobile,Pet Products,4,43,0,0,1,1,1,137,Consideration,0
+HS-11353,Charlotte,Robinson,charlotte.robinson6@hotmail.com,United States,Organic Search,Desktop,Food & Beverage,7,183,1,0,2,0,1,88,Purchase Intent,1
+HS-11354,Lucas,Smith,lucas.smith68@outlook.com,United States,Social Media,Mobile,Home Decor,6,49,1,0,2,1,2,30,Consideration,0
+HS-11355,Elijah,Garcia,elijah.garcia37@yahoo.com,France,Direct,Mobile,Supplements,13,75,5,2,2,1,2,23,Purchase Intent,1
+HS-11356,Lucas,Garcia,lucas.garcia8@icloud.com,Canada,Paid Search,Tablet,Apparel,1,71,5,1,0,0,1,47,Awareness,1
+HS-11357,Liam,Moore,liam.moore50@gmail.com,Spain,Social Media,Desktop,Apparel,1,61,3,3,0,0,1,37,Awareness,0
+HS-11358,Mia,Wilson,mia.wilson49@me.com,Italy,Affiliate,Mobile,Skincare,4,50,2,0,1,1,1,62,Consideration,0
+HS-11359,Evelyn,Davis,evelyn.davis64@icloud.com,United States,Paid Search,Desktop,Food & Beverage,2,48,1,1,0,0,1,130,Awareness,0
+HS-11360,Noah,Wilson,noah.wilson8@outlook.com,United Kingdom,Paid Search,Mobile,Home Decor,7,226,0,0,2,0,2,17,Purchase Intent,1
+HS-11361,Lucas,Davis,lucas.davis3@outlook.com,United Kingdom,Paid Search,Desktop,Pet Products,8,158,2,0,1,0,2,173,Consideration,1
+HS-11362,Chloe,Thompson,chloe.thompson84@me.com,United States,Organic Search,Desktop,Supplements,3,215,0,0,0,0,1,78,Awareness,0
+HS-11363,Amelia,Williams,amelia.williams82@icloud.com,Canada,Organic Search,Mobile,Supplements,7,89,0,0,0,0,1,37,Awareness,0
+HS-11364,Ethan,Davis,ethan.davis69@hotmail.com,Australia,Organic Search,Tablet,Pet Products,1,287,2,0,0,0,1,116,Awareness,1
+HS-11365,Lily,White,lily.white80@outlook.com,United States,Social Media,Mobile,Fitness,14,22,1,1,1,0,5,1,Consideration,1
+HS-11366,Michael,Harris,michael.harris35@icloud.com,Canada,Email Campaign,Mobile,Apparel,1,11,4,2,0,0,1,175,Awareness,0
+HS-11367,Logan,Miller,logan.miller75@me.com,United States,Social Media,Mobile,Pet Products,1,230,10,3,0,0,1,73,Consideration,1
+HS-11368,Henry,Thompson,henry.thompson73@gmail.com,United States,Organic Search,Mobile,Apparel,2,328,8,2,0,0,1,23,Consideration,0
+HS-11369,Noah,Jones,noah.jones93@icloud.com,United States,Referral,Tablet,Apparel,5,14,1,1,1,0,2,54,Consideration,0
+HS-11370,Sebastian,Taylor,sebastian.taylor88@outlook.com,Germany,Organic Search,Desktop,Fitness,4,326,2,1,2,1,2,116,Purchase Intent,1
+HS-11371,Jack,Taylor,jack.taylor44@yahoo.com,United Kingdom,Referral,Mobile,Home Decor,7,175,0,0,2,0,2,85,Purchase Intent,1
+HS-11372,Grace,Jones,grace.jones83@gmail.com,Spain,Organic Search,Desktop,Pet Products,2,564,5,2,0,0,1,122,Consideration,1
+HS-11373,Emma,Garcia,emma.garcia53@icloud.com,United States,Paid Search,Mobile,Fitness,4,55,1,0,1,0,1,101,Consideration,0
+HS-11374,Sebastian,Williams,sebastian.williams69@gmail.com,France,Email Campaign,Desktop,Food & Beverage,2,220,0,0,0,0,1,172,Awareness,0
+HS-11375,Noah,Anderson,noah.anderson49@me.com,United Kingdom,Paid Search,Desktop,Pet Products,1,254,2,1,0,0,1,92,Awareness,0
+HS-11376,Lily,Smith,lily.smith16@hotmail.com,United Kingdom,Social Media,Desktop,Apparel,1,177,1,1,0,0,1,50,Awareness,0
+HS-11377,Mason,Smith,mason.smith98@outlook.com,United States,Social Media,Mobile,Fitness,3,422,0,0,0,0,1,92,Consideration,1
+HS-11378,Lily,Clark,lily.clark81@outlook.com,Netherlands,Organic Search,Mobile,Food & Beverage,11,146,3,2,0,0,2,57,Consideration,0
+HS-11379,Oliver,Anderson,oliver.anderson5@outlook.com,United Kingdom,Paid Search,Mobile,Home Decor,9,313,2,1,3,0,2,156,Purchase Intent,1
+HS-11380,Sophia,Thomas,sophia.thomas15@me.com,Canada,Social Media,Tablet,Apparel,6,62,2,2,2,0,3,127,Purchase Intent,1
+HS-11381,Sophia,Robinson,sophia.robinson87@protonmail.com,Canada,Social Media,Mobile,Pet Products,8,56,7,4,1,0,4,17,Purchase Intent,0
+HS-11382,Henry,Williams,henry.williams17@outlook.com,Australia,Direct,Desktop,Pet Products,1,437,4,2,0,0,1,59,Consideration,0
+HS-11383,Henry,Wilson,henry.wilson25@me.com,Canada,Organic Search,Desktop,Fitness,3,186,0,0,0,0,1,6,Awareness,0
+HS-11384,Grace,Thompson,grace.thompson79@outlook.com,United Kingdom,Paid Search,Mobile,Fitness,11,167,4,1,1,0,1,117,Purchase Intent,1
+HS-11385,Lucas,Johnson,lucas.johnson42@hotmail.com,Australia,Social Media,Mobile,Food & Beverage,2,61,3,3,0,0,1,105,Awareness,0
+HS-11386,Jack,Martin,jack.martin60@hotmail.com,United Kingdom,Email Campaign,Desktop,Apparel,12,563,1,0,0,0,4,133,Consideration,0
+HS-11387,Zoey,Davis,zoey.davis7@outlook.com,United States,Organic Search,Desktop,Home Decor,2,48,1,1,0,0,1,137,Awareness,0
+HS-11388,Emma,Thomas,emma.thomas25@outlook.com,Germany,Organic Search,Tablet,Skincare,2,134,1,1,0,0,1,147,Awareness,0
+HS-11389,Henry,Davis,henry.davis89@hotmail.com,United Kingdom,Email Campaign,Mobile,Skincare,11,27,2,2,2,0,3,51,Purchase Intent,1
+HS-11390,James,Williams,james.williams81@protonmail.com,United Kingdom,Email Campaign,Mobile,Skincare,8,41,0,0,1,1,4,111,Consideration,0
+HS-11391,Evelyn,Taylor,evelyn.taylor33@yahoo.com,United States,Paid Search,Desktop,Skincare,1,39,4,2,0,0,1,122,Awareness,0
+HS-11392,Mia,Johnson,mia.johnson43@icloud.com,Canada,Paid Search,Mobile,Food & Beverage,2,140,0,0,0,0,1,61,Awareness,0
+HS-11393,Chloe,Clark,chloe.clark80@hotmail.com,United States,Social Media,Desktop,Food & Beverage,6,120,5,0,1,1,1,115,Consideration,0
+HS-11394,Olivia,Johnson,olivia.johnson5@hotmail.com,United States,Paid Search,Mobile,Apparel,4,47,1,0,0,0,7,178,Awareness,0
+HS-11395,Ava,Johnson,ava.johnson57@gmail.com,United States,Email Campaign,Desktop,Apparel,10,134,1,1,3,0,5,111,Purchase Intent,1
+HS-11396,Jack,Johnson,jack.johnson72@gmail.com,Germany,Paid Search,Desktop,Apparel,3,91,1,0,0,0,1,98,Awareness,0
+HS-11397,Aiden,Jackson,aiden.jackson30@me.com,United States,Social Media,Desktop,Pet Products,5,28,3,1,0,0,1,169,Awareness,0
+HS-11398,Amelia,Thomas,amelia.thomas60@me.com,Australia,Organic Search,Mobile,Home Decor,5,202,1,0,1,0,1,159,Consideration,1
+HS-11399,Sarah,Smith,sarah.smith59@icloud.com,Australia,Organic Search,Desktop,Apparel,4,131,1,1,1,0,1,28,Consideration,1
+HS-11400,Aiden,Williams,aiden.williams76@me.com,Netherlands,Social Media,Mobile,Food & Beverage,1,428,1,0,0,0,1,50,Awareness,0
+HS-11401,Ava,Martin,ava.martin33@outlook.com,United States,Referral,Mobile,Home Decor,3,151,3,1,0,0,1,124,Awareness,0
+HS-11402,Amelia,Garcia,amelia.garcia32@yahoo.com,United States,Social Media,Desktop,Food & Beverage,2,174,0,0,0,0,1,12,Awareness,0
+HS-11403,James,Robinson,james.robinson56@icloud.com,United States,Paid Search,Mobile,Fitness,4,45,4,0,1,0,2,80,Consideration,0
+HS-11404,Elijah,Jones,elijah.jones19@hotmail.com,Italy,Social Media,Mobile,Apparel,6,220,2,2,0,0,1,155,Consideration,0
+HS-11405,Logan,Smith,logan.smith67@icloud.com,United States,Organic Search,Mobile,Fitness,4,175,0,0,2,0,1,15,Consideration,0
+HS-11406,Lily,Thompson,lily.thompson7@hotmail.com,United States,Influencer,Mobile,Apparel,2,245,0,0,0,0,1,51,Awareness,0
+HS-11407,Sarah,Miller,sarah.miller9@outlook.com,United States,Email Campaign,Mobile,Supplements,10,66,2,1,1,0,1,178,Consideration,0
+HS-11408,Amelia,Clark,amelia.clark89@outlook.com,Spain,Affiliate,Mobile,Food & Beverage,3,10,1,0,0,0,1,149,Awareness,0
+HS-11409,Mia,Clark,mia.clark39@hotmail.com,United States,Email Campaign,Tablet,Apparel,3,99,0,0,0,0,1,42,Awareness,0
+HS-11410,Zoey,Johnson,zoey.johnson64@yahoo.com,Canada,Email Campaign,Mobile,Skincare,2,99,0,0,0,0,1,164,Awareness,0
+HS-11411,Mason,White,mason.white80@yahoo.com,Netherlands,Email Campaign,Mobile,Supplements,3,74,1,1,0,0,1,124,Awareness,0
+HS-11412,Lily,Taylor,lily.taylor95@hotmail.com,United States,Social Media,Desktop,Supplements,2,50,0,0,0,0,2,103,Awareness,0
+HS-11413,Emma,Anderson,emma.anderson2@gmail.com,United Kingdom,Referral,Desktop,Apparel,1,97,0,0,0,0,1,8,Awareness,0
+HS-11414,Ava,Moore,ava.moore57@yahoo.com,United Kingdom,Email Campaign,Mobile,Fitness,5,382,1,1,1,0,4,93,Consideration,1
+HS-11415,Emma,Miller,emma.miller26@outlook.com,United Kingdom,Affiliate,Desktop,Supplements,8,218,1,0,1,1,2,68,Consideration,0
+HS-11416,Mia,Thompson,mia.thompson32@yahoo.com,Germany,Organic Search,Desktop,Supplements,6,204,2,1,0,0,1,6,Consideration,1
+HS-11417,Isabella,Brown,isabella.brown3@me.com,United States,Affiliate,Desktop,Fitness,4,122,1,0,1,1,1,168,Consideration,0
+HS-11418,Noah,Taylor,noah.taylor27@outlook.com,Germany,Paid Search,Desktop,Home Decor,2,255,1,1,0,0,1,62,Awareness,0
+HS-11419,Logan,Garcia,logan.garcia68@me.com,Canada,Email Campaign,Desktop,Pet Products,4,56,0,0,0,0,2,112,Awareness,0
+HS-11420,Olivia,Brown,olivia.brown19@yahoo.com,United Kingdom,Referral,Mobile,Food & Beverage,8,171,1,0,1,1,4,137,Consideration,0
+HS-11421,Logan,Taylor,logan.taylor77@hotmail.com,United Kingdom,Organic Search,Desktop,Fitness,2,218,4,3,0,0,1,63,Consideration,0
+HS-11422,Chloe,Clark,chloe.clark76@yahoo.com,France,Paid Search,Mobile,Food & Beverage,5,157,2,2,2,1,2,39,Purchase Intent,1
+HS-11423,Liam,Wilson,liam.wilson17@me.com,Canada,Referral,Mobile,Pet Products,7,194,3,0,1,0,1,126,Consideration,0
+HS-11424,Olivia,Harris,olivia.harris85@icloud.com,United States,Social Media,Mobile,Skincare,3,143,1,1,0,0,1,43,Awareness,0
+HS-11425,Chloe,Martin,chloe.martin48@hotmail.com,Australia,Referral,Desktop,Pet Products,4,43,2,0,0,0,3,119,Awareness,0
+HS-11426,Grace,Anderson,grace.anderson68@protonmail.com,France,Email Campaign,Desktop,Home Decor,3,84,2,1,0,0,1,127,Awareness,0
+HS-11427,Evelyn,Thomas,evelyn.thomas82@me.com,United Kingdom,Organic Search,Mobile,Pet Products,13,54,2,2,0,0,6,167,Consideration,1
+HS-11428,Mason,Miller,mason.miller58@me.com,United States,Paid Search,Mobile,Supplements,1,76,3,3,0,0,1,102,Awareness,0
+HS-11429,Lucas,Thomas,lucas.thomas74@yahoo.com,United States,Paid Search,Mobile,Food & Beverage,4,13,0,0,0,0,1,96,Awareness,0
+HS-11430,Olivia,Jones,olivia.jones97@gmail.com,United States,Paid Search,Mobile,Apparel,1,218,0,0,0,0,1,114,Awareness,0
+HS-11431,Mason,Robinson,mason.robinson6@hotmail.com,United States,Affiliate,Desktop,Pet Products,2,105,4,0,0,0,2,160,Awareness,0
+HS-11432,Amelia,White,amelia.white56@hotmail.com,Italy,Organic Search,Mobile,Apparel,5,267,0,0,3,0,3,82,Purchase Intent,1
+HS-11433,Emma,Garcia,emma.garcia57@yahoo.com,Germany,Paid Search,Mobile,Apparel,1,198,1,1,0,0,1,166,Awareness,0
+HS-11434,Zoey,Williams,zoey.williams38@me.com,Canada,Paid Search,Mobile,Pet Products,10,92,1,0,2,1,5,165,Purchase Intent,1
+HS-11435,Isabella,Davis,isabella.davis13@gmail.com,United States,Influencer,Mobile,Skincare,3,434,1,0,0,0,1,93,Consideration,1
+HS-11436,Sophia,Taylor,sophia.taylor26@protonmail.com,Canada,Social Media,Mobile,Apparel,7,205,1,0,2,1,2,175,Purchase Intent,0
+HS-11437,Sophia,Clark,sophia.clark18@me.com,Canada,Organic Search,Mobile,Food & Beverage,1,56,0,0,0,0,1,140,Awareness,0
+HS-11438,Emma,Moore,emma.moore37@me.com,Canada,Email Campaign,Desktop,Apparel,5,84,3,2,1,0,1,104,Consideration,0
+HS-11439,Lily,Robinson,lily.robinson97@protonmail.com,United States,Organic Search,Desktop,Skincare,5,10,1,0,2,1,1,132,Consideration,0
+HS-11440,Ava,Thomas,ava.thomas30@yahoo.com,Australia,Social Media,Tablet,Fitness,3,234,2,2,0,0,1,54,Awareness,0
+HS-11441,Harper,Robinson,harper.robinson71@me.com,United States,Paid Search,Desktop,Home Decor,2,325,0,0,0,0,1,119,Awareness,0
+HS-11442,Olivia,Taylor,olivia.taylor25@hotmail.com,Germany,Direct,Desktop,Food & Beverage,3,418,5,3,0,0,1,179,Consideration,0
+HS-11443,Amelia,White,amelia.white72@gmail.com,United States,Organic Search,Mobile,Apparel,1,91,0,0,0,0,1,36,Awareness,0
+HS-11444,Ava,Moore,ava.moore95@gmail.com,Canada,Organic Search,Mobile,Home Decor,1,77,5,1,0,0,1,169,Awareness,0
+HS-11445,Mia,Davis,mia.davis54@hotmail.com,Sweden,Paid Search,Tablet,Fitness,7,228,2,0,2,0,3,177,Purchase Intent,1
+HS-11446,Mia,Robinson,mia.robinson3@icloud.com,United States,Organic Search,Mobile,Food & Beverage,2,153,4,1,0,0,1,9,Awareness,0
+HS-11447,Ava,Taylor,ava.taylor73@protonmail.com,Canada,Social Media,Mobile,Food & Beverage,4,11,5,2,2,0,4,156,Purchase Intent,0
+HS-11448,Charlotte,Thomas,charlotte.thomas27@hotmail.com,Canada,Direct,Mobile,Skincare,4,93,1,0,1,1,3,49,Consideration,0
+HS-11449,Mia,Robinson,mia.robinson58@protonmail.com,United Kingdom,Paid Search,Desktop,Apparel,20,229,2,0,0,0,9,24,Consideration,1
+HS-11450,Jack,Thompson,jack.thompson23@gmail.com,Canada,Social Media,Mobile,Food & Beverage,7,106,0,0,1,0,3,126,Consideration,1
+HS-11451,Sophia,Williams,sophia.williams50@outlook.com,United States,Direct,Mobile,Supplements,3,105,0,0,0,0,2,60,Awareness,0
+HS-11452,Harper,Williams,harper.williams59@gmail.com,United States,Paid Search,Mobile,Apparel,4,68,1,1,1,1,1,44,Consideration,0
+HS-11453,Michael,Jackson,michael.jackson51@yahoo.com,Canada,Referral,Mobile,Skincare,2,471,2,0,0,0,3,34,Consideration,0
+HS-11454,Oliver,Williams,oliver.williams50@me.com,United States,Paid Search,Mobile,Supplements,1,221,0,0,0,0,1,34,Awareness,0
+HS-11455,James,Jackson,james.jackson91@protonmail.com,Sweden,Social Media,Mobile,Home Decor,8,310,0,0,0,0,1,41,Consideration,0
+HS-11456,James,Robinson,james.robinson26@icloud.com,United States,Organic Search,Desktop,Fitness,8,22,4,3,0,0,8,176,Consideration,0
+HS-11457,Sophia,Smith,sophia.smith19@hotmail.com,Canada,Direct,Tablet,Skincare,4,25,1,1,2,0,1,155,Consideration,0
+HS-11458,Harper,Taylor,harper.taylor73@hotmail.com,United States,Social Media,Desktop,Home Decor,2,276,0,0,0,0,1,119,Awareness,0
+HS-11459,Henry,Williams,henry.williams37@protonmail.com,Germany,Organic Search,Mobile,Home Decor,9,717,2,2,2,1,2,77,Purchase Intent,1
+HS-11460,Lily,Garcia,lily.garcia54@yahoo.com,United Kingdom,Email Campaign,Desktop,Supplements,4,115,2,1,2,0,1,111,Purchase Intent,1
+HS-11461,Michael,Garcia,michael.garcia90@icloud.com,France,Referral,Mobile,Skincare,6,75,2,2,2,1,1,12,Purchase Intent,1
+HS-11462,Daniel,Garcia,daniel.garcia36@protonmail.com,Spain,Email Campaign,Mobile,Pet Products,3,10,1,1,0,0,1,75,Awareness,0
+HS-11463,Olivia,Miller,olivia.miller64@hotmail.com,United States,Organic Search,Mobile,Food & Beverage,6,56,2,1,2,0,2,95,Purchase Intent,1
+HS-11464,Noah,Martin,noah.martin99@me.com,France,Paid Search,Desktop,Apparel,1,515,3,1,0,0,1,105,Consideration,0
+HS-11465,Isabella,Miller,isabella.miller65@gmail.com,United States,Paid Search,Mobile,Home Decor,3,161,2,0,0,0,2,7,Awareness,0
+HS-11466,Grace,White,grace.white49@outlook.com,United States,Referral,Desktop,Fitness,9,307,3,0,1,1,3,50,Purchase Intent,1
+HS-11467,Emma,Wilson,emma.wilson15@protonmail.com,Canada,Referral,Desktop,Supplements,1,304,2,0,0,0,1,84,Awareness,0
+HS-11468,Amelia,Harris,amelia.harris60@gmail.com,Canada,Organic Search,Desktop,Skincare,6,175,2,0,1,1,1,63,Consideration,0
+HS-11469,Amelia,Jones,amelia.jones61@me.com,Australia,Social Media,Desktop,Apparel,1,16,0,0,0,0,1,42,Awareness,0
+HS-11470,Emma,Clark,emma.clark13@yahoo.com,United States,Paid Search,Mobile,Apparel,2,205,1,0,0,0,1,32,Awareness,0
+HS-11471,Charlotte,Garcia,charlotte.garcia10@protonmail.com,United States,Social Media,Mobile,Food & Beverage,2,82,0,0,0,0,1,3,Awareness,0
+HS-11472,Ava,White,ava.white46@yahoo.com,United States,Affiliate,Tablet,Supplements,1,245,2,1,0,0,2,9,Awareness,0
+HS-11473,Elijah,Miller,elijah.miller57@protonmail.com,United States,Affiliate,Tablet,Skincare,4,134,0,0,3,0,2,134,Purchase Intent,0
+HS-11474,Grace,Brown,grace.brown50@protonmail.com,United Kingdom,Email Campaign,Desktop,Apparel,3,235,1,1,0,0,1,114,Awareness,0
+HS-11475,Emma,Johnson,emma.johnson99@hotmail.com,United States,Social Media,Mobile,Food & Beverage,3,334,1,1,0,0,1,52,Consideration,0
+HS-11476,Logan,Davis,logan.davis26@gmail.com,Netherlands,Email Campaign,Tablet,Skincare,1,269,3,1,0,0,1,108,Consideration,1
+HS-11477,Emma,Taylor,emma.taylor25@protonmail.com,United States,Email Campaign,Mobile,Fitness,3,35,0,0,0,0,1,17,Awareness,0
+HS-11478,Zoey,Brown,zoey.brown86@yahoo.com,United States,Affiliate,Mobile,Fitness,7,35,3,2,1,1,2,107,Consideration,0
+HS-11479,Lily,Taylor,lily.taylor42@icloud.com,United States,Affiliate,Mobile,Fitness,6,64,5,3,1,1,3,54,Consideration,0
+HS-11480,Charlotte,Jackson,charlotte.jackson16@yahoo.com,Australia,Organic Search,Desktop,Supplements,3,395,1,1,0,0,1,28,Consideration,0
+HS-11481,Ethan,Smith,ethan.smith52@protonmail.com,Canada,Social Media,Mobile,Apparel,6,58,0,0,2,1,3,55,Consideration,0
+HS-11482,Olivia,Wilson,olivia.wilson84@icloud.com,United States,Social Media,Desktop,Apparel,7,23,6,3,0,0,2,12,Consideration,1
+HS-11483,Sophia,Jackson,sophia.jackson39@me.com,Canada,Email Campaign,Desktop,Pet Products,9,220,1,1,0,0,2,128,Consideration,0
+HS-11484,Noah,Thompson,noah.thompson73@yahoo.com,Netherlands,Paid Search,Mobile,Apparel,3,14,0,0,0,0,1,25,Awareness,0
+HS-11485,Sarah,Thomas,sarah.thomas87@me.com,United States,Social Media,Mobile,Fitness,5,301,0,0,0,0,2,35,Consideration,0
+HS-11486,Sarah,Taylor,sarah.taylor86@hotmail.com,United States,Email Campaign,Desktop,Skincare,6,33,2,2,2,1,5,156,Purchase Intent,0
+HS-11487,Amelia,Thomas,amelia.thomas66@protonmail.com,Sweden,Paid Search,Mobile,Fitness,4,333,1,0,1,1,1,151,Consideration,0
+HS-11488,Emma,Davis,emma.davis3@icloud.com,United Kingdom,Organic Search,Desktop,Food & Beverage,7,436,1,1,1,0,4,80,Consideration,0
+HS-11489,Lucas,Davis,lucas.davis80@gmail.com,Spain,Email Campaign,Mobile,Skincare,2,77,1,1,0,0,1,36,Awareness,0
+HS-11490,James,Miller,james.miller20@hotmail.com,Australia,Organic Search,Desktop,Supplements,7,92,2,1,3,0,4,61,Purchase Intent,0
+HS-11491,Aiden,White,aiden.white95@outlook.com,United Kingdom,Organic Search,Desktop,Supplements,4,328,3,1,2,1,2,165,Purchase Intent,0
+HS-11492,Liam,Martin,liam.martin54@protonmail.com,Sweden,Affiliate,Mobile,Food & Beverage,12,188,1,0,3,1,7,7,Purchase Intent,1
+HS-11493,Henry,Taylor,henry.taylor44@yahoo.com,United Kingdom,Email Campaign,Mobile,Supplements,5,193,2,0,0,0,1,139,Consideration,1
+HS-11494,Michael,Davis,michael.davis88@protonmail.com,Canada,Social Media,Mobile,Fitness,6,730,1,0,1,1,3,98,Consideration,0
+HS-11495,Ethan,White,ethan.white81@gmail.com,Canada,Organic Search,Mobile,Skincare,3,10,8,6,0,0,3,126,Consideration,1
+HS-11496,Sophia,Johnson,sophia.johnson82@yahoo.com,United Kingdom,Organic Search,Mobile,Supplements,1,11,1,0,0,0,1,33,Awareness,0
+HS-11497,Evelyn,Thompson,evelyn.thompson27@yahoo.com,United States,Paid Search,Tablet,Pet Products,8,10,0,0,1,1,2,120,Consideration,0
+HS-11498,Henry,Miller,henry.miller32@hotmail.com,Italy,Organic Search,Desktop,Supplements,1,33,2,2,0,0,1,156,Awareness,0
+HS-11499,James,Robinson,james.robinson58@protonmail.com,United States,Organic Search,Mobile,Supplements,8,41,7,3,2,1,3,124,Purchase Intent,1
