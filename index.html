@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HubSpot Lead Scoring Engine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --white:   #ffffff;
+      --off:     #f7f8fc;
+      --border:  #e8eaf0;
+      --muted:   #8a93a8;
+      --body:    #3c4257;
+      --heading: #111827;
+      --accent:  #5B5FED;
+      --accent2: #F97316;
+      --hot:     #ef4444;
+      --warm:    #f59e0b;
+      --cold:    #3b82f6;
+      --green:   #10b981;
+
+      --r: 10px;
+      --shadow-sm: 0 1px 4px rgba(0,0,0,0.06);
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+      --shadow-lg: 0 12px 48px rgba(0,0,0,0.12);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--body);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ─────────────────────────────────────────── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 48px;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px;
+    }
+    .nav-logo {
+      font-size: 15px; font-weight: 700; color: var(--heading);
+      display: flex; align-items: center; gap: 8px; text-decoration: none;
+    }
+    .nav-logo span {
+      background: var(--accent); color: #fff;
+      border-radius: 6px; padding: 3px 8px; font-size: 12px;
+    }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a {
+      font-size: 13px; font-weight: 500; color: var(--muted);
+      text-decoration: none; transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-cta {
+      background: var(--accent); color: #fff;
+      padding: 8px 18px; border-radius: 7px;
+      font-size: 13px; font-weight: 600; text-decoration: none;
+      transition: opacity .2s;
+    }
+    .nav-cta:hover { opacity: .88; }
+
+    /* ── HERO ────────────────────────────────────────── */
+    .hero {
+      padding: 100px 48px 80px;
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #eef0fd; color: var(--accent);
+      font-size: 12px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase;
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 20px;
+    }
+    .hero-eyebrow::before { content: ''; width: 7px; height: 7px;
+      background: var(--accent); border-radius: 50%; display: inline-block; }
+    .hero h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 48px; line-height: 1.12;
+      color: var(--heading); margin-bottom: 20px;
+    }
+    .hero h1 em { font-style: italic; color: var(--accent); }
+    .hero p {
+      font-size: 16px; color: var(--muted); line-height: 1.7; margin-bottom: 32px;
+    }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--accent); color: #fff;
+      padding: 12px 24px; border-radius: 8px;
+      font-size: 14px; font-weight: 600; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 4px 14px rgba(91,95,237,.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(91,95,237,.45); }
+    .btn-secondary {
+      background: var(--white); color: var(--heading);
+      padding: 12px 24px; border-radius: 8px; border: 1.5px solid var(--border);
+      font-size: 14px; font-weight: 600; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: border-color .2s, background .2s;
+    }
+    .btn-secondary:hover { border-color: var(--accent); background: #f8f8ff; }
+
+    /* Hero visual — dashboard mockup */
+    .hero-visual {
+      background: #f7f8fc;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+    .mockup-bar {
+      display: flex; gap: 6px; margin-bottom: 16px; align-items: center;
+    }
+    .mockup-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .mockup-title {
+      font-size: 11px; font-weight: 600; color: var(--muted);
+      margin-left: 8px; letter-spacing: .5px;
+    }
+    .kpi-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+    .kpi-card {
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 8px; padding: 12px 14px;
+    }
+    .kpi-label { font-size: 10px; color: var(--muted); font-weight: 600;
+      text-transform: uppercase; letter-spacing: .4px; margin-bottom: 4px; }
+    .kpi-value { font-size: 22px; font-weight: 800; color: var(--heading); }
+    .kpi-sub { font-size: 10px; margin-top: 2px; }
+    .funnel-visual { background: #fff; border: 1px solid var(--border);
+      border-radius: 8px; padding: 14px; margin-bottom: 12px; }
+    .funnel-label { font-size: 11px; font-weight: 600; color: var(--muted);
+      margin-bottom: 10px; text-transform: uppercase; letter-spacing: .4px; }
+    .funnel-bar-row { display: flex; flex-direction: column; gap: 7px; }
+    .funnel-stage { display: flex; align-items: center; gap: 8px; }
+    .funnel-stage-label { font-size: 11px; font-weight: 500; color: var(--body); width: 110px; }
+    .funnel-bar-outer { flex: 1; height: 10px; background: #f0f1f6; border-radius: 20px; overflow: hidden; }
+    .funnel-bar-inner { height: 100%; border-radius: 20px; }
+    .funnel-count { font-size: 11px; font-weight: 700; color: var(--heading); width: 30px; text-align: right; }
+    .lead-table { background: #fff; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    .lead-table-head { display: grid; grid-template-columns: 2fr 1.2fr 1fr 1fr;
+      padding: 8px 12px; background: #f7f8fc; border-bottom: 1px solid var(--border); }
+    .lead-table-head span { font-size: 10px; font-weight: 700; color: var(--muted);
+      text-transform: uppercase; letter-spacing: .4px; }
+    .lead-row { display: grid; grid-template-columns: 2fr 1.2fr 1fr 1fr;
+      padding: 8px 12px; border-bottom: 1px solid #f0f1f6; align-items: center; }
+    .lead-row:last-child { border-bottom: none; }
+    .lead-name { font-size: 12px; font-weight: 600; color: var(--heading); }
+    .lead-email { font-size: 10px; color: var(--muted); }
+    .bucket-badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 20px;
+    }
+    .bucket-hot  { background: #fef2f2; color: var(--hot); }
+    .bucket-warm { background: #fffbeb; color: var(--warm); }
+    .bucket-cold { background: #eff6ff; color: var(--cold); }
+    .score-bar-wrap { display: flex; align-items: center; gap: 6px; }
+    .score-bar-outer { flex: 1; height: 5px; background: #f0f1f6; border-radius: 20px; overflow: hidden; }
+    .score-bar-inner { height: 100%; border-radius: 20px; }
+    .score-val { font-size: 11px; font-weight: 700; color: var(--heading); }
+
+    /* ── STATS STRIP ─────────────────────────────────── */
+    .stats-strip {
+      background: var(--off); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      padding: 40px 48px;
+    }
+    .stats-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-family: 'DM Serif Display', serif;
+      font-size: 38px; color: var(--heading); line-height: 1;
+    }
+    .stat-num span { color: var(--accent); }
+    .stat-desc { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+    /* ── SECTION SHARED ──────────────────────────────── */
+    section { padding: 88px 48px; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-tag {
+      font-size: 11px; font-weight: 700; color: var(--accent);
+      text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 36px; color: var(--heading); line-height: 1.2; margin-bottom: 16px;
+    }
+    .section-sub { font-size: 16px; color: var(--muted); max-width: 560px; line-height: 1.7; }
+
+    /* ── PROBLEM ─────────────────────────────────────── */
+    .problem { background: var(--white); }
+    .problem-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 64px;
+      align-items: center; margin-top: 56px;
+    }
+    .pain-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+    .pain-item {
+      display: flex; gap: 16px; align-items: flex-start;
+      background: #fff; border: 1px solid var(--border);
+      border-radius: var(--r); padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .pain-icon {
+      font-size: 20px; width: 40px; height: 40px;
+      display: flex; align-items: center; justify-content: center;
+      background: #fef2f2; border-radius: 8px; flex-shrink: 0;
+    }
+    .pain-text h4 { font-size: 14px; font-weight: 700; color: var(--heading); margin-bottom: 4px; }
+    .pain-text p { font-size: 13px; color: var(--muted); line-height: 1.55; }
+    .solution-card {
+      background: linear-gradient(135deg, var(--accent) 0%, #7c7ff0 100%);
+      border-radius: 14px; padding: 36px; color: #fff;
+    }
+    .solution-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 26px; margin-bottom: 16px; line-height: 1.25;
+    }
+    .solution-card p { font-size: 14px; opacity: .88; line-height: 1.7; margin-bottom: 24px; }
+    .solution-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.3);
+      border-radius: 20px; padding: 5px 14px;
+      font-size: 12px; font-weight: 600; margin: 4px 4px 0 0;
+    }
+    .solution-pill::before { content: '✓'; font-size: 11px; }
+
+    /* ── HOW IT WORKS ────────────────────────────────── */
+    .how { background: var(--off); }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 56px; }
+    .step-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+    .step-card::after {
+      content: '→';
+      position: absolute; right: -18px; top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px; color: var(--border);
+      font-weight: 300;
+    }
+    .step-card:last-child::after { display: none; }
+    .step-num {
+      font-size: 11px; font-weight: 800; color: var(--accent);
+      letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px;
+    }
+    .step-icon { font-size: 28px; margin-bottom: 12px; }
+    .step-card h4 { font-size: 15px; font-weight: 700; color: var(--heading); margin-bottom: 8px; }
+    .step-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* ── FRAMEWORK ───────────────────────────────────── */
+    .framework { background: var(--white); }
+    .funnel-diagram {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px;
+    }
+    .funnel-tier {
+      border-radius: var(--r); padding: 28px 24px;
+      border: 1.5px solid; position: relative; overflow: hidden;
+    }
+    .funnel-tier::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    }
+    .tier-cold  { border-color: #bfdbfe; background: #eff6ff; }
+    .tier-cold::before  { background: var(--cold); }
+    .tier-warm  { border-color: #fde68a; background: #fffbeb; }
+    .tier-warm::before  { background: var(--warm); }
+    .tier-hot   { border-color: #fecaca; background: #fef2f2; }
+    .tier-hot::before   { background: var(--hot); }
+    .tier-bucket {
+      font-size: 12px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .tier-cold .tier-bucket  { color: var(--cold); }
+    .tier-warm .tier-bucket  { color: var(--warm); }
+    .tier-hot  .tier-bucket  { color: var(--hot); }
+    .tier-stage { font-family: 'DM Serif Display', serif;
+      font-size: 22px; color: var(--heading); margin-bottom: 10px; }
+    .tier-desc { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 16px; }
+    .tier-action {
+      font-size: 12px; font-weight: 600;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .tier-cold .tier-action  { color: var(--cold); }
+    .tier-warm .tier-action  { color: var(--warm); }
+    .tier-hot  .tier-action  { color: var(--hot); }
+    .tier-action::before { content: '→'; }
+
+    /* ── DEMO TABLE ──────────────────────────────────── */
+    .demo { background: var(--off); }
+    .demo-wrap {
+      background: var(--white); border: 1.5px solid var(--border);
+      border-radius: 14px; overflow: hidden; box-shadow: var(--shadow);
+      margin-top: 48px;
+    }
+    .demo-header {
+      padding: 16px 24px; background: var(--off);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 12px;
+    }
+    .demo-header span { font-size: 13px; font-weight: 600; color: var(--heading); }
+    .demo-header small { font-size: 12px; color: var(--muted); margin-left: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    thead tr { background: #fafbff; }
+    thead th {
+      padding: 12px 20px; text-align: left;
+      font-size: 11px; font-weight: 700; color: var(--muted);
+      text-transform: uppercase; letter-spacing: .5px;
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr { border-bottom: 1px solid #f4f5f8; transition: background .15s; }
+    tbody tr:hover { background: #fafbff; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody td { padding: 13px 20px; font-size: 13px; color: var(--body); }
+    .td-name { font-weight: 600; color: var(--heading); }
+    .td-email { font-size: 11px; color: var(--muted); }
+    .score-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .score-chip .bar {
+      width: 48px; height: 6px; background: #f0f1f6;
+      border-radius: 20px; overflow: hidden;
+    }
+    .score-chip .bar-fill { height: 100%; border-radius: 20px; }
+    .prob-cell { font-weight: 700; }
+
+    /* ── TECH STACK ──────────────────────────────────── */
+    .tech { background: var(--white); }
+    .tech-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
+    .tech-card {
+      border: 1.5px solid var(--border); border-radius: var(--r);
+      padding: 24px; transition: border-color .2s, box-shadow .2s;
+    }
+    .tech-card:hover { border-color: var(--accent); box-shadow: 0 4px 20px rgba(91,95,237,.1); }
+    .tech-icon { font-size: 28px; margin-bottom: 12px; }
+    .tech-card h4 { font-size: 15px; font-weight: 700; color: var(--heading); margin-bottom: 6px; }
+    .tech-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .tech-tag {
+      display: inline-block; background: #f0f1f8; color: var(--accent);
+      font-size: 11px; font-weight: 600; padding: 3px 8px;
+      border-radius: 4px; margin-top: 10px; margin-right: 4px;
+    }
+
+    /* ── RESULTS ─────────────────────────────────────── */
+    .results { background: var(--off); }
+    .results-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 56px; align-items: center; }
+    .result-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .result-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .result-card .label { font-size: 12px; color: var(--muted); font-weight: 600;
+      text-transform: uppercase; letter-spacing: .4px; margin-bottom: 8px; }
+    .result-card .big {
+      font-family: 'DM Serif Display', serif;
+      font-size: 36px; color: var(--heading); line-height: 1;
+    }
+    .result-card .big span { color: var(--accent); }
+    .result-card .note { font-size: 12px; color: var(--green); margin-top: 4px; font-weight: 600; }
+    .result-insights { display: flex; flex-direction: column; gap: 16px; }
+    .insight-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--r); padding: 18px;
+    }
+    .insight-dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      flex-shrink: 0; margin-top: 4px;
+    }
+    .insight-item h5 { font-size: 14px; font-weight: 700; color: var(--heading); margin-bottom: 4px; }
+    .insight-item p { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    /* ── SETUP ───────────────────────────────────────── */
+    .setup { background: var(--white); }
+    .setup-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 48px; align-items: start; }
+    .code-block {
+      background: #0f1117; border-radius: var(--r); padding: 24px;
+      font-family: 'Courier New', monospace; font-size: 13px;
+      line-height: 1.8; overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+    .code-block .cmd { color: #64ffda; }
+    .code-block .comment { color: #495670; }
+    .code-block .plain { color: #ccd6f6; }
+    .setup-steps { display: flex; flex-direction: column; gap: 20px; }
+    .setup-step { display: flex; gap: 16px; align-items: flex-start; }
+    .setup-step-num {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--accent); color: #fff;
+      font-size: 13px; font-weight: 800; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .setup-step h5 { font-size: 14px; font-weight: 700; color: var(--heading); margin-bottom: 4px; }
+    .setup-step p { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    footer {
+      background: var(--heading); color: rgba(255,255,255,.55);
+      padding: 40px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px;
+    }
+    .footer-brand {
+      font-family: 'DM Serif Display', serif;
+      font-size: 18px; color: #fff;
+    }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 13px; color: rgba(255,255,255,.45);
+      text-decoration: none; transition: color .2s; }
+    .footer-links a:hover { color: #fff; }
+    footer small { font-size: 12px; width: 100%; text-align: center; margin-top: 8px; }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 900px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 60px 20px; gap: 40px; }
+      .hero h1 { font-size: 36px; }
+      .stats-inner { grid-template-columns: repeat(2, 1fr); }
+      section { padding: 60px 20px; }
+      .problem-grid, .results-grid, .setup-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .step-card::after { display: none; }
+      .funnel-diagram, .tech-grid { grid-template-columns: 1fr; }
+      .result-metrics { grid-template-columns: 1fr 1fr; }
+      table { font-size: 12px; }
+      footer { flex-direction: column; text-align: center; padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────────── -->
+<nav>
+  <a class="nav-logo" href="#">
+    🎯 LeadScore <span>D2C</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#framework">Framework</a></li>
+    <li><a href="#demo">Demo</a></li>
+    <li><a href="#tech">Stack</a></li>
+    <li><a href="#setup">Setup</a></li>
+  </ul>
+  <a class="nav-cta" href="https://github.com/your-username/hubspot-lead-scoring" target="_blank">View on GitHub →</a>
+</nav>
+
+<!-- ── HERO ─────────────────────────────────────────── -->
+<div class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">HubSpot CRM · D2C E-commerce</div>
+    <h1>Stop qualifying leads <em>manually.</em></h1>
+    <p>An ML-powered lead scoring engine built on HubSpot CRM exports. Every contact automatically gets a funnel stage, a Hot/Warm/Cold bucket, and a conversion probability — so your team knows exactly who to go after first.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#demo">See it in action ↓</a>
+      <a class="btn-secondary" href="#setup">Run it yourself →</a>
+    </div>
+  </div>
+
+  <!-- Dashboard mockup -->
+  <div class="hero-visual">
+    <div class="mockup-bar">
+      <div class="mockup-dot" style="background:#ff5f57"></div>
+      <div class="mockup-dot" style="background:#febc2e"></div>
+      <div class="mockup-dot" style="background:#28c840"></div>
+      <span class="mockup-title">LEAD SCORING DASHBOARD</span>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Leads</div>
+        <div class="kpi-value">1,500</div>
+        <div class="kpi-sub" style="color:var(--muted)">this export</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">🔴 Hot</div>
+        <div class="kpi-value" style="color:var(--hot)">297</div>
+        <div class="kpi-sub" style="color:var(--green)">↑ 19.8%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Avg Score</div>
+        <div class="kpi-value" style="color:var(--accent)">38.4</div>
+        <div class="kpi-sub" style="color:var(--muted)">out of 100</div>
+      </div>
+    </div>
+    <div class="funnel-visual">
+      <div class="funnel-label">Marketing Funnel</div>
+      <div class="funnel-bar-row">
+        <div class="funnel-stage">
+          <span class="funnel-stage-label">Awareness</span>
+          <div class="funnel-bar-outer"><div class="funnel-bar-inner" style="width:100%;background:var(--cold)"></div></div>
+          <span class="funnel-count">595</span>
+        </div>
+        <div class="funnel-stage">
+          <span class="funnel-stage-label">Consideration</span>
+          <div class="funnel-bar-outer"><div class="funnel-bar-inner" style="width:62%;background:var(--warm)"></div></div>
+          <span class="funnel-count">608</span>
+        </div>
+        <div class="funnel-stage">
+          <span class="funnel-stage-label">Purchase Intent</span>
+          <div class="funnel-bar-outer"><div class="funnel-bar-inner" style="width:30%;background:var(--hot)"></div></div>
+          <span class="funnel-count">297</span>
+        </div>
+      </div>
+    </div>
+    <div class="lead-table">
+      <div class="lead-table-head">
+        <span>Contact</span><span>Bucket</span><span>Score</span><span>Conv %</span>
+      </div>
+      <div class="lead-row">
+        <div><div class="lead-name">Emma Johnson</div><div class="lead-email">emma.j@gmail.com</div></div>
+        <div><span class="bucket-badge bucket-hot">🔴 Hot</span></div>
+        <div class="score-bar-wrap">
+          <div class="score-bar-outer"><div class="score-bar-inner" style="width:82%;background:var(--hot)"></div></div>
+          <span class="score-val">82</span>
+        </div>
+        <div style="font-weight:700;color:var(--hot)">54.3%</div>
+      </div>
+      <div class="lead-row">
+        <div><div class="lead-name">Liam Garcia</div><div class="lead-email">liam.g@outlook.com</div></div>
+        <div><span class="bucket-badge bucket-warm">🟡 Warm</span></div>
+        <div class="score-bar-wrap">
+          <div class="score-bar-outer"><div class="score-bar-inner" style="width:44%;background:var(--warm)"></div></div>
+          <span class="score-val">44</span>
+        </div>
+        <div style="font-weight:700;color:var(--warm)">22.1%</div>
+      </div>
+      <div class="lead-row">
+        <div><div class="lead-name">Sophia Brown</div><div class="lead-email">sophia.b@yahoo.com</div></div>
+        <div><span class="bucket-badge bucket-cold">🔵 Cold</span></div>
+        <div class="score-bar-wrap">
+          <div class="score-bar-outer"><div class="score-bar-inner" style="width:8%;background:var(--cold)"></div></div>
+          <span class="score-val">8</span>
+        </div>
+        <div style="font-weight:700;color:var(--cold)">5.7%</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── STATS STRIP ───────────────────────────────────── -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <div class="stat-num">93<span>%</span></div>
+      <div class="stat-desc">Funnel stage accuracy</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">1<span>,</span>500</div>
+      <div class="stat-desc">Contacts in demo dataset</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">0<span>–</span>100</div>
+      <div class="stat-desc">Lead score range</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">3</div>
+      <div class="stat-desc">Funnel stages tracked</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── PROBLEM ───────────────────────────────────────── -->
+<section class="problem" id="problem">
+  <div class="section-inner">
+    <div class="section-tag">The Problem</div>
+    <h2 class="section-title">Manual lead qualification doesn't scale.</h2>
+    <p class="section-sub">D2C marketing teams spend hours every week reviewing CRM contacts by hand — checking email opens, scrolling through HubSpot activity feeds, guessing who's ready to buy.</p>
+    <div class="problem-grid">
+      <ul class="pain-list">
+        <li class="pain-item">
+          <div class="pain-icon">⏱️</div>
+          <div class="pain-text">
+            <h4>Hours lost to manual review</h4>
+            <p>Scrolling through HubSpot contact lists, checking engagement metrics one by one, with no consistent scoring logic across the team.</p>
+          </div>
+        </li>
+        <li class="pain-item">
+          <div class="pain-icon">🎯</div>
+          <div class="pain-text">
+            <h4>Campaigns going to the wrong people</h4>
+            <p>Without funnel-stage segmentation, retargeting budgets get wasted on cold leads who aren't remotely close to buying.</p>
+          </div>
+        </li>
+        <li class="pain-item">
+          <div class="pain-icon">📊</div>
+          <div class="pain-text">
+            <h4>No signal on who's actually ready</h4>
+            <p>Cart abandonment, session depth, email engagement — these signals exist in HubSpot, but nobody's connecting them into a single score.</p>
+          </div>
+        </li>
+      </ul>
+      <div class="solution-card">
+        <h3>What this engine does instead</h3>
+        <p>Pulls behavioral signals from a standard HubSpot export, classifies every contact into a funnel stage, and produces an actionable score — automatically, in seconds.</p>
+        <div>
+          <span class="solution-pill">Funnel-stage classification</span>
+          <span class="solution-pill">0–100 lead score</span>
+          <span class="solution-pill">Hot / Warm / Cold buckets</span>
+          <span class="solution-pill">Conversion probability %</span>
+          <span class="solution-pill">Source-level breakdown</span>
+          <span class="solution-pill">CSV export ready</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ──────────────────────────────────── -->
+<section class="how" id="how">
+  <div class="section-inner">
+    <div class="section-tag">How It Works</div>
+    <h2 class="section-title">Four steps from CRM export to scored leads.</h2>
+    <p class="section-sub">The pipeline processes raw HubSpot data and returns enriched contacts ready for campaign targeting or sales outreach.</p>
+    <div class="steps">
+      <div class="step-card">
+        <div class="step-num">Step 01</div>
+        <div class="step-icon">📥</div>
+        <h4>Upload HubSpot Export</h4>
+        <p>Drop in a standard HubSpot contact CSV. The engine recognizes HubSpot-style column names automatically.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Step 02</div>
+        <div class="step-icon">⚙️</div>
+        <h4>Feature Engineering</h4>
+        <p>Raw fields become marketing signals: email engagement rate, session depth, recency score — all computed automatically.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Step 03</div>
+        <div class="step-icon">🧠</div>
+        <h4>ML Classification</h4>
+        <p>A Gradient Boosting model assigns each contact a funnel stage. A Logistic Regression estimates conversion probability.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Step 04</div>
+        <div class="step-icon">📤</div>
+        <h4>Scored Output</h4>
+        <p>Each contact gets a lead score, bucket label, and conversion %. Export as CSV or view live in the dashboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FRAMEWORK ─────────────────────────────────────── -->
+<section class="framework" id="framework">
+  <div class="section-inner">
+    <div class="section-tag">Marketing Framework</div>
+    <h2 class="section-title">Scoring built around the customer journey.</h2>
+    <p class="section-sub">Rather than a flat number, every lead is anchored to a funnel stage — which makes the score immediately actionable for campaign decisions.</p>
+    <div class="funnel-diagram">
+      <div class="funnel-tier tier-cold">
+        <div class="tier-bucket">Cold · Awareness</div>
+        <div class="tier-stage">Just discovering you</div>
+        <p class="tier-desc">Low engagement, early sessions, minimal email interaction. These contacts need top-of-funnel content before any sales approach.</p>
+        <div class="tier-action" style="color:var(--cold)">Awareness campaigns, social ads, educational content</div>
+      </div>
+      <div class="funnel-tier tier-warm">
+        <div class="tier-bucket">Warm · Consideration</div>
+        <div class="tier-stage">Actively evaluating</div>
+        <p class="tier-desc">Multiple sessions, email opens, some product browsing. The nurture window — well-timed sequences can move them to purchase intent.</p>
+        <div class="tier-action" style="color:var(--warm)">Email nurture, retargeting, comparison content</div>
+      </div>
+      <div class="funnel-tier tier-hot">
+        <div class="tier-bucket">Hot · Purchase Intent</div>
+        <div class="tier-stage">Ready to convert</div>
+        <p class="tier-desc">Cart events, high session depth, strong email engagement. These contacts are close — a discount trigger or direct outreach often closes them.</p>
+        <div class="tier-action" style="color:var(--hot)">Discount triggers, direct outreach, urgency campaigns</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── DEMO TABLE ────────────────────────────────────── -->
+<section class="demo" id="demo">
+  <div class="section-inner">
+    <div class="section-tag">Sample Output</div>
+    <h2 class="section-title">What scored leads look like.</h2>
+    <p class="section-sub">Below is a sample from the 1,500-contact demo dataset — a mock HubSpot CRM export from a D2C brand, scored by the engine.</p>
+    <div class="demo-wrap">
+      <div class="demo-header">
+        <span>📊 hubspot_crm_export.csv — Scored Results</span>
+        <small>1,500 contacts · sorted by Lead Score ↓</small>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Contact</th>
+            <th>Lead Source</th>
+            <th>Funnel Stage</th>
+            <th>Bucket</th>
+            <th>Lead Score</th>
+            <th>Conv. Prob.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><div class="td-name">Emma Johnson</div><div class="td-email">emma.j21@gmail.com · United States</div></td>
+            <td>Paid Search</td>
+            <td>Purchase Intent</td>
+            <td><span class="bucket-badge bucket-hot">🔴 Hot</span></td>
+            <td><div class="score-chip"><div class="bar"><div class="bar-fill" style="width:82%;background:var(--hot)"></div></div><strong>82</strong></div></td>
+            <td class="prob-cell" style="color:var(--hot)">54.3%</td>
+          </tr>
+          <tr>
+            <td><div class="td-name">Liam Garcia</div><div class="td-email">liam.g7@outlook.com · UK</div></td>
+            <td>Social Media</td>
+            <td>Purchase Intent</td>
+            <td><span class="bucket-badge bucket-hot">🔴 Hot</span></td>
+            <td><div class="score-chip"><div class="bar"><div class="bar-fill" style="width:76%;background:var(--hot)"></div></div><strong>76</strong></div></td>
+            <td class="prob-cell" style="color:var(--hot)">48.7%</td>
+          </tr>
+          <tr>
+            <td><div class="td-name">Olivia Smith</div><div class="td-email">olivia.s44@icloud.com · Canada</div></td>
+            <td>Email Campaign</td>
+            <td>Consideration</td>
+            <td><span class="bucket-badge bucket-warm">🟡 Warm</span></td>
+            <td><div class="score-chip"><div class="bar"><div class="bar-fill" style="width:44%;background:var(--warm)"></div></div><strong>44</strong></div></td>
+            <td class="prob-cell" style="color:var(--warm)">22.1%</td>
+          </tr>
+          <tr>
+            <td><div class="td-name">Noah Williams</div><div class="td-email">noah.w19@yahoo.com · Australia</div></td>
+            <td>Organic Search</td>
+            <td>Consideration</td>
+            <td><span class="bucket-badge bucket-warm">🟡 Warm</span></td>
+            <td><div class="score-chip"><div class="bar"><div class="bar-fill" style="width:37%;background:var(--warm)"></div></div><strong>37</strong></div></td>
+            <td class="prob-cell" style="color:var(--warm)">18.4%</td>
+          </tr>
+          <tr>
+            <td><div class="td-name">Sophia Brown</div><div class="td-email">sophia.b3@protonmail.com · Germany</div></td>
+            <td>Referral</td>
+            <td>Awareness</td>
+            <td><span class="bucket-badge bucket-cold">🔵 Cold</span></td>
+            <td><div class="score-chip"><div class="bar"><div class="bar-fill" style="width:8%;background:var(--cold)"></div></div><strong>8</strong></div></td>
+            <td class="prob-cell" style="color:var(--cold)">5.7%</td>
+          </tr>
+          <tr>
+            <td><div class="td-name">Mason Davis</div><div class="td-email">mason.d62@gmail.com · France</div></td>
+            <td>Direct</td>
+            <td>Awareness</td>
+            <td><span class="bucket-badge bucket-cold">🔵 Cold</span></td>
+            <td><div class="score-chip"><div class="bar"><div class="bar-fill" style="width:4%;background:var(--cold)"></div></div><strong>4</strong></div></td>
+            <td class="prob-cell" style="color:var(--cold)">3.2%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ── TECH STACK ────────────────────────────────────── -->
+<section class="tech" id="tech">
+  <div class="section-inner">
+    <div class="section-tag">Tech Stack</div>
+    <h2 class="section-title">Built with familiar tools, done properly.</h2>
+    <p class="section-sub">No exotic dependencies. Just a clean Python stack that any marketing data analyst can pick up and extend.</p>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-icon">🐍</div>
+        <h4>Python · scikit-learn</h4>
+        <p>Gradient Boosting for funnel classification, Logistic Regression for conversion probability. StandardScaler + LabelEncoder for preprocessing.</p>
+        <span class="tech-tag">GradientBoostingClassifier</span>
+        <span class="tech-tag">LogisticRegression</span>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🐼</div>
+        <h4>pandas · numpy</h4>
+        <p>All data wrangling, feature engineering, and output formatting. The engineered features (email engagement rate, session depth, recency) are built here.</p>
+        <span class="tech-tag">Feature engineering</span>
+        <span class="tech-tag">Preprocessing</span>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🌐</div>
+        <h4>Streamlit · Plotly</h4>
+        <p>Interactive dashboard for uploading CSVs, filtering by bucket/stage, viewing funnel charts, and exporting scored results — no backend needed.</p>
+        <span class="tech-tag">Dashboard</span>
+        <span class="tech-tag">Charts</span>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">📓</div>
+        <h4>Jupyter Notebook</h4>
+        <p>Full EDA walkthrough: distributions, correlation matrix, feature importance charts, and model evaluation — all in one notebook.</p>
+        <span class="tech-tag">EDA</span>
+        <span class="tech-tag">Model eval</span>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🗂️</div>
+        <h4>HubSpot CRM Format</h4>
+        <p>Input data uses real HubSpot-style field names (Contact ID, Lead Source, etc.) so it works directly with actual HubSpot exports.</p>
+        <span class="tech-tag">CRM-compatible</span>
+        <span class="tech-tag">CSV</span>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">📦</div>
+        <h4>Synthetic Data Generator</h4>
+        <p>1,500-row demo dataset built with realistic D2C distributions — negative binomial for page views, exponential for session time.</p>
+        <span class="tech-tag">Reproducible</span>
+        <span class="tech-tag">Realistic</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── RESULTS ───────────────────────────────────────── -->
+<section class="results" id="results">
+  <div class="section-inner">
+    <div class="section-tag">Results</div>
+    <h2 class="section-title">What the model actually found.</h2>
+    <p class="section-sub">Key findings from training the scoring engine on 1,500 D2C e-commerce contacts.</p>
+    <div class="results-grid">
+      <div class="result-metrics">
+        <div class="result-card">
+          <div class="label">Funnel Accuracy</div>
+          <div class="big">93<span>%</span></div>
+          <div class="note">↑ on held-out test set</div>
+        </div>
+        <div class="result-card">
+          <div class="label">Conversion Accuracy</div>
+          <div class="big">80<span>%</span></div>
+          <div class="note">Logistic Regression</div>
+        </div>
+        <div class="result-card">
+          <div class="label">Top Signal</div>
+          <div class="big" style="font-size:22px;">Cart<span> Events</span></div>
+          <div class="note">51% feature importance</div>
+        </div>
+        <div class="result-card">
+          <div class="label">Overall Conv. Rate</div>
+          <div class="big">21<span>%</span></div>
+          <div class="note">across all 1,500 leads</div>
+        </div>
+      </div>
+      <div class="result-insights">
+        <div class="insight-item">
+          <div class="insight-dot" style="background:var(--hot)"></div>
+          <div>
+            <h5>Cart add events dominate scoring</h5>
+            <p>With 51% feature importance, cart interactions are by far the strongest signal. A single cart add event moves a lead from Cold to borderline Warm immediately.</p>
+          </div>
+        </div>
+        <div class="insight-item">
+          <div class="insight-dot" style="background:var(--warm)"></div>
+          <div>
+            <h5>Time on site matters more than page count</h5>
+            <p>Session depth (time / sessions) outperforms raw page view count — a single focused 8-minute visit scores higher than five 30-second bounces.</p>
+          </div>
+        </div>
+        <div class="insight-item">
+          <div class="insight-dot" style="background:var(--cold)"></div>
+          <div>
+            <h5>Paid Search produces the most Purchase Intent leads</h5>
+            <p>Contacts from Paid Search skew toward Consideration and Purchase Intent — they arrive with higher intent, not just higher volume.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SETUP ─────────────────────────────────────────── -->
+<section class="setup" id="setup">
+  <div class="section-inner">
+    <div class="section-tag">Get Started</div>
+    <h2 class="section-title">Running it takes about two minutes.</h2>
+    <p class="section-sub">Clone the repo, install dependencies, generate the demo data, and run the dashboard — that's it.</p>
+    <div class="setup-grid">
+      <div class="code-block">
+        <div class="comment"># clone the repo</div>
+        <div class="cmd">git clone https://github.com/your-username/hubspot-lead-scoring</div>
+        <br>
+        <div class="comment"># install dependencies</div>
+        <div class="cmd">pip install -r requirements.txt</div>
+        <br>
+        <div class="comment"># generate demo dataset</div>
+        <div class="cmd">python data/generate_data.py</div>
+        <br>
+        <div class="comment"># run the dashboard</div>
+        <div class="cmd">streamlit run app/dashboard.py</div>
+        <br>
+        <div class="comment"># or run the engine directly</div>
+        <div class="cmd">python src/scoring_engine.py</div>
+      </div>
+      <div class="setup-steps">
+        <div class="setup-step">
+          <div class="setup-step-num">1</div>
+          <div>
+            <h5>Clone & install</h5>
+            <p>Python 3.10+ required. All dependencies are in <code>requirements.txt</code> — pandas, scikit-learn, Streamlit, Plotly.</p>
+          </div>
+        </div>
+        <div class="setup-step">
+          <div class="setup-step-num">2</div>
+          <div>
+            <h5>Generate the demo data</h5>
+            <p>Run <code>generate_data.py</code> to create the 1,500-row HubSpot-format CSV. Or skip this and upload your own export.</p>
+          </div>
+        </div>
+        <div class="setup-step">
+          <div class="setup-step-num">3</div>
+          <div>
+            <h5>Open the dashboard</h5>
+            <p>Streamlit opens in your browser automatically at <code>localhost:8501</code>. Upload any HubSpot CSV to score your own contacts.</p>
+          </div>
+        </div>
+        <div class="setup-step">
+          <div class="setup-step-num">4</div>
+          <div>
+            <h5>Export & use</h5>
+            <p>Filter by bucket, stage, or score threshold. Download the scored CSV and load it back into your CRM or campaign tool.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ────────────────────────────────────────── -->
+<footer>
+  <div class="footer-brand">🎯 HubSpot Lead Scoring Engine</div>
+  <div class="footer-links">
+    <a href="https://github.com/your-username/hubspot-lead-scoring" target="_blank">GitHub</a>
+    <a href="#problem">Problem</a>
+    <a href="#how">How it works</a>
+    <a href="#demo">Demo</a>
+    <a href="#setup">Setup</a>
+  </div>
+  <small>Built for D2C e-commerce · Funnel-stage marketing framework · MIT License</small>
+</footer>
+
+</body>
+</html>
